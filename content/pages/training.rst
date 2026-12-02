@@ -1,15 +1,15 @@
 Training
 ########
 
-:title: Training, RNA Forecast | ViennaRNA and local AI tools
+:title: ViennaRNA training from the developers | RNA Forecast
 :slug: training
-:description: Hands-on training for research groups in ViennaRNA and RNA design, and in local AI coding tools. Both in preparation, both with a waitlist.
+:description: ViennaRNA training from the developers. The base module covers folding and the ensemble. Advanced modules follow, dates in the week of 7 December.
 :referrer: no-referrer-when-downgrade
-:summary: Two hands-on training formats for research groups, remote or on site, one on ViennaRNA and computational RNA design and one on local AI coding tools. Both are in preparation and both have a waitlist.
+:summary: ViennaRNA training from the developers, for research groups and individual researchers, live and remote. The first module, Folding and the ensemble, covers the nearest neighbour model, the folding algorithms, partition function folding, pair probabilities and which of MFE, centroid and MEA to report. Advanced modules are in preparation. Dates for the first modules are published in the week of 7 December.
 :og_type: website
 :hero_kicker: Training
 :hero_title: Hands-on training for research groups
-:hero_lead: RNA Forecast is preparing two hands-on formats for research groups, remote or on site. There are no dates yet. Whoever joins one of the waitlists gets one message from RNA Forecast, when the first date is fixed.
+:hero_lead: RNA Forecast is preparing two hands-on formats for research groups, remote or on site. Dates for the first ViennaRNA modules are published in the week of 7 December. Whoever joins one of the waitlists hears them first.
 :hero_actions: `Join the ViennaRNA waitlist <#viennarna-waitlist>`__ `Join the local AI waitlist <#waitlist>`__
 
 .. container:: lead
@@ -17,13 +17,12 @@ Training
   Michael T. Wolfinger has taught computational RNA biology since 2005, in
   university courses at the University of Vienna, the University of Freiburg
   and FH Campus Wien, and in invited workshops for research teams. The formats
-  below grow out of that teaching. They are practical: participants work on
-  real sequences and leave with workflows they can run again. Content and
-  pacing are adjusted to the group before the session.
+  below were developed out of that teaching experience. Work in the trainings is done on real
+  sequences and participants leave able to run  analyses on their own.
 
 .. _viennarna:
 
-ViennaRNA and computational RNA design
+ViennaRNA training from the developers
 --------------------------------------
 
 .. container:: kicker
@@ -34,49 +33,67 @@ ViennaRNA and computational RNA design
 
   .. container:: split-main
 
-    This material has been taught in university courses and small groups. As
-    an RNA Forecast training it is being prepared, and dates will be announced
-    to the waitlist first.
+    The ViennaRNA training is built as a series of modules that can be taken in any order.
+    Dates for the first modules go out in the week of 7 December 2026.
 
-    **Who it is for.** Experimental RNA labs that want computational depth,
-    doctoral programmes, biotech teams working on mRNA, siRNA or structured
-    RNA, computational groups and tool developers.
+    The series opens with a base module, Folding and the ensemble, which stays on
+    secondary structure and the Boltzmann ensemble and goes into both properly.
+    By the end of the course, you can take an RNA sequence, fold it, and say which
+    parts of the answer the calculation supports and which are one possibility among many.
+    Learning to make that judgement, and to defend it to a reviewer, is the content
+    of the module:
 
-    **What is covered**, chosen per group, half day to full day:
+    - How a secondary structure is written down and drawn. Dot bracket notation, the
+      other representations in common use, drawings with ``RNAplot``, and what a single
+      clean diagram hides.
+    - What ``RNAfold`` actually computes. The nearest neighbour energy model, the
+      assumptions that make the calculation possible at all, and the dynamic programming
+      underneath it, from Nussinov to Zuker.
+    - Why one structure is not the answer. Partition function folding, pair
+      probabilities and the dot plot, which is where a well supported helix becomes
+      visibly different from a guess.
+    - Which of the answers to report. The reliability measures the programs already
+      produce, and MFE against centroid against MEA for a given question.
 
-    - RNA secondary structure and the nearest neighbour model: what ``RNAfold``
-      computes, and why the MFE structure is one answer among many.
-    - The Boltzmann ensemble, i.e. pair probabilities, centroid and MEA
-      structures, ensemble diversity and helix probabilities, how to read a dot
-      plot, and when the MFE misleads.
-    - Probing data, i.e. SHAPE and DMS reactivities as soft constraints, the
-      three ViennaRNA methods and, new in ViennaRNA 2.8.0, cross-linking
-      interval pairs, with a look at what the data change and what they do not.
-    - Modified nucleotides, i.e. the pseudouridine and N1-methylpseudouridine
-      parameters for therapeutic mRNA, so that the molecule that is folded is
-      the one that is made.
-    - Large RNAs and viral genomes: local folding with ``RNAplfold``, locally
-      stable elements, conserved structure from alignments with ``RNAalifold``,
-      covariation as evidence.
-    - Accessibility and RNA–RNA interaction: ``RNAplfold``, ``RNAcofold`` and
-      ``RNAup`` for siRNA, ASO and miRNA sites, and how to map variants onto a
-      structure.
-    - `RNA structure review </structure-review/>`__ before synthesis, i.e. the objective, the ensemble
-      defect and how a design holds up under sequence variants, with a
-      checklist that participants take home.
+    Participants leave with the worked examples and the commands that produced them,
+    which they can follow again on their own sequences.
 
-    **What is not covered.** Tertiary structure prediction. Wet-lab work,
-    including probing library preparation. Building or engineering an analysis
-    pipeline. Design methodology, i.e. how to arrive at a construct, as
-    distinct from how to read what a prediction says about one. The course
-    covers how far secondary structure and ensembles take a question before
-    those become necessary. Groups that want a specific molecule assessed
-    rather than a method taught will find that in an
-    `RNA structure review </structure-review/>`__.
+    ..  The base module is suited for people who already meet structure predictions
+        in their work and want to read them properly. Experimental RNA labs adding
+        computational depth, doctoral programmes, biotech teams working on mRNA,
+        siRNA or structured RNA, computational groups and tool developers.
 
-    **Format.** Live, remote or on site, as a group of 6 to 12 or as a single
-    participant in an open remote cohort, half day or full day, participants'
-    own sequences welcome. Materials stay with the group.
+    The open cohort runs live and remote, over two afternoons of three and a half hours,
+    European afternoon and North American morning, in small groups of 4 to 6 participants.
+    
+    ..  In-house training for one group runs as a full day, remote or on site.
+        Materials stay with the participants.
+
+    Beyond the base module, advanced courses are in preparation and will be announced through December and January:
+
+    ..  The base module is the recommended starting point without being a prerequisite,
+        so every advanced module opens with a short ``RNAfold`` primer for anyone who
+        has not attended it. Four are planned, in the order they are likely to run.
+
+    - Experimental data in the model, and what chemical probing does and does not settle.
+    - Accessibility and RNA–RNA interaction, for siRNA, antisense and miRNA target sites.
+    - Long RNAs and comparative evidence, for viral genomes and conserved elements.
+    - Suboptimal structures and folding landscapes.
+
+    .. Held back for the pre-announcement, restore when the dates are published.
+
+       Four things stay outside every course. Tertiary structure prediction. Wet-lab work,
+       including probing library preparation. Building or engineering an analysis pipeline.
+       Design methodology, meaning how to arrive at a construct, as distinct from how to
+       read what a prediction says about one. The courses cover how far secondary structure
+       and ensembles carry a question before those become necessary.
+
+       An `RNA structure review </structure-review/>`__ is a separate service. Somebody who
+       already has one specific molecule and a decision resting on it will get more from a
+       review than from any course.
+
+       The worked examples are set in advance, because an introduction needs cases chosen
+       to make each point cleanly. Questions about your own molecule are welcome throughout.
 
     Free material on the topic, in reading order on the
     `ViennaRNA in practice <https://michaelwolfinger.com/rna-structure-prediction/>`__
@@ -179,31 +196,28 @@ Local AI coding tools for research groups and small teams
     Codex CLI, OpenCode and pi, against models that run on your own hardware
     with LM Studio, Ollama or an exo cluster across several machines, on Apple
     Silicon and on Linux with NVIDIA or AMD GPUs, with notes for Windows. For
-    research groups and small teams whose data must stay in house: unpublished
-    data, manuscripts and code that must not leave the machine.
+    research groups and small teams whose unpublished data, manuscripts and code must
+    not leave the machine.
 
-    **What is covered:**
+    Every participant leaves with a working setup on their own laptop or against the
+    group's server, and with the judgement to keep it working as the tools change.
 
-    - Hardware and model choice, i.e. what fits in 16, 24, 32 and 64+ GB with
-      measured memory needs, tool calling as the property that decides whether
-      a model is usable at all (and how to check it instead of trusting the
-      agent's report), and context size as the second limit.
-    - Setup on macOS and Linux, with the differences on Windows, i.e. LM Studio,
-      Ollama, the environment variables and the context length, which is the
-      setting that breaks most sessions.
-    - A research workflow: scripts and analysis notebooks, tests as the safety
-      net, ``AGENTS.md`` and ``CLAUDE.md`` for durable instructions, reading
-      diffs.
-    - What local models can and cannot do compared with hosted ones, where
-      they fail, and how to work around it.
-    - Privacy and cost: what leaves the machine with each configuration,
-      telemetry switches, what a GPU box costs against API spend.
-    - Hands-on: every participant leaves with a working setup on their laptop
-      or against the group's server.
+    - Hardware and model choice. What fits in 16, 24, 32 and 64 GB with measured memory
+      needs, tool calling as the property that decides whether a model is usable at all
+      and how to check it instead of trusting the agent's report, and context size as
+      the second limit.
+    - Setup on macOS and Linux, with the differences on Windows. LM Studio, Ollama, the
+      environment variables, and the context length that breaks most sessions.
+    - A research workflow. Scripts and analysis notebooks, tests as the safety net,
+      ``AGENTS.md`` and ``CLAUDE.md`` for durable instructions, reading diffs.
+    - Where local models fall short of hosted ones, how that shows up in practice, and
+      how to work around it.
+    - Privacy and cost. What leaves the machine under each configuration, the telemetry
+      switches, and what a GPU box costs against a year of API spend.
 
-    **Prerequisites.** A laptop with 16 GB or more, or access to a group
-    machine, and some comfort with a terminal. **Format.** Live cohort, half day, 6 to
-    12 participants, remote or on site.
+    Participants need a laptop with 16 GB or more, or access to a group machine, and
+    some comfort with a terminal. The cohort runs live for half a day, 6 to 12
+    participants, remote or on site.
 
     The guides:
     `Claude Code with a local model on Apple Silicon <https://michaelwolfinger.com/blog/2026/claude-code-local-llm-apple-silicon/>`__,
