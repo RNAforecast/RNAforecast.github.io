@@ -17,8 +17,12 @@ Impressum
 | UID-Nummer ATU78022612
 | E-Mail: `hello@rnaforecast.com <mailto:hello@rnaforecast.com>`__
 
-Unternehmensgegenstand: Wissenschaftliche Forschung und Entwicklung sowie
-Weiterbildung auf dem Gebiet der computergestützten RNA-Biologie.
+Unternehmensgegenstand: Wissenschaftliche Forschung und Entwicklung,
+wissenschaftliche Beratung sowie Weiterbildung auf dem Gebiet der
+computergestützten RNA-Biologie. Alle Leistungen sind wissenschaftlicher Natur.
+Unternehmensberatung wird nicht angeboten.
 
 Grundlegende Richtung: Dokumentation und Vermittlung dieser wissenschaftlichen
-Arbeit. Medieninhaber und verantwortlich für den Inhalt: Mag. Dr. Michael T. Wolfinger.
+Arbeit.
+
+Medieninhaber und verantwortlich für den Inhalt: Mag. Dr. Michael T. Wolfinger.
