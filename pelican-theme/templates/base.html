@@ -90,6 +90,30 @@
     function read(){try{var v=JSON.parse(localStorage.getItem(KEY));if(v&&v.t&&Date.now()-v.t<MAX)return v.analytics;}catch(e){}return null;}
     function write(v){try{localStorage.setItem(KEY,JSON.stringify({analytics:v,t:Date.now()}));}catch(e){}}
     function dialog(){return document.getElementById('cookie-settings');}
+    {#- Leftovers. Declining stops gtag from loading, but cookies written while an
+        earlier visit was accepted survive on their own expiry. A cookie is only
+        removed when the delete matches the domain and path it was set with, and GA
+        writes on the registrable domain with a leading dot, so every name is expired
+        against each scope it could carry. The registrable domain is taken as the last
+        two labels, which is right for the .com names this site uses and wrong for a
+        multi-part suffix such as .co.uk. -#}
+    function clearGa(){
+      var found=[], parts=document.cookie?document.cookie.split(';'):[];
+      for(var i=0;i<parts.length;i++){
+        var n=parts[i].split('=')[0].replace(/^\s+|\s+$/g,'');
+        if(n==='_ga'||n.indexOf('_ga_')===0||n==='_gid'||n.indexOf('_gat')===0)found.push(n);
+      }
+      if(!found.length)return;
+      var h=location.hostname, scopes=['',h,'.'+h], p=h.split('.');
+      if(p.length>2){var r=p.slice(-2).join('.'); scopes.push(r,'.'+r);}
+      for(var j=0;j<found.length;j++)for(var k=0;k<scopes.length;k++)
+        document.cookie=found[j]+'=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT'
+          +(scopes[k]?'; domain='+scopes[k]:'');
+    }
+    {#- ga-disable-<id> is GA's own opt-out flag. It matters when consent is withdrawn
+        in a page view that already loaded gtag: without it the library writes _ga
+        back after the clean-up and the jar is dirty again before any reload. -#}
+    function off(){try{window['ga-disable-'+ID]=true;}catch(e){} clearGa();}
     function load(){
       if(window.rnafGaLoaded)return; window.rnafGaLoaded=true;
       window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);};
@@ -98,7 +122,7 @@
     }
     window.rnafConsent={
       accept:function(){write(true); dialog().hidden=true; load();},
-      decline:function(){write(false); dialog().hidden=true;},
+      decline:function(){write(false); dialog().hidden=true; off();},
       open:function(){dialog().hidden=false;}
     };
     document.addEventListener('DOMContentLoaded',function(){
@@ -106,10 +130,10 @@
       for(var i=0;i<links.length;i++)links[i].addEventListener('click',function(e){e.preventDefault(); rnafConsent.open();});
       var buttons=document.querySelectorAll('#cookie-settings button[data-consent]');
       for(var j=0;j<buttons.length;j++)buttons[j].addEventListener('click',function(e){rnafConsent[e.currentTarget.getAttribute('data-consent')]();});
-      if(navigator.globalPrivacyControl===true)return;   // outranks a stored acceptance too
+      if(navigator.globalPrivacyControl===true){off();return;}   // outranks a stored acceptance too
       var c=read();
       if(c===true)load();
-      else if(c===null)rnafConsent.open();
+      else{off(); if(c===null)rnafConsent.open();}   // declined, or no answer yet: clear anything an earlier visit left
     });
   })();
   </script>

@@ -610,7 +610,7 @@ def test_the_organization_offers_a_way_to_reach_it(site):
 # its exact bytes. If the script changes, the hash changes, and with an enforcing policy
 # the consent banner would stop working on the live site. This pins the hash so the change
 # is noticed here first.
-CONSENT_SCRIPT_SHA256 = 'sha256-wsPk4t9cEi4F8FKXueIzHNdJFh+/lMbXA2IWNSE6J8I='
+CONSENT_SCRIPT_SHA256 = 'sha256-5NLPnac10zNgdSEEdRR/XJoX3L4H6akEr6w2cM0IDE8='
 INLINE_SCRIPT = re.compile(r'<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>', re.S)
 
 
