@@ -3,14 +3,14 @@ Training
 
 :title: ViennaRNA training from the developers | RNA Forecast
 :slug: training
-:description: ViennaRNA training from the developers. The base module covers folding and the ensemble. Advanced modules follow, dates in the week of 7 December.
+:description: ViennaRNA training from the developers. Base module Folding and the ensemble, online on 8–9 or 18–19 February 2027, four participants per cohort.
 :referrer: no-referrer-when-downgrade
-:summary: ViennaRNA training from the developers, for research groups and individual researchers, live and remote. The first module, Folding and the ensemble, covers the nearest neighbour model, the folding algorithms, partition function folding, pair probabilities and which of MFE, centroid and MEA to report. Advanced modules are in preparation. Dates for the first modules are published in the week of 7 December.
+:summary: ViennaRNA training from the developers, for research groups and individual researchers, live and remote. The first module, Folding and the ensemble, covers the nearest neighbour model, the folding algorithms, partition function folding, pair probabilities and which of MFE, centroid and MEA to report. Two online cohorts run on 8–9 and 18–19 February 2027, for at most four participants each. Advanced modules follow.
 :og_type: website
 :hero_kicker: Training
 :hero_title: Hands-on training for research groups
-:hero_lead: RNA Forecast is preparing two hands-on formats for research groups, remote or on site. Dates for the first ViennaRNA modules are published in the week of 7 December. Whoever joins one of the waitlists hears them first.
-:hero_actions: `Join the ViennaRNA waitlist <#viennarna-waitlist>`__ `Join the local AI waitlist <#waitlist>`__
+:hero_lead: ViennaRNA training from the developers, live and remote. The base module, Folding and the ensemble, runs on 8–9 February and again on 18–19 February 2027, for at most four participants each time.
+:hero_actions: `Register for February <#register>`__ `Join the local AI waitlist <#waitlist>`__
 
 .. container:: lead
 
@@ -27,14 +27,13 @@ ViennaRNA training from the developers
 
 .. container:: kicker
 
-  In preparation
+  8–9 and 18–19 February 2027
 
 .. container:: split
 
   .. container:: split-main
 
     The ViennaRNA training is built as a series of modules that can be taken in any order.
-    Dates for the first modules go out in the week of 7 December 2026.
 
     The series opens with a base module, Folding and the ensemble, which stays on
     secondary structure and the Boltzmann ensemble and goes into both properly.
@@ -64,7 +63,21 @@ ViennaRNA training from the developers
         siRNA or structured RNA, computational groups and tool developers.
 
     The open cohort runs live and remote, over two afternoons of three and a half hours,
-    European afternoon and North American morning, in small groups of 4 to 6 participants.
+    European afternoon and North American morning, for at most four participants.
+
+    Two cohorts are scheduled, each from 14:00 to 17:30 Vienna time (CET):
+
+    - Monday 8 and Tuesday 9 February 2027
+    - Thursday 18 and Friday 19 February 2027
+
+    The launch price per participant is EUR 390 for academic and non-profit research
+    institutions and EUR 790 for companies, plus 20 % VAT for institutions in Austria and
+    plus applicable tax for institutional customers outside Austria. Academic means
+    universities, university hospitals and public or non-profit research institutes.
+    Companies pay the industry price, start-ups included. Seats are sold to
+    institutions and invoiced. They go in the order registrations arrive, and each
+    registration is confirmed personally before the invoice is issued. Cancellation is free
+    up to one month before the course. After that the full price is due.
     
     ..  In-house training for one group runs as a full day, remote or on site.
         Materials stay with the participants.
@@ -80,20 +93,22 @@ ViennaRNA training from the developers
     - Long RNAs and comparative evidence, for viral genomes and conserved elements.
     - Suboptimal structures and folding landscapes.
 
-    .. Held back for the pre-announcement, restore when the dates are published.
+    The `mailing list </list/>`__ carries the dates of the advanced modules once they are set.
 
-       Four things stay outside every course. Tertiary structure prediction. Wet-lab work,
-       including probing library preparation. Building or engineering an analysis pipeline.
-       Design methodology, meaning how to arrive at a construct, as distinct from how to
-       read what a prediction says about one. The courses cover how far secondary structure
-       and ensembles carry a question before those become necessary.
+    Four things stay outside every course. Tertiary structure prediction. Wet-lab work,
+    including probing library preparation. Building or engineering an analysis pipeline.
+    Design methodology, meaning how to arrive at a construct, as distinct from how to
+    read what a prediction says about one. The courses cover how far secondary structure
+    and ensembles carry a question before those become necessary.
+
+    .. Held back until the structure review is open for commissions, then restore.
 
        An `RNA structure review </structure-review/>`__ is a separate service. Somebody who
        already has one specific molecule and a decision resting on it will get more from a
        review than from any course.
 
-       The worked examples are set in advance, because an introduction needs cases chosen
-       to make each point cleanly. Questions about your own molecule are welcome throughout.
+    The worked examples are set in advance, because an introduction needs cases chosen
+    to make each point cleanly. Questions about your own molecule are welcome throughout.
 
     Free material on the topic, in reading order on the
     `ViennaRNA in practice <https://michaelwolfinger.com/rna-structure-prediction/>`__
@@ -108,68 +123,63 @@ ViennaRNA training from the developers
 
     .. container:: kicker-sm
 
-      Waitlist
+      Register
 
     .. raw:: html
 
-      <form class="contact-form" method="post" id="viennarna-waitlist"
-            action="https://forms.rnaforecast.com/rnaf-waitlist-viennarna">
-        <p class="form-error" id="viennarna-error">Something was missing or not valid. Please check the fields and send again.</p>
-        <input type="hidden" name="topic" value="viennarna" />
+      <form class="contact-form" method="post" id="register"
+            action="https://forms.rnaforecast.com/rnaf-register-viennarna">
+        <p class="form-error" id="register-error">Something was missing or not valid. Please check the fields and send again.</p>
         <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="field">
-          <label for="viennarna-name">Name</label>
-          <input class="input" type="text" id="viennarna-name" name="name"
-                 autocomplete="name" />
+          <label for="register-cohort">Cohort <abbr title="required">*</abbr></label>
+          <select class="input" id="register-cohort" name="cohort" required>
+            <option value="">Choose one</option>
+            <option value="2027-02-08">8 and 9 February 2027</option>
+            <option value="2027-02-18">18 and 19 February 2027</option>
+          </select>
         </p>
         <p class="field">
-          <label for="viennarna-email">Email <abbr title="required">*</abbr></label>
-          <input class="input" type="email" id="viennarna-email" name="email"
+          <label for="register-name">Participant <abbr title="required">*</abbr></label>
+          <input class="input" type="text" id="register-name" name="name"
+                 autocomplete="name" required />
+        </p>
+        <p class="field">
+          <label for="register-email">Email <abbr title="required">*</abbr></label>
+          <input class="input" type="email" id="register-email" name="email"
                  autocomplete="email" required />
         </p>
         <p class="field">
-          <label for="viennarna-organization">Affiliation</label>
-          <input class="input" type="text" id="viennarna-organization" name="organization"
-                 autocomplete="organization" placeholder="Institute, company or group" />
+          <label for="register-organization">Institution <abbr title="required">*</abbr></label>
+          <input class="input" type="text" id="register-organization" name="organization"
+                 autocomplete="organization" required />
         </p>
         <p class="field">
-          <label for="viennarna-role">You are</label>
-          <select class="input" id="viennarna-role" name="role">
+          <label for="register-sector">Institution type <abbr title="required">*</abbr></label>
+          <select class="input" id="register-sector" name="sector" required>
             <option value="">Choose one</option>
-            <option value="experimental-lab">An experimental lab</option>
-            <option value="computational-group">A computational group</option>
-            <option value="biotech-industry">Biotech or industry</option>
-            <option value="doctoral-programme">A doctoral programme or course</option>
-            <option value="tool-developer">A tool developer</option>
-            <option value="other">Something else</option>
+            <option value="academic">Academic or non-profit research, EUR 390</option>
+            <option value="industry">Company, EUR 790</option>
           </select>
         </p>
         <p class="field">
-          <label for="viennarna-format">Preferred format</label>
-          <select class="input" id="viennarna-format" name="format">
-            <option value="">No preference yet</option>
-            <option value="remote">Remote</option>
-            <option value="on-site">On site</option>
-            <option value="either">Either</option>
-          </select>
+          <label for="register-vat">VAT ID <abbr title="required">*</abbr></label>
+          <input class="input" type="text" id="register-vat" name="vat_id"
+                 aria-describedby="register-vat-hint" required />
+          <span class="form-note" id="register-vat-hint">The institution's VAT identification number, for example ATU12345678. Institutions outside the EU give their tax number.</span>
         </p>
         <p class="field">
-          <label for="viennarna-group">Who would attend</label>
-          <select class="input" id="viennarna-group" name="group">
-            <option value="">Not sure yet</option>
-            <option value="just-me">Just me</option>
-            <option value="2-5">2 to 5 people</option>
-            <option value="6-12">6 to 12 people</option>
-            <option value="more-than-12">More than 12</option>
-          </select>
+          <label for="register-billing">Billing address <abbr title="required">*</abbr></label>
+          <textarea class="input" id="register-billing" name="billing" rows="4"
+                    autocomplete="street-address" required></textarea>
         </p>
         <p class="field">
-          <label for="viennarna-wish">What should it cover?</label>
-          <textarea class="input" id="viennarna-wish" name="wishes" rows="3"
-                    placeholder="Your sequences, your questions, the methods you want to see"></textarea>
+          <label for="register-po">Purchase order number</label>
+          <input class="input" type="text" id="register-po" name="po"
+                 placeholder="If your institution uses one" />
         </p>
-        <p class="form-note">You get one e-mail when a date is fixed and nothing else, and a reply to that e-mail takes you off the list.</p>
-        <button class="btn btn-primary btn-block" type="submit">Join the ViennaRNA waitlist</button>
+        <p class="form-note">Seats are confirmed by personal reply in the order registrations arrive. The invoice follows the confirmation. Cancellation is free up to one month before the course.</p>
+        <button class="btn btn-primary btn-block" type="submit">Register</button>
         <p class="form-note form-fallback">Problems with the form? Email
           <a href="mailto:hello@rnaforecast.com">hello&#64;rnaforecast.com</a>.</p>
       </form>

@@ -74,6 +74,10 @@ SITE_HOST = 'rnaforecast.com'
 
 ALLOWED_HOSTS = {SITE_HOST}
 
+# Turnstile is checked by exact URL rather than by host, and only where a widget is on
+# the page; the privacy notice discloses it.
+TURNSTILE_SCRIPT_URL = 'https://challenges.cloudflare.com/turnstile/v0/api.js'
+
 # A form action is a data flow, not a subresource: a new host here needs a
 # matching disclosure in the privacy notice.
 FORM_ACTION_HOSTS = {SITE_HOST, 'forms.rnaforecast.com'}
@@ -91,6 +95,8 @@ FORMS = {
     'rnaf-waitlist-viennarna': WAITLIST_FIELDS,
     'rnaf-waitlist-local-ai-tools': WAITLIST_FIELDS,
     'rnaf-waitlist-review': WAITLIST_FIELDS,
+    'rnaf-register-viennarna': frozenset({'name', 'email', 'organization', 'cohort',
+                                          'sector', 'vat_id', 'billing', 'po'}),
     'rnaf-list': frozenset({'email'}),
 }
 HONEYPOT = '_honey'
@@ -228,6 +234,11 @@ def check_page(root, page, problems):
 
             host = urlsplit(ref).netloc
             if host and host != SITE_HOST:
+                # The one third-party script the site loads: Turnstile, and only on a page
+                # whose form carries the widget, so it cannot creep onto pages without one.
+                if (tag == 'script' and ref == TURNSTILE_SCRIPT_URL
+                        and 'class="cf-turnstile"' in source):
+                    continue
                 if tag in SUBRESOURCE_TAGS and host not in ALLOWED_HOSTS:
                     problems.append(
                         f'{shown}: third-party request to {host} ({ref})')

@@ -308,30 +308,86 @@ R_PAGE_GRAPHS = {
                                {"@type": "ListItem", "position": 2,
                                 "item": {"@id": "/training/#local-ai-tools"}}]},
         },
-        # Courses in preparation: no Offer and no CourseInstance on purpose,
-        # since nothing is scheduled or bookable yet. Add both when it is.
+        # The base module is scheduled and bookable, so it carries an Offer and one
+        # CourseInstance per cohort. The price excludes VAT: seats are sold to
+        # institutions and invoiced.
         {
             "@type": "Course",
             "@id": "/training/#viennarna",
             "url": "/training/#viennarna",
-            "name": "ViennaRNA and computational RNA design",
-            "description": "Hands-on training for research groups: RNA "
-                           "secondary structure and the Boltzmann ensemble, "
-                           "probing data as soft constraints, folding "
-                           "kinetics, accessibility, and design review before "
-                           "synthesis. Half day to full day, remote or on site.",
+            "name": "Folding and the ensemble, the ViennaRNA base module",
+            "description": "ViennaRNA training from the developers. RNA "
+                           "secondary structure and the Boltzmann ensemble: "
+                           "what RNAfold computes, partition function folding, "
+                           "pair probabilities, and which of MFE, centroid and "
+                           "MEA to report. Two afternoons, live and remote.",
             "provider": {"@id": "#organization"},
             "instructor": {"@id": "#michael-t-wolfinger"},
-            "courseMode": ["online", "onsite"],
+            "courseMode": ["online"],
+            "offers": [
+                {"@type": "Offer",
+                 "name": "Academic launch price",
+                 "description": "Universities, university hospitals and public or non-profit research institutes.",
+                 "category": "Paid",
+                 "price": "390",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "UnitPriceSpecification",
+                     "price": "390",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False,
+                     "referenceQuantity": {"@type": "QuantitativeValue",
+                                           "value": 1, "unitText": "participant"}},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/training/#register"},
+                {"@type": "Offer",
+                 "name": "Industry launch price",
+                 "description": "Companies, start-ups included.",
+                 "category": "Paid",
+                 "price": "790",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "UnitPriceSpecification",
+                     "price": "790",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False,
+                     "referenceQuantity": {"@type": "QuantitativeValue",
+                                           "value": 1, "unitText": "participant"}},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/training/#register"},
+            ],
+            "hasCourseInstance": [
+                {"@type": "CourseInstance",
+                 "name": "Cohort of 8 and 9 February 2027",
+                 "courseMode": "online",
+                 "courseWorkload": "PT7H",
+                 "startDate": "2027-02-08T14:00:00+01:00",
+                 "endDate": "2027-02-09T17:30:00+01:00",
+                 "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                 "location": {"@type": "VirtualLocation", "url": "/training/"},
+                 "maximumAttendeeCapacity": 4,
+                 "instructor": {"@id": "#michael-t-wolfinger"}},
+                {"@type": "CourseInstance",
+                 "name": "Cohort of 18 and 19 February 2027",
+                 "courseMode": "online",
+                 "courseWorkload": "PT7H",
+                 "startDate": "2027-02-18T14:00:00+01:00",
+                 "endDate": "2027-02-19T17:30:00+01:00",
+                 "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                 "location": {"@type": "VirtualLocation", "url": "/training/"},
+                 "maximumAttendeeCapacity": 4,
+                 "instructor": {"@id": "#michael-t-wolfinger"}},
+            ],
             "inLanguage": "en",
             "teaches": ["RNA secondary structure prediction", "ViennaRNA",
-                        "RNA folding kinetics", "RNA design"],
+                        "Partition function folding", "Base pair probabilities"],
             "educationalLevel": "Intermediate",
             "audience": {"@type": "EducationalAudience",
                          "educationalRole": "researcher",
                          "audienceType": "Experimental RNA labs, biotech "
                                          "teams, doctoral programmes"},
         },
+        # Still in preparation: no Offer and no CourseInstance until it is bookable.
         {
             "@type": "Course",
             "@id": "/training/#local-ai-tools",
@@ -579,6 +635,11 @@ SITEMAP = {
 # preview Worker can be tried by changing one line. scripts/check_build.py
 # fails a form that posts anywhere else or to an unknown form id.
 FORM_HANDLER = 'https://forms.rnaforecast.com'
+
+# Turnstile sitekey for every form posting to the handler (plugins/semantics.py inserts
+# the widget). The sitekey is public by design; the secret lives only in the Worker.
+# Empty means no widget, so the site builds and deploys unchanged until a widget exists.
+TURNSTILE_SITEKEY = '0x4AAAAAAGpnQUe-NLENbDSU'
 
 # Search Console token; empty means no meta tag. A DNS TXT record verifies
 # the whole domain instead and survives redesigns.

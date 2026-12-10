@@ -217,6 +217,56 @@ def route_forms(content, handler):
     return routed, count
 
 
+# Turnstile, the check that a form was sent by a browser a person is using. The handler
+# refuses a post without a valid token once its secret is set. Each form id maps to the
+# action its widget is rendered with, mirroring `turnstile:` in src/forms.js of the
+# handler, which checks that the token was issued for exactly this form.
+TURNSTILE_SCRIPT = ('<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" '
+                    'async defer></script>')
+TURNSTILE_ACTIONS = {
+    'rnaf-contact': 'contact',
+    'rnaf-register-viennarna': 'register',
+    'rnaf-waitlist-viennarna': 'waitlist',
+    'rnaf-waitlist-local-ai-tools': 'waitlist',
+    'rnaf-waitlist-review': 'waitlist',
+    'rnaf-list': 'list',
+}
+HANDLER_FORM = re.compile(
+    r'<form\b[^>]*action="[^"]*/(?P<id>[\w-]+)"[^>]*>.*?</form>', re.S)
+SUBMIT = re.compile(r'<button\b[^>]*type="submit"', re.S)
+
+
+def protect_forms(content, sitekey):
+    """Put a Turnstile widget into every form posting to the handler, before its submit
+    button, and load the script once. No sitekey, no change: the setting is empty until a
+    widget exists, so the site builds and deploys the same as before."""
+    if not sitekey:
+        return content, 0
+    count = 0
+
+    def widget(match):
+        nonlocal count
+        form_id = match.group('id')
+        action = TURNSTILE_ACTIONS.get(form_id)
+        if action is None or 'cf-turnstile' in match.group(0):
+            return match.group(0)
+        count += 1
+        box = (f'<div class="cf-turnstile" data-sitekey="{sitekey}" '
+               f'data-action="{action}" data-size="flexible"></div>\n'
+               '<noscript><p class="form-note">This form needs JavaScript for its spam '
+               'check. Without it, please write by e-mail instead.</p></noscript>\n')
+        form = match.group(0)
+        submit = SUBMIT.search(form)
+        at = submit.start() if submit else form.rindex('</form>')
+        return form[:at] + box + form[at:]
+
+    content = HANDLER_FORM.sub(widget, content)
+    if count:
+        first = content.index('<div class="cf-turnstile"')
+        content = content[:first] + TURNSTILE_SCRIPT + '\n' + content[first:]
+    return content, count
+
+
 def apply(generator):
     for item in list(getattr(generator, 'pages', [])) + \
                 list(getattr(generator, 'articles', [])):
@@ -240,6 +290,12 @@ def apply(generator):
         if forms:
             item._content = routed
             logger.info('semantics: routed %s form(s) on %s', forms, item.slug)
+
+        protected, widgets = protect_forms(
+            item._content, generator.settings.get('TURNSTILE_SITEKEY'))
+        if widgets:
+            item._content = protected
+            logger.info('semantics: Turnstile on %s form(s) on %s', widgets, item.slug)
 
 
 def register():

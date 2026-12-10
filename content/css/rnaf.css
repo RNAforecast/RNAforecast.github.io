@@ -1211,3 +1211,6 @@ a.m-footnote:hover { text-decoration: underline; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; color: #555; }
   article > section { break-inside: avoid-page; }
 }
+
+/* A hint under a single field, e.g. what the VAT ID field accepts. */
+.field .form-note { display: block; margin: 4px 0 0; }

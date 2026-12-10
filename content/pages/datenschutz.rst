@@ -28,7 +28,9 @@ Website Google Analytics 4 und misst die Nutzung pseudonym. Google setzt dann di
 **Kontaktformular und E-Mail.** Ihre Angaben werden zur Beantwortung Ihrer Anfrage verwendet.
 Sie werden in einer Datenbank bei Cloudflare gespeichert und über Resend zugestellt.
 Zur Spamabwehr werden zusätzlich ein Hashwert Ihrer IP-Adresse und Ihr User-Agent
-gespeichert. Pflichtangaben sind für die Antwort erforderlich, alles andere ist freiwillig
+gespeichert. Seiten mit einem Formular laden außerdem Cloudflare Turnstile, das prüft,
+ob ein Mensch das Formular absendet. Dafür verarbeitet Cloudflare technische Merkmale Ihres
+Browsers und Ihre IP-Adresse. Den dabei erzeugten Prüfwert speichert RNA Forecast nicht. Pflichtangaben sind für die Antwort erforderlich, alles andere ist freiwillig
 (Art. 6 Abs. 1 lit. b, sonst lit. f DSGVO).
 
 **Warteliste.** E-Mail-Adresse, und freiwillig Name, Zugehörigkeit und gewünschtes Format.
