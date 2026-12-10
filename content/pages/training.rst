@@ -107,8 +107,8 @@ ViennaRNA training from the developers
        already has one specific molecule and a decision resting on it will get more from a
        review than from any course.
 
-    The worked examples are set in advance, because an introduction needs cases chosen
-    to make each point cleanly. Questions about your own molecule are welcome throughout.
+    The worked examples are set in advance so that their difficulty follows the material.
+    Questions about your own molecule are welcome throughout.
 
     Free material on the topic, in reading order on the
     `ViennaRNA in practice <https://michaelwolfinger.com/rna-structure-prediction/>`__
