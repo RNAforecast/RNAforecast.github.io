@@ -114,7 +114,13 @@
         in a page view that already loaded gtag: without it the library writes _ga
         back after the clean-up and the jar is dirty again before any reload. -#}
     function off(){try{window['ga-disable-'+ID]=true;}catch(e){} clearGa();}
+    {#- load() runs only with consent, so it lifts the opt-out that off() sets on a page
+        shown before any answer. Without this a first visit that accepts loads gtag with
+        ga-disable still true and records nothing, which lost the first page view of every
+        new visitor from 6 to 11 December 2026. It comes before the guard so that
+        accepting again after a withdrawal in the same page view re-enables GA too. -#}
     function load(){
+      try{window['ga-disable-'+ID]=false;}catch(e){}
       if(window.rnafGaLoaded)return; window.rnafGaLoaded=true;
       window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);};
       gtag('js',new Date()); gtag('config',ID);
