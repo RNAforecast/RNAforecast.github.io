@@ -42,7 +42,7 @@
   </figure>
 </div>
 {% else %}
-<div class="hero">
+<div class="hero{% if page.hero_facts %} hero-has-facts{% endif %}">
   {% if page.hero_kicker %}<span class="kicker">{{ page.hero_kicker|e }}</span>{% endif %}
   <h1>{{ page.hero_title|default(page.title, true)|e }}</h1>
   {% if page.hero_sub %}<div class="hero-sub">{{ page.hero_sub|e }}</div>{% endif %}
@@ -50,6 +50,14 @@
   <div class="hero-links">{{ page.hero_links }}</div>
   {% endif %}
   {% if page.hero_lead %}<p class="hero-lead">{{ page.hero_lead|e }}</p>{% endif %}
+  {#- :hero_facts: Label: value | Label: value  (the key facts, readable on a phone without scrolling) -#}
+  {% if page.hero_facts %}
+  <dl class="hero-facts">
+    {% for item in page.hero_facts.split('|') %}{% set kv = item.split(':', 1) %}
+    <div><dt>{{ kv[0]|trim|e }}</dt><dd>{{ kv[1]|trim|e }}</dd></div>
+    {% endfor %}
+  </dl>
+  {% endif %}
   {% if page.hero_actions %}
   <div class="hero-actions">{{ page.hero_actions }}</div>
   {% endif %}

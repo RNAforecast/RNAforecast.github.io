@@ -401,6 +401,22 @@ table tbody tr:hover { background: color-mix(in srgb, var(--color-text) 4%, tran
 .hero:not(:has(.hero-sub)) .kicker { letter-spacing: 0.1em; margin-bottom: 18px; }
 .hero:not(:has(.hero-sub)) h1 { font-size: clamp(38px, 7vw, 84px); max-width: 16ch; }
 .hero:not(:has(.hero-sub)) .hero-lead { max-width: 66ch; margin-top: 26px; }
+.hero-facts { margin: 24px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 32px; max-width: 760px; border-top: 1px solid var(--color-divider); padding-top: 18px; }
+.hero-facts div { margin: 0; }
+.hero-facts dt { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-65); margin: 0 0 2px; }
+.hero-facts dd { margin: 0; font-size: 16px; line-height: 1.4; }
+.hero-has-facts .hero-actions { margin-top: 24px; }
+@media (max-width: 700px) {
+  .hero.hero-has-facts { padding-top: 24px; }
+  .hero.hero-has-facts .kicker { margin-bottom: 10px; }
+  .hero.hero-has-facts h1 { font-size: 30px; line-height: 1.05; }
+  .hero.hero-has-facts .hero-lead { margin-top: 12px; font-size: 16px; line-height: 1.45; }
+  .hero-facts { grid-template-columns: 1fr; gap: 8px; margin-top: 16px; padding-top: 12px; }
+  .hero-facts div { display: grid; grid-template-columns: 5.5em 1fr; gap: 8px; align-items: baseline; }
+  .hero-facts dt { font-size: 11px; margin: 0; }
+  .hero-facts dd { font-size: 15px; }
+  .hero-has-facts .hero-actions { margin-top: 16px; }
+}
 
 /* — page lead —
    An introductory paragraph before the first section, the page-level
