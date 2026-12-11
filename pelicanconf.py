@@ -97,8 +97,7 @@ M_LINKS_NAVBAR1 = [('Research', '/research/', 'research'),
                    ('About', '/about/', 'about'),
                    ('Contact', '/#contact', '')]
 
-R_FOOTER_TAGLINE = ('Independent research platform · Computational RNA biology '
-                    '· Purkersdorf / Vienna, Austria')
+R_FOOTER_TAGLINE = ('Computational RNA biology · Purkersdorf / Vienna, Austria')
 
 R_FOOTER_LINKS = [('Home', '/'),
                   ('Research', '/research/'),
@@ -230,7 +229,7 @@ R_SITE_GRAPH = [
                  "url": "/static/images/RNAF_logo1.png",
                  "width": 1000, "height": 299},
         "email": "hello@rnaforecast.com",
-        "description": "Independent research platform for computational RNA "
+        "description": "Company for computational RNA "
                        "biology, covering original research, software "
                        "development, collaboration and advanced training.",
         "foundingDate": "2023",
@@ -269,7 +268,7 @@ R_SITE_GRAPH = [
         "publisher": {"@id": "#organization"},
     },
     {
-        # The home page is about the platform, not the person; ProfilePage
+        # The home page is about the company, not the person; ProfilePage
         # belongs on /about/, in R_PAGE_GRAPHS below.
         "@type": "WebPage",
         "@id": "#webpage",

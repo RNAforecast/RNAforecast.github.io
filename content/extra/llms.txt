@@ -1,13 +1,13 @@
 # RNA Forecast
 
-> The independent research platform of Michael T. Wolfinger, computational RNA
+> The company of Michael T. Wolfinger, computational RNA
 > biologist, Vienna, Austria. Research on RNA structure prediction and folding
 > kinetics, structure-aware RNA design, RNA–protein recognition, structured
 > viral RNAs, molecular evolution, and the open scientific software that
 > supports them.
 
-Michael T. Wolfinger (ORCID 0000-0003-0925-5205) is the researcher behind the
-platform. Work published under the RNA Forecast affiliation dates from 2023.
+Michael T. Wolfinger (ORCID 0000-0003-0925-5205) founded and runs the
+company. Work published under the RNA Forecast affiliation dates from 2023.
 Every page is static HTML and requires no JavaScript to read; email
 addresses are shown as plain text.
 

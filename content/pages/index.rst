@@ -4,14 +4,14 @@ Home
 :title: RNA Forecast | RNA structure prediction, RNA design and training
 :url:
 :save_as: index.html
-:description: Computational RNA biology research platform in Vienna: RNA structure prediction, folding kinetics, RNA design, viral RNA and hands-on training.
+:description: Computational RNA biology company in Vienna: RNA structure prediction, folding kinetics, RNA design, viral RNA and hands-on training.
 :referrer: no-referrer-when-downgrade
-:summary: Independent research platform for computational RNA biology. Research, software, collaboration and training.
-:hero_kicker: Independent research platform
+:summary: Company for computational RNA biology. Research, software, collaboration and training.
+:hero_kicker: Computational RNA biology · Vienna
 :hero_title: RNA Forecast
 :hero_sub: Computational RNA Biology
 :hero_links: `Research </research/>`__ `Publications </publications/>`__ `Software <#software>`__ `Collaborations <#collaborations>`__
-:hero_lead: RNA Forecast is Michael T. Wolfinger's independent platform for research in computational RNA biology. It brings together work on RNA structure and folding, viral RNA biology, molecular evolution, RNA engineering, computational methods, and open scientific software.
+:hero_lead: RNA Forecast is Michael T. Wolfinger's company for computational RNA biology. It brings together work on RNA structure and folding, viral RNA biology, molecular evolution, RNA engineering, computational methods, and open scientific software.
 :hero_actions: `Research themes </research/>`__ `Publications </publications/>`__
 :hero_image: static/images/hero-rna.jpg
 :hero_image_webp: static/images/hero-rna.webp
@@ -415,9 +415,9 @@ Michael T. Wolfinger
 
     Computational RNA biologist. His research covers RNA structure prediction and folding kinetics, structure-aware RNA design, RNA-protein recognition and structured viral RNAs. Much of it centres on RNAs whose function comes from their structure rather than from their sequence alone.
 
-    He is an independent Principal Investigator, leading research projects as well as collaborative projects with the Theoretical Biochemistry Group at the University of Vienna, a long-standing centre of RNA bioinformatics and home of the ViennaRNA Package. In 2023 and 2024 he was a visiting professor at the University of Freiburg.
+    He is an independent Principal Investigator and associated with the Theoretical Biochemistry Group at the University of Vienna, a long-standing centre of RNA bioinformatics and home of the ViennaRNA Package. In 2023 and 2024 he was a visiting professor at the University of Freiburg.
 
-    He pursues his independent research through RNA Forecast, his platform for research, software development, scientific collaborations, and teaching activities.
+    He pursues his independently led research through RNA Forecast, his company for research, software development, scientific collaborations and training.
 
     .. container:: hero-actions
 
