@@ -97,6 +97,9 @@ FORMS = {
     'rnaf-waitlist-review': WAITLIST_FIELDS,
     'rnaf-register-viennarna': frozenset({'name', 'email', 'organization', 'cohort',
                                           'sector', 'vat_id', 'billing', 'po'}),
+    'rnaf-register-local-ai-tools': frozenset({'name', 'email', 'organization', 'cohort',
+                                               'sector', 'vat_id', 'billing', 'po',
+                                               'wishes'}),
     'rnaf-list': frozenset({'email'}),
 }
 HONEYPOT = '_honey'

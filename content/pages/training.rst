@@ -187,125 +187,18 @@ Folding and the ensemble
 
 .. _local-ai-tools:
 
-Local AI coding tools for research groups and small teams
----------------------------------------------------------
+Local AI coding tools for research groups
+-----------------------------------------
 
 .. container:: kicker
 
-  In preparation
+  Thursday 11 February 2027
 
-.. container:: split
-
-  .. container:: split-main
-
-    The setup guides this course is built on are published and maintained on
-    michaelwolfinger.com. The course itself is in preparation and will run as
-    a live half-day cohort, updated for every run because the tools change
-    monthly.
-
-    A scientist's workshop on running coding agents, Claude Code, OpenAI
-    Codex CLI, OpenCode and pi, against models that run on your own hardware
-    with LM Studio, Ollama or an exo cluster across several machines, on Apple
-    Silicon and on Linux with NVIDIA or AMD GPUs, with notes for Windows. For
-    research groups and small teams whose unpublished data, manuscripts and code must
-    not leave the machine.
-
-    Every participant leaves with a working setup on their own laptop or against the
-    group's server, and with the judgement to keep it working as the tools change.
-
-    - Hardware and model choice. What fits in 16, 24, 32 and 64 GB with measured memory
-      needs, tool calling as the property that decides whether a model is usable at all
-      and how to check it instead of trusting the agent's report, and context size as
-      the second limit.
-    - Setup on macOS and Linux, with the differences on Windows. LM Studio, Ollama, the
-      environment variables, and the context length that breaks most sessions.
-    - A research workflow. Scripts and analysis notebooks, tests as the safety net,
-      ``AGENTS.md`` and ``CLAUDE.md`` for durable instructions, reading diffs.
-    - Where local models fall short of hosted ones, how that shows up in practice, and
-      how to work around it.
-    - Privacy and cost. What leaves the machine under each configuration, the telemetry
-      switches, and what a GPU box costs against a year of API spend.
-
-    Participants need a laptop with 16 GB or more, or access to a group machine, and
-    some comfort with a terminal. The cohort runs live for half a day, 6 to 12
-    participants, remote or on site.
-
-    The guides:
-    `Claude Code with a local model on Apple Silicon <https://michaelwolfinger.com/blog/2026/claude-code-local-llm-apple-silicon/>`__,
-    `Claude Code with Ollama <https://michaelwolfinger.com/blog/2026/claude-code-ollama-local-llm/>`__,
-    `Codex CLI with LM Studio, Ollama or exo <https://michaelwolfinger.com/blog/2026/codex-cli-local-model-lm-studio-ollama/>`__,
-    `four coding agents against ten local models <https://michaelwolfinger.com/blog/2026/coding-agents-local-models-exo-cluster/>`__
-    and `a reproducible data analysis with a local model <https://michaelwolfinger.com/blog/2026/claude-code-scientific-data-analysis/>`__.
-
-  .. container:: blueprint
-
-    .. container:: kicker-sm
-
-      Waitlist
-
-    .. raw:: html
-
-      <form class="contact-form" method="post" id="waitlist"
-            action="https://forms.rnaforecast.com/rnaf-waitlist-local-ai-tools">
-        <p class="form-error" id="local-ai-tools-error">Something was missing or not valid. Please check the fields and send again.</p>
-        <input type="hidden" name="topic" value="local-ai-tools" />
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <p class="field">
-          <label for="local-ai-tools-name">Name</label>
-          <input class="input" type="text" id="local-ai-tools-name" name="name"
-                 autocomplete="name" />
-        </p>
-        <p class="field">
-          <label for="local-ai-tools-email">Email <abbr title="required">*</abbr></label>
-          <input class="input" type="email" id="local-ai-tools-email" name="email"
-                 autocomplete="email" required />
-        </p>
-        <p class="field">
-          <label for="local-ai-tools-organization">Affiliation</label>
-          <input class="input" type="text" id="local-ai-tools-organization" name="organization"
-                 autocomplete="organization" placeholder="Institute, company or group" />
-        </p>
-        <p class="field">
-          <label for="local-ai-tools-role">You are</label>
-          <select class="input" id="local-ai-tools-role" name="role">
-            <option value="">Choose one</option>
-            <option value="experimental-lab">An experimental lab</option>
-            <option value="computational-group">A computational group</option>
-            <option value="biotech-industry">Biotech or industry</option>
-            <option value="doctoral-programme">A doctoral programme or course</option>
-            <option value="tool-developer">A tool developer</option>
-            <option value="other">Something else</option>
-          </select>
-        </p>
-        <p class="field">
-          <label for="local-ai-tools-format">Preferred format</label>
-          <select class="input" id="local-ai-tools-format" name="format">
-            <option value="">No preference yet</option>
-            <option value="remote">Remote</option>
-            <option value="on-site">On site</option>
-            <option value="either">Either</option>
-          </select>
-        </p>
-        <p class="field">
-          <label for="local-ai-tools-group">Who would attend</label>
-          <select class="input" id="local-ai-tools-group" name="group">
-            <option value="">Not sure yet</option>
-            <option value="just-me">Just me</option>
-            <option value="2-5">2 to 5 people</option>
-            <option value="6-12">6 to 12 people</option>
-            <option value="more-than-12">More than 12</option>
-          </select>
-        </p>
-        <p class="field">
-          <label for="local-ai-tools-wish">What should it cover?</label>
-          <textarea class="input" id="local-ai-tools-wish" name="wishes" rows="3"
-                    placeholder="Your hardware, your workflow, what must stay on the machine"></textarea>
-        </p>
-        <p class="form-note">You get one e-mail when a date is fixed and nothing else, and a reply to that e-mail takes you off the list.</p>
-        <button class="btn btn-primary btn-block" type="submit">Join the local AI tools waitlist</button>
-        <p class="form-note form-fallback">Problems with the form? Email
-          <a href="mailto:hello@rnaforecast.com">hello&#64;rnaforecast.com</a>.</p>
-      </form>
+A half-day live demonstration of what coding agents can do with models on consumer
+hardware, on examples from computational biology, for groups whose unpublished data and
+code must not leave the machine. Online, 14:00 to 18:00 Vienna time, at most twelve
+participants. Programme, price and registration are on
+`its own page </training/local-ai-tools/>`__.
 
 .. container:: closing
 

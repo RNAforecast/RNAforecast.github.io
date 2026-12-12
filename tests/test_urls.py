@@ -19,7 +19,8 @@ RETIRED = set()
 
 # URLs added since the fixture: new pages, new Insights. Update the fixture
 # and empty this set once they are live.
-ADDED = {'https://rnaforecast.com/list/', 'https://rnaforecast.com/structure-review/'}
+ADDED = {'https://rnaforecast.com/list/', 'https://rnaforecast.com/structure-review/',
+         'https://rnaforecast.com/training/local-ai-tools/'}
 
 
 def fixture_urls():

@@ -226,6 +226,7 @@ TURNSTILE_SCRIPT = ('<script src="https://challenges.cloudflare.com/turnstile/v0
 TURNSTILE_ACTIONS = {
     'rnaf-contact': 'contact',
     'rnaf-register-viennarna': 'register',
+    'rnaf-register-local-ai-tools': 'register',
     'rnaf-waitlist-viennarna': 'waitlist',
     'rnaf-waitlist-local-ai-tools': 'waitlist',
     'rnaf-waitlist-review': 'waitlist',

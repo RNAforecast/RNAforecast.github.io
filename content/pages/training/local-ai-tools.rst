@@ -1,0 +1,135 @@
+Local AI coding tools
+#####################
+
+:title: Local AI coding tools for research groups | RNA Forecast
+:slug: training/local-ai-tools
+:description: Half-day live demonstration of coding agents on local models, with computational biology examples. Online, 11 February 2027.
+:referrer: no-referrer-when-downgrade
+:summary: A half-day live demonstration of what coding agents, Claude Code, Codex CLI, OpenCode and pi, can do with models on consumer hardware, served by LM Studio, Ollama and exo, on examples from computational biology. Model choice, a research workflow, privacy and cost. The first cohort runs online on Thursday 11 February 2027, 14:00 to 18:00 Vienna time.
+:og_type: website
+:hero_kicker: Training
+:hero_title: Local AI coding tools for research groups
+:hero_lead: A half-day live demonstration of what coding agents can do with models on consumer hardware, on examples from computational biology, for groups whose unpublished data and code must not leave the machine.
+:hero_facts: Date: Thursday 11 February 2027 | Format: Live online demonstration, one afternoon, 14:00–18:00 Vienna time | Group: At most twelve participants | Price: EUR 290 academic, EUR 590 companies, plus tax
+:hero_actions: `Register for 11 February <#register-local-ai>`__ `What it covers <#local-ai-tools>`__
+
+.. _local-ai-tools:
+
+What the session covers
+-----------------------
+
+.. container:: split
+
+  .. container:: split-main
+
+    The first cohort runs live and remote on Thursday 11 February 2027, from 14:00 to
+    18:00 Vienna time (CET), European afternoon and North American morning.
+
+    The session is a live demonstration that shows what can be done
+    today with models that run on consumer hardware, i.e. a single Mac or Linux box
+    or a cluster of several machines, served by LM Studio, Ollama and
+    exo, and driven by the coding agents Claude Code, OpenAI Codex CLI, OpenCode and pi.
+    Every example comes from computational biology, with real scientific code and data.
+
+    It is meant for research groups and small teams whose unpublished data, manuscripts
+    and code must not leave their own machines, and who want to judge whether local
+    models are good enough for their work before they invest in hardware or setup time.
+
+    - Hardware and model choice. What fits in 16, 24, 32 and 64 GB with measured memory
+      needs, tool calling as the property that decides whether a model is usable at all
+      and how to check it instead of trusting the agent's report, and context size as
+      the second limit.
+    - A research workflow on a computational biology task. Scripts and analysis
+      notebooks, tests as the safety net, ``AGENTS.md`` and ``CLAUDE.md`` for durable
+      instructions, reading diffs.
+    - Where local models fall short of hosted ones, how that shows up on scientific
+      code, and how to work around it.
+    - Privacy and cost. What leaves the machine under each configuration, the telemetry
+      switches, and what a GPU box costs against a year of API spend.
+
+    The launch price per participant is EUR 290 for academic and non-profit research
+    institutions and EUR 590 for companies, plus 20 % VAT for institutions in Austria and
+    plus applicable tax for institutional customers outside Austria. Seats are sold to institutions and invoiced, each
+    registration is confirmed personally before the invoice is issued, and cancellation
+    is free up to one month before the course. After that the full price is due.
+
+    The session shows the tools at work and does not walk through installing them.
+    For setting them up afterwards, the published guides below are the place to start.
+    The session is updated for every run, because the tools change constantly.
+
+    The guides:
+    `Claude Code with a local model on Apple Silicon <https://michaelwolfinger.com/blog/2026/claude-code-local-llm-apple-silicon/>`__,
+    `Claude Code with Ollama <https://michaelwolfinger.com/blog/2026/claude-code-ollama-local-llm/>`__,
+    `Codex CLI with LM Studio, Ollama or exo <https://michaelwolfinger.com/blog/2026/codex-cli-local-model-lm-studio-ollama/>`__,
+    `four coding agents against ten local models <https://michaelwolfinger.com/blog/2026/coding-agents-local-models-exo-cluster/>`__
+    and `a reproducible data analysis with a local model <https://michaelwolfinger.com/blog/2026/claude-code-scientific-data-analysis/>`__.
+
+  .. container:: blueprint
+
+    .. container:: kicker-sm
+
+      Register
+
+    .. raw:: html
+
+      <form class="contact-form" method="post" id="register-local-ai"
+            action="https://forms.rnaforecast.com/rnaf-register-local-ai-tools">
+        <p class="form-error" id="register-local-ai-error">Something was missing or not valid. Please check the fields and send again.</p>
+        <input type="hidden" name="cohort" value="2027-02-11" />
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="field">
+          <label for="local-ai-name">Participant <abbr title="required">*</abbr></label>
+          <input class="input" type="text" id="local-ai-name" name="name"
+                 autocomplete="name" required />
+        </p>
+        <p class="field">
+          <label for="local-ai-email">Email <abbr title="required">*</abbr></label>
+          <input class="input" type="email" id="local-ai-email" name="email"
+                 autocomplete="email" required />
+        </p>
+        <p class="field">
+          <label for="local-ai-organization">Institution <abbr title="required">*</abbr></label>
+          <input class="input" type="text" id="local-ai-organization" name="organization"
+                 autocomplete="organization" required />
+        </p>
+        <p class="field">
+          <label for="local-ai-sector">Institution type <abbr title="required">*</abbr></label>
+          <select class="input" id="local-ai-sector" name="sector" required>
+            <option value="">Choose one</option>
+            <option value="academic">Academic or non-profit research, EUR 290</option>
+            <option value="industry">Company, EUR 590</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="local-ai-vat">VAT ID <abbr title="required">*</abbr></label>
+          <input class="input" type="text" id="local-ai-vat" name="vat_id"
+                 aria-describedby="local-ai-vat-hint" required />
+          <span class="form-note" id="local-ai-vat-hint">The institution's VAT identification number, for example ATU12345678. Institutions outside the EU give their tax number.</span>
+        </p>
+        <p class="field">
+          <label for="local-ai-billing">Billing address <abbr title="required">*</abbr></label>
+          <textarea class="input" id="local-ai-billing" name="billing" rows="4"
+                    autocomplete="street-address" required></textarea>
+        </p>
+        <p class="field">
+          <label for="local-ai-po">Purchase order number</label>
+          <input class="input" type="text" id="local-ai-po" name="po"
+                 placeholder="If your institution uses one" />
+        </p>
+        <p class="field">
+          <label for="local-ai-wish">What would you like to see?</label>
+          <textarea class="input" id="local-ai-wish" name="wishes" rows="3"
+                    placeholder="A kind of task, a model or an agent you are considering"></textarea>
+        </p>
+        <p class="form-note">Seats are confirmed by personal reply in the order registrations arrive. The invoice follows the confirmation. Cancellation is free up to one month before the course.</p>
+        <button class="btn btn-primary btn-block" type="submit">Register for 11 February</button>
+        <p class="form-note form-fallback">Problems with the form? Email
+          <a href="mailto:hello@rnaforecast.com">hello&#64;rnaforecast.com</a>.</p>
+      </form>
+
+.. container:: closing
+
+  Questions about the session, or a group with a specific need:
+  `hello@rnaforecast.com <mailto:hello@rnaforecast.com>`__
+  or the `contact form </#contact>`__. ViennaRNA training from the developers is on the
+  `training page </training/>`__.

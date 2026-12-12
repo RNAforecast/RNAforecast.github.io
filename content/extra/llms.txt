@@ -32,9 +32,13 @@ addresses are shown as plain text.
   design](https://rnaforecast.com/insights/rna-structure-before-the-experiment/):
   Insight 1, 21 September 2026, doi:10.5281/zenodo.22872982. The same text is
   deposited as a PDF working paper on Zenodo and served beside the page.
-- [Training](https://rnaforecast.com/training/): two hands-on formats for
-  research groups, both in preparation with a waitlist each: ViennaRNA and
-  computational RNA design, and local AI coding tools for research groups.
+- [Training](https://rnaforecast.com/training/): ViennaRNA training from the
+  developers. The base module, Folding and the ensemble, runs online on 8–9 and
+  18–19 February 2027, for at most four participants per cohort.
+- [Local AI coding tools](https://rnaforecast.com/training/local-ai-tools/): a
+  half-day live demonstration, not hands-on, of coding agents with models on
+  consumer hardware (LM Studio, Ollama, exo), on computational biology examples,
+  online on 11 February 2027, for at most twelve participants.
 - [About](https://rnaforecast.com/about/): biography, research interests,
   scientific positions and service, teaching, and contact details.
 

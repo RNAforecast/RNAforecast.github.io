@@ -305,7 +305,8 @@ R_PAGE_GRAPHS = {
                                {"@type": "ListItem", "position": 1,
                                 "item": {"@id": "/training/#viennarna"}},
                                {"@type": "ListItem", "position": 2,
-                                "item": {"@id": "/training/#local-ai-tools"}}]},
+                                "name": "Local AI coding tools for research groups",
+                                "url": "/training/local-ai-tools/"}]},
         },
         # The base module is scheduled and bookable, so it carries an Offer and one
         # CourseInstance per cohort. The price excludes VAT: seats are sold to
@@ -386,19 +387,74 @@ R_PAGE_GRAPHS = {
                          "audienceType": "Experimental RNA labs, biotech "
                                          "teams, doctoral programmes"},
         },
-        # Still in preparation: no Offer and no CourseInstance until it is bookable.
+    ],
+    "training/local-ai-tools": [
+        {
+            "@type": "WebPage",
+            "@id": "/training/local-ai-tools/#webpage",
+            "url": "/training/local-ai-tools/",
+            "name": "Local AI coding tools for research groups, RNA Forecast",
+            "about": {"@id": "#organization"},
+            "mainEntity": {"@id": "/training/local-ai-tools/#course"},
+        },
+        # Scheduled and bookable since 12 December 2026: one half-day cohort.
         {
             "@type": "Course",
-            "@id": "/training/#local-ai-tools",
-            "url": "/training/#local-ai-tools",
+            "@id": "/training/local-ai-tools/#course",
+            "url": "/training/local-ai-tools/",
             "name": "Local AI coding tools for research groups",
-            "description": "A scientist's half-day workshop on running coding "
-                           "agents against models on the group's own "
-                           "hardware: model choice, setup on macOS and Linux, "
-                           "a research workflow, privacy and cost.",
+            "description": "A half-day live demonstration of coding agents "
+                           "with models on consumer hardware, served by LM "
+                           "Studio, Ollama and exo, on computational biology "
+                           "examples. Model choice, a research "
+                           "workflow, privacy and cost. Not hands-on.",
             "provider": {"@id": "#organization"},
             "instructor": {"@id": "#michael-t-wolfinger"},
-            "courseMode": ["online", "onsite"],
+            "courseMode": ["online"],
+            "offers": [
+                {"@type": "Offer",
+                 "name": "Academic launch price",
+                 "description": "Universities, university hospitals and public or non-profit research institutes.",
+                 "category": "Paid",
+                 "price": "290",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "UnitPriceSpecification",
+                     "price": "290",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False,
+                     "referenceQuantity": {"@type": "QuantitativeValue",
+                                           "value": 1, "unitText": "participant"}},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/training/local-ai-tools/#register-local-ai"},
+                {"@type": "Offer",
+                 "name": "Industry launch price",
+                 "description": "Companies, start-ups included.",
+                 "category": "Paid",
+                 "price": "590",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "UnitPriceSpecification",
+                     "price": "590",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False,
+                     "referenceQuantity": {"@type": "QuantitativeValue",
+                                           "value": 1, "unitText": "participant"}},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/training/local-ai-tools/#register-local-ai"},
+            ],
+            "hasCourseInstance": [
+                {"@type": "CourseInstance",
+                 "name": "Cohort of 11 February 2027",
+                 "courseMode": "online",
+                 "courseWorkload": "PT4H",
+                 "startDate": "2027-02-11T14:00:00+01:00",
+                 "endDate": "2027-02-11T18:00:00+01:00",
+                 "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                 "location": {"@type": "VirtualLocation", "url": "/training/local-ai-tools/"},
+                 "maximumAttendeeCapacity": 12,
+                 "instructor": {"@id": "#michael-t-wolfinger"}},
+            ],
             "inLanguage": "en",
             "teaches": ["Local large language models", "Coding agents",
                         "Reproducible research workflows"],
