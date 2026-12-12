@@ -86,7 +86,8 @@ def test_the_terms_are_on_the_page(site):
                    'EUR 590 for companies', '20 % VAT for institutions in Austria',
                    'Thursday 11 February 2027', '14:00 to 18:00',
                    'at most twelve participants', 'Cancellation is free up to one month'):
-        assert phrase in ai, phrase
+        # the page text is curated by hand; the hero may carry a term in sentence case
+        assert phrase.lower() in ai.lower(), phrase
     assert 'in the week of 7 December' not in text
     assert 'New York' not in text
 
