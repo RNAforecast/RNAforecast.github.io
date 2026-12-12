@@ -21,7 +21,7 @@
   </div>
 </div>
 {% elif page.hero_image %}
-<div class="hero hero-split">
+<div class="hero hero-split{% if page.hero_class %} {{ page.hero_class|e }}{% endif %}">
   <div class="hero-main">
     {% if page.hero_kicker %}<span class="kicker">{{ page.hero_kicker|e }}</span>{% endif %}
     <h1>{{ page.hero_title|default(page.title, true)|e }}</h1>

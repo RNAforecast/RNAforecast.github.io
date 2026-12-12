@@ -4,39 +4,98 @@ Home
 :title: RNA Forecast | RNA structure prediction, RNA design and training
 :url:
 :save_as: index.html
-:description: Computational RNA biology company in Vienna: RNA structure prediction, folding kinetics, RNA design, viral RNA and hands-on training.
+:description: Computational RNA biology company in Vienna: RNA structure prediction, RNA design, viral RNA, and ViennaRNA training from the developers.
 :referrer: no-referrer-when-downgrade
 :summary: Company for computational RNA biology. Research, software, collaboration and training.
 :hero_kicker: Computational RNA biology · Vienna
 :hero_title: RNA Forecast
-:hero_sub: Computational RNA Biology
-:hero_links: `Research </research/>`__ `Publications </publications/>`__ `Software <#software>`__ `Collaborations <#collaborations>`__
-:hero_lead: RNA Forecast is Michael T. Wolfinger's company for computational RNA biology. It brings together work on RNA structure and folding, viral RNA biology, molecular evolution, RNA engineering, computational methods, and open scientific software.
-:hero_actions: `Research themes </research/>`__ `Publications </publications/>`__
+:hero_sub: Computational RNA biology for research and RNA design
+:hero_class: hero-statement
+:hero_links: `Research </research/>`__ `Publications </publications/>`__ `Training </training/>`__ `Software <#software>`__
+:hero_lead: RNA Forecast predicts and analyses RNA structure and folding for academic groups and biotech teams. Its methods build on the ViennaRNA Package and on peer-reviewed research in RNA folding, viral RNA and RNA engineering.
+:hero_actions: `Discuss a project <#contact>`__ `Training dates </training/>`__ `Research themes </research/>`__
 :hero_image: static/images/hero-rna.jpg
 :hero_image_webp: static/images/hero-rna.webp
 :hero_image_alt: A three dimensional printed model of a folded RNA structure, held in a gloved hand
 :hero_image_width: 680
 :hero_image_height: 823
 
-.. container:: blueprint glance
+Training and services
+---------------------
 
-  In brief
+.. container:: cards
 
-  Researcher
-    Michael T. Wolfinger, computational RNA biologist
+  .. container:: blueprint
 
-  Science
-    RNA structure, folding kinetics, viral RNA biology, RNA engineering, computational methods
+    .. container:: kicker-sm
 
-  Outputs
-    Peer reviewed publications, open source software, reproducible workflows
+      8–9 or 18–19 February 2027
 
-  Activities
-    Research, scientific collaboration, open software, scientific service, advanced training
+    .. container:: card-h
 
-  Location
-    Purkersdorf (Vienna metropolitan area), Austria
+      ViennaRNA training from the developers
+
+    The base module, Folding and the ensemble. Two afternoons, live online,
+    at most four participants per cohort.
+
+    `Details and registration → </training/>`_
+
+  .. container:: blueprint
+
+    .. container:: kicker-sm
+
+      11 February 2027
+
+    .. container:: card-h
+
+      Local AI coding tools
+
+    A half-day live demonstration of coding agents on consumer hardware,
+    with examples from computational biology.
+
+    `Details and registration → </training/local-ai-tools/>`_
+
+  .. container:: blueprint
+
+    .. container:: kicker-sm
+
+      In development
+
+    .. container:: card-h
+
+      RNA structure review
+
+    A commissioned scientific assessment of a predicted RNA structure,
+    before the experiment.
+
+    `Launch announcement → </structure-review/>`_
+
+Insights
+--------
+
+.. container:: sec-link
+
+  `All Insights → </insights/>`_
+
+Scientific perspectives on RNA structure, written for researchers who design,
+modify or test RNA molecules.
+
+.. container:: cards cards-narrow
+
+  .. container:: blueprint
+
+    .. container:: kicker-sm
+
+      Insight 1 · 21 September 2026
+
+    .. container:: card-h
+
+      RNA Structure Before the Experiment
+
+    An ensemble view of therapeutic RNA design.
+    doi:10.5281/zenodo.22903918
+
+    `Read → </insights/rna-structure-before-the-experiment/>`_
 
 Research
 --------
@@ -375,11 +434,11 @@ Teaching and advanced training
 
     Michael T. Wolfinger has taught computational biology, bioinformatics and RNA analysis at universities in Austria and Germany for more than two decades.
 
-    Through RNA Forecast, Michael also develops advanced workshops on the ViennaRNA ecosystem and computational RNA analysis for academic and industrial audiences. Two training formats are in preparation. The training page has the details and a waitlist for each. RNA Forecast is also developing a format for RNA structure reviews, commissioned scientific assessments of a predicted structure before the experiment.
+    Through RNA Forecast, Michael also develops advanced workshops on the ViennaRNA ecosystem and computational RNA analysis for academic and industrial audiences. The current courses and their dates are listed under Training and services above.
 
     .. container:: actions
 
-      `Training and waitlists → </training/>`_
+      `Training and dates → </training/>`_
       `Structure review → </structure-review/>`_
       `Teaching portfolio → <https://michaelwolfinger.com/teaching/>`_
 
@@ -460,6 +519,25 @@ Enquiries
     .. container:: actions-primary
 
       `hello@rnaforecast.com <mailto:hello@rnaforecast.com>`_
+
+    .. container:: blueprint glance
+
+      In brief
+
+      Researcher
+        Michael T. Wolfinger, computational RNA biologist
+
+      Science
+        RNA structure, folding kinetics, viral RNA biology, RNA engineering, computational methods
+
+      Outputs
+        Peer reviewed publications, open source software, reproducible workflows
+
+      Activities
+        Research, scientific collaboration, open software, scientific service, advanced training
+
+      Location
+        Purkersdorf (Vienna metropolitan area), Austria
 
   .. container:: blueprint
 

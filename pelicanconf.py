@@ -168,7 +168,7 @@ R_SITE_GRAPH = [
         "givenName": "Michael",
         "familyName": "Wolfinger",
         "honorificPrefix": "Mag. Dr.",
-        "jobTitle": "Computational RNA Biologist",
+        "jobTitle": "Independent Principal Investigator, Computational RNA Biology",
         "hasOccupation": {"@type": "Occupation",
                           "name": "Computational RNA biologist",
                           "occupationLocation": {"@type": "City",
@@ -183,7 +183,15 @@ R_SITE_GRAPH = [
         "email": "hello@rnaforecast.com",
         "url": "https://michaelwolfinger.com/",
         "image": "/static/images/mtw.jpg",
-        "affiliation": {"@id": "#organization"},
+        # The same two affiliations michaelwolfinger.com gives, so the two
+        # sites describe one person in the same terms.
+        "affiliation": [{"@id": "#organization"},
+                        {"@type": "Organization",
+                         "name": "Theoretical Biochemistry Group (TBI), University of Vienna",
+                         "url": "https://www.tbi.univie.ac.at/",
+                         "parentOrganization": {"@type": "CollegeOrUniversity",
+                                                "name": "University of Vienna",
+                                                "sameAs": "https://www.univie.ac.at/"}}],
         "worksFor": {"@id": "#organization"},
         # A typed identifier says *which* identifier scheme this is; a bare
         # URL leaves a consumer to recognise orcid.org by sight.

@@ -314,7 +314,9 @@ def test_the_person_carries_identity_and_affiliation(site):
         'value': 'https://orcid.org/0000-0003-0925-5205'}
     assert person['worksFor'] == {'@id': ORG_ID}
     assert person['image'].startswith('https://rnaforecast.com/')
-    assert person['affiliation'] == {'@id': 'https://rnaforecast.com/#organization'}
+    affiliations = person['affiliation']
+    assert affiliations[0] == {'@id': 'https://rnaforecast.com/#organization'}
+    assert any('Theoretical Biochemistry Group' in a.get('name', '') for a in affiliations[1:])
     assert person['knowsAbout']
     for profile in ['orcid.org', 'scholar.google', 'github.com', 'scopus.com']:
         assert any(profile in s for s in person['sameAs']), profile
