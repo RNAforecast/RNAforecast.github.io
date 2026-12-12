@@ -8,7 +8,7 @@ Publications
 :og_type: website
 :hero_kicker: Publications
 :hero_title: Peer reviewed work
-:hero_lead: This page lists publications that include RNA Forecast among the author affiliations. Together they reflect the development of RNA Forecast's research programme since 2023.
+:hero_lead: This page lists publications that include RNA Forecast among the author affiliations. Together they reflect the research programme that RNA Forecast, founded in 2023, carries forward.
 :hero_actions: `ORCID → <https://orcid.org/0000-0003-0925-5205>`__ `Google Scholar → <https://scholar.google.at/citations?user=w0PHGnEAAAAJ&hl=en>`__ `PubMed → <https://pubmed.ncbi.nlm.nih.gov/?term=Wolfinger+MT>`__ `Scopus → <https://www.scopus.com/authid/detail.uri?authorId=6508361997>`__
 
 .. container:: pub-count
