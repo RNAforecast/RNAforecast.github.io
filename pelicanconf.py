@@ -237,8 +237,8 @@ R_SITE_GRAPH = [
                  "url": "/static/images/RNAF_logo1.png",
                  "width": 1000, "height": 299},
         "email": "hello@rnaforecast.com",
-        "description": "Company for computational RNA "
-                       "biology, covering original research, software "
+        "description": "Research company for computational RNA "
+                       "biology: original research, software "
                        "development, collaboration and advanced training.",
         "foundingDate": "2023",
         "founder": {"@id": "#michael-t-wolfinger"},

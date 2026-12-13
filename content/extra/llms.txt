@@ -1,6 +1,6 @@
 # RNA Forecast
 
-> The company of Michael T. Wolfinger, computational RNA
+> The research company of Michael T. Wolfinger, computational RNA
 > biologist, Vienna, Austria. Research on RNA structure prediction and folding
 > kinetics, structure-aware RNA design, RNA–protein recognition, structured
 > viral RNAs, molecular evolution, and the open scientific software that

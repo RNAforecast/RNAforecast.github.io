@@ -4,7 +4,7 @@ About
 :title: About, RNA Forecast | Michael T. Wolfinger
 :slug: about
 :description: Michael T. Wolfinger, computational RNA biologist in Vienna: biography, research interests, positions, teaching and scholarly profiles.
-:summary: RNA Forecast, the company of Michael T. Wolfinger, computational RNA biologist, Vienna.
+:summary: RNA Forecast, the research company of Michael T. Wolfinger, computational RNA biologist, Vienna.
 :og_type: profile
 :hero_kicker: About
 :hero_title: Michael T. Wolfinger
@@ -50,7 +50,7 @@ Michael's research spans computational approaches to RNA structure, dynamics, ev
 Scientific positions
 --------------------
 
-Michael's research career spans more than two decades, with appointments at the University of Vienna, Medical University of Vienna, and the University of Freiburg. RNA Forecast is his company and carries his research, software development, collaborations and advanced teaching.
+Michael's research career spans more than two decades, with appointments at the University of Vienna, Medical University of Vienna, and the University of Freiburg. RNA Forecast, his research company, carries his research, software development, collaborations and advanced teaching.
 
 .. container:: positions positions-rail positions-rail-now
 

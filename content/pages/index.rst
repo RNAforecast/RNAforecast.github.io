@@ -4,10 +4,10 @@ Home
 :title: RNA Forecast | RNA structure prediction, RNA design and training
 :url:
 :save_as: index.html
-:description: Computational RNA biology company in Vienna: RNA structure prediction, RNA design, viral RNA, and ViennaRNA training from the developers.
+:description: Research company for computational RNA biology in Vienna: RNA structure prediction, RNA design, viral RNA, and ViennaRNA training from the developers.
 :referrer: no-referrer-when-downgrade
-:summary: Company for computational RNA biology. Research, software, collaboration and training.
-:hero_kicker: Computational RNA biology · Vienna
+:summary: Research company for computational RNA biology. Research, software, collaboration and training.
+:hero_kicker: Research company · Vienna
 :hero_title: RNA Forecast
 :hero_sub: Computational RNA biology for research and RNA design
 :hero_class: hero-statement
@@ -476,7 +476,7 @@ Michael T. Wolfinger
 
     He is an independent Principal Investigator and associated with the Theoretical Biochemistry Group at the University of Vienna, a long-standing centre of RNA bioinformatics and home of the ViennaRNA Package. In 2023 and 2024 he was a visiting professor at the University of Freiburg.
 
-    He pursues his independently led research through RNA Forecast, his company for research, software development, scientific collaborations and training.
+    He pursues his independently led research through RNA Forecast, his research company, which also carries his software development, scientific collaborations and training.
 
     .. container:: hero-actions
 
