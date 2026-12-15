@@ -11,7 +11,7 @@ Home
 :hero_title: RNA Forecast
 :hero_sub: Computational RNA biology for research and RNA design
 :hero_class: hero-statement
-:hero_links: `Research </research/>`__ `Publications </publications/>`__ `Training </training/>`__ `Software <#software>`__
+:hero_links: `Services </services/>`__ `Training </training/>`__ `Research </research/>`__ `Publications </publications/>`__
 :hero_lead: RNA Forecast predicts and analyses RNA structure and folding for academic groups and biotech teams. Its methods build on the ViennaRNA Package and on peer-reviewed research in RNA folding, viral RNA and RNA engineering.
 :hero_actions: `Discuss a project <#contact>`__ `Training dates </training/>`__ `Research themes </research/>`__
 :hero_image: static/images/hero-rna.jpg
