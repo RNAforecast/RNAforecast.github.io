@@ -404,8 +404,7 @@ R_PAGE_GRAPHS = {
             "offers": [
                 {"@type": "Offer",
                  "name": "Standard assessment",
-                 "description": "One transcript, up to fifty candidates. Delivered "
-                                "within ten working days of agreed scope.",
+                 "description": "One transcript, up to fifty candidates.",
                  "category": "Paid",
                  "price": "3500",
                  "priceCurrency": "EUR",

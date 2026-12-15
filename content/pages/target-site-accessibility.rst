@@ -58,8 +58,8 @@ What the accessibility assessment delivers
     target is GC-rich and the composition rules no longer separate the candidates, and when
     a partner or an internal committee asks why these sites and not others.
 
-    A standard assessment covers one transcript and up to fifty candidates, for EUR 3,500,
-    and is delivered within ten working days of agreed scope. A full walk of up to 250
+    A standard assessment covers one transcript and up to fifty candidates, for EUR 3,500.
+    A full walk of up to 250
     candidates on one transcript is EUR 6,000. Several transcripts, or a comparison across
     isoforms, are quoted. Prices are net,
     plus 20 per cent VAT for institutions in Austria and plus applicable tax elsewhere.

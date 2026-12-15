@@ -49,7 +49,7 @@ Commissioned assessments
 
       .. container:: offer-unit
 
-        One transcript, up to fifty candidates. Ten working days.
+        One transcript, up to fifty candidates.
 
   .. container:: offer
 
@@ -63,10 +63,10 @@ Commissioned assessments
 
         RNA structure review
 
-      A scientific assessment of a predicted RNA secondary structure for one
+      A scientific assessment of a predicted RNA secondary structure for a
       defined question, whether that is a modified mRNA, a riboswitch, a viral
       element or a designed construct. Which helices the calculation supports
-      and by what, where the ensemble disagrees with the structure in the
+      and by what, where the ensemble disagrees with the structure in a
       figure, and which observation would contradict the interpretation.
 
       .. container:: sec-link
@@ -146,7 +146,7 @@ Collaborations and software
       Research collaborations
 
     RNA Forecast joins funded projects as a partner, with its own work package
-    and budget, rather than as a supplier of an assessment. Current work spans
+    and budget. Current work spans
     RNA structure, RNA engineering, viral RNA biology and computational
     methods, with groups in Europe, Asia and Australia.
 
@@ -171,6 +171,4 @@ Collaborations and software
 
 .. container:: footnote
 
-  Prices shown are net, and the tax that applies is stated on each page. Academic
-  and non-profit rates exist for the training, and a commissioned assessment costs
-  the same whoever commissions it.
+  All prices shown are net. Academic and non-profit rates exist for the training.
