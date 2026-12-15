@@ -296,6 +296,73 @@ R_SITE_GRAPH = [
 R_PAGE_GRAPHS = {
     # The accessibility assessment is scoped and priced, so it carries a Service with one
     # Offer per tier. Prices exclude VAT: the work is invoiced to institutions.
+    # The hub: a CollectionPage whose main entity is the catalogue of what the
+    # company sells. The four items point at the Service and Course nodes that
+    # the offer pages already declare, so nothing is described twice.
+    "services": [
+        {
+            "@type": "CollectionPage",
+            "@id": "/services/#webpage",
+            "url": "/services/",
+            "name": "RNA structure prediction and training, RNA Forecast",
+            "about": {"@id": "#organization"},
+            "mainEntity": {"@id": "/services/#catalog"},
+            "isPartOf": {"@id": "#website"},
+            "inLanguage": "en",
+        },
+        {
+            "@type": "OfferCatalog",
+            "@id": "/services/#catalog",
+            "name": "RNA Forecast services",
+            "provider": {"@id": "#organization"},
+            "itemListElement": [
+                {"@type": "Offer", "position": 1,
+                 "itemOffered": {"@type": "Service",
+                                 "@id": "/target-site-accessibility/#service",
+                                 "name": "Target site accessibility assessment",
+                                 "url": "/target-site-accessibility/",
+                                 "provider": {"@id": "#organization"}},
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "PriceSpecification", "minPrice": "3500",
+                     "priceCurrency": "EUR", "valueAddedTaxIncluded": False},
+                 "url": "/target-site-accessibility/"},
+                {"@type": "Offer", "position": 2,
+                 "itemOffered": {"@type": "Service",
+                                 "@id": "/structure-review/#service",
+                                 "name": "RNA structure review",
+                                 "url": "/structure-review/",
+                                 "provider": {"@id": "#organization"}},
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "PriceSpecification", "minPrice": "2500",
+                     "priceCurrency": "EUR", "valueAddedTaxIncluded": False},
+                 "url": "/structure-review/"},
+                {"@type": "Offer", "position": 3,
+                 "itemOffered": {"@type": "Course",
+                                 "@id": "/training/#viennarna",
+                                 "name": "ViennaRNA training from the developers",
+                                 "url": "/training/",
+                                 "provider": {"@id": "#organization"}},
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "PriceSpecification", "minPrice": "390",
+                     "priceCurrency": "EUR", "valueAddedTaxIncluded": False},
+                 "url": "/training/"},
+                {"@type": "Offer", "position": 4,
+                 "itemOffered": {"@type": "Course",
+                                 "@id": "/training/local-ai-tools/#course",
+                                 "name": "Local AI coding tools for research groups",
+                                 "url": "/training/local-ai-tools/",
+                                 "provider": {"@id": "#organization"}},
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "PriceSpecification", "minPrice": "290",
+                     "priceCurrency": "EUR", "valueAddedTaxIncluded": False},
+                 "url": "/training/local-ai-tools/"},
+            ],
+        },
+    ],
     "target-site-accessibility": [
         {
             "@type": "WebPage",

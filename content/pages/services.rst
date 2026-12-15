@@ -10,7 +10,7 @@ Services
 :hero_class: hero-hub
 :hero_kicker: Services
 :hero_title: RNA structure prediction and training
-:hero_lead: Computational RNA biology for groups with a decision to make, whether that is a commissioned assessment of one molecule, training for the people who will run the analysis themselves, or a collaboration on a funded project.
+:hero_lead: RNA secondary structure for groups with a decision to make, whether that is a commissioned assessment of one molecule, training for the people who will run the analysis themselves, or a collaboration on a funded project.
 :hero_actions: `Commissioned assessments <#assessments>`__ `Training <#training-offers>`__
 
 .. _assessments:
@@ -63,10 +63,11 @@ Commissioned assessments
 
         RNA structure review
 
-      A scientific assessment of a predicted RNA structure for one defined
-      question. Which helices the calculation supports and by what, where the
-      ensemble disagrees with the structure in the figure, and which observation
-      would contradict the interpretation.
+      A scientific assessment of a predicted RNA secondary structure for one
+      defined question, whether that is a modified mRNA, a riboswitch, a viral
+      element or a designed construct. Which helices the calculation supports
+      and by what, where the ensemble disagrees with the structure in the
+      figure, and which observation would contradict the interpretation.
 
       .. container:: sec-link
 
@@ -159,10 +160,10 @@ Collaborations and software
 
       ViennaRNA Package
 
-    The ViennaRNA Package is free software and stays free. It is not a product
-    of RNA Forecast and no part of it sits behind a paywall. The training and
-    the assessments exist because reading what the programs produce takes more
-    than running them.
+    The ViennaRNA Package, which includes RNAfold and RNAplfold, is free
+    software and stays free. It is not a product of RNA Forecast and no part of
+    it sits behind a paywall. The training and the assessments exist because
+    reading what the programs produce takes more than running them.
 
     .. container:: sec-link
 
