@@ -129,7 +129,7 @@ Folding and the ensemble
 
       <form class="contact-form" method="post" id="register"
             action="https://forms.rnaforecast.com/rnaf-register-viennarna">
-        <p class="form-error" id="register-error">Something was missing or not valid. Please check the fields and send again.</p>
+        <p class="form-error" id="register-error" role="alert" tabindex="-1">Something was missing or not valid. Please check the fields and send again.</p>
         <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="field">
           <label for="register-cohort">Cohort <abbr title="required">*</abbr></label>

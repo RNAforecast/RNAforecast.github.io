@@ -138,7 +138,7 @@ Scope and pricing
 
       <form class="contact-form" method="post" id="enquiry"
             action="https://forms.rnaforecast.com/rnaf-accessibility">
-        <p class="form-error" id="accessibility-error">Something was missing or not valid. Please check the fields and send again.</p>
+        <p class="form-error" id="accessibility-error" role="alert" tabindex="-1">Something was missing or not valid. Please check the fields and send again.</p>
         <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="field">
           <label for="acc-name">Name <abbr title="required">*</abbr></label>

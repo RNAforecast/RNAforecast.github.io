@@ -28,7 +28,7 @@ Notes from RNA Forecast
 
     <form class="contact-form" method="post" id="list-form"
           action="https://forms.rnaforecast.com/rnaf-list">
-      <p class="form-error" id="list-error">That address did not look right, or the link has expired. Please try again.</p>
+      <p class="form-error" id="list-error" role="alert" tabindex="-1">That address did not look right, or the link has expired. Please try again.</p>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
       <p class="field">
         <label for="list-email">Email <abbr title="required">*</abbr></label>

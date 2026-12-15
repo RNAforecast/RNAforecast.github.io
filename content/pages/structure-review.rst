@@ -124,7 +124,7 @@ Scope and pricing
 
       <form class="contact-form" method="post" id="enquiry"
             action="https://forms.rnaforecast.com/rnaf-structure-review">
-        <p class="form-error" id="review-error">Something was missing or not valid. Please check the fields and send again.</p>
+        <p class="form-error" id="review-error" role="alert" tabindex="-1">Something was missing or not valid. Please check the fields and send again.</p>
         <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="field">
           <label for="review-name">Name <abbr title="required">*</abbr></label>

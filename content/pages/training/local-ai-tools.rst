@@ -75,7 +75,7 @@ What the session covers
 
       <form class="contact-form" method="post" id="register-local-ai"
             action="https://forms.rnaforecast.com/rnaf-register-local-ai-tools">
-        <p class="form-error" id="register-local-ai-error">Something was missing or not valid. Please check the fields and send again.</p>
+        <p class="form-error" id="register-local-ai-error" role="alert" tabindex="-1">Something was missing or not valid. Please check the fields and send again.</p>
         <input type="hidden" name="cohort" value="2027-02-11" />
         <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="field">
