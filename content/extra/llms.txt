@@ -13,8 +13,8 @@ addresses are shown as plain text.
 
 ## Pages
 
-- [Home](https://rnaforecast.com/): overview of the research programme,
-  software, collaborations and training.
+- [Home](https://rnaforecast.com/): overview of the research programme, the
+  commissioned assessments, software, collaborations and training.
 - [Research](https://rnaforecast.com/research/): the research themes — RNA
   structure prediction, RNA engineering, functional RNAs, viral RNA biology,
   RNA evolution, folding kinetics, computational methods, RNA–protein
@@ -44,8 +44,9 @@ addresses are shown as plain text.
   online on 11 February 2027, for at most twelve participants.
 - [Target site accessibility](https://rnaforecast.com/target-site-accessibility/):
   a commissioned assessment of whether antisense or siRNA candidate sites are open
-  in the folded transcript, computed over the full-length transcript. Scope and
-  price are agreed per transcript.
+  in the folded transcript, computed over the full-length transcript. One
+  transcript and up to fifty candidates is EUR 3,500, a full walk of up to 250
+  candidates EUR 6,000.
 - [RNA structure review](https://rnaforecast.com/structure-review/): a commissioned
   scientific assessment of a predicted RNA structure for a defined question, before
   synthesis or publication. Projects start at EUR 2,500.

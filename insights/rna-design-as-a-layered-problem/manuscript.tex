@@ -1,0 +1,195 @@
+% Canonical scientific source for this Insight.
+%
+% Body only: no \documentclass and no preamble. Scientific content only —
+% website furniture (call to action, navigation, SEO) lives in the Pelican
+% templates. Cite with semantic keys, never numbers: \cite{somekey}.
+
+\begin{lead}
+For most of the history of computational RNA biology, the folding calculation was the hard part. Obtaining a partition function over a long sequence, with the right parameters, in a tolerable amount of time, was itself the work. That is no longer where the difficulty lies. A structure prediction is something a design environment now performs in the background, and the question a project has to answer almost never corresponds to one such calculation.
+\end{lead}
+
+An RNA design question of practical interest, i.e. whether a target site will
+be bound, whether a construct will be stable, whether a switch will switch,
+sits on top of several distinct models. Each has its own assumptions,
+parameters, error behaviour and experimental grounding. They are usually run
+separately and reported separately. A design decision needs a statement about
+the molecule, and arriving at one requires deciding how the layers relate.
+
+\section{The folding calculation has become infrastructure}
+
+Thermodynamic folding has been a solved engineering problem for some time. The
+partition function over secondary structures~\cite{mccaskill1990} gives base
+pair probabilities rather than a single fold, and implementations have been
+available as libraries for two decades~\cite{viennarna2011}. What has changed
+recently is scale and packaging. Folding that scaled cubically with length now has a linear-time
+approximation that constrains neither the output structure nor the sequence
+length~\cite{huang2019}, and codon usage and folding stability have
+been optimised jointly across the space of synonymous sequences for complete
+vaccine antigens~\cite{zhang2023}. Three-dimensional prediction has moved the
+same way, with general structure prediction systems~\cite{abramson2024} and
+RNA-specific deep learning models~\cite{shen2024} available as services.
+
+Running the calculation therefore no longer distinguishes anyone. A design
+environment can fold every candidate, report an energy, draw a dot plot and
+rank variants without a specialist being involved at any point. This is a real
+gain. The difficulty has moved somewhere else.
+
+\section{A design question rarely maps onto a single calculation}
+
+Consider a question as ordinary as whether an antisense oligonucleotide will
+reach its site. Answering it involves at least the following, and these are
+different models rather than different outputs of one model.
+
+\emph{The thermodynamic ensemble.} At finite temperature an RNA populates many
+structures, and the quantity of interest is a distribution rather than the
+lowest-energy fold~\cite{mccaskill1990, ding2003}. Pair probabilities and
+ensemble diversity describe how concentrated that distribution
+is~\cite{mathews2004}.
+
+\emph{Accessibility.} Whether a site can be bound depends on the free energy
+cost of opening it, computed from local pair probabilities rather than read
+off a structure~\cite{muckstein2006}. The weight of this layer is
+established. Accounting for target site accessibility improved siRNA
+design~\cite{tafer2008}, accessibility is part of microRNA target
+recognition~\cite{kertesz2007}, and the effect on antisense efficacy in cells
+was reported long before such calculations were routine~\cite{vickers2000}.
+
+\emph{Kinetics.} A molecule reaches its structures in time, so what is
+available during synthesis is not always what is available at equilibrium.
+Cotranscriptional folding has been resolved at nucleotide resolution for a
+riboswitch~\cite{watters2016} and followed through transcriptional
+intermediates by NMR~\cite{helmling2017}. Where a ligand is involved, folding
+and binding have to be treated together~\cite{wolfinger2018}, and the
+landscape itself changes as the chain grows~\cite{hofacker2010}.
+
+\emph{Chemistry.} Therapeutic RNA is rarely made of the four standard
+nucleotides. Nearest neighbour parameters were derived for unmodified
+RNA~\cite{nndb2024}. Parameters now exist for several modifications,
+including N\textsuperscript{6}-methyladenosine~\cite{szabat2022},
+inosine~\cite{wright2007}, pseudouridine~\cite{shabangu2026psi} and
+N\textsuperscript{1}-methylpseudouridine~\cite{kierzek2026m1psi}, and
+modification-specific corrections can be applied in
+calculation~\cite{varenyk2023}. Coverage is uneven, so a prediction inherits
+the gaps.
+
+\emph{Cellular context.} Structures measured inside cells differ from
+structures of the same molecules refolded in vitro~\cite{rouskin2014}.
+Ensemble mapping combined with covariation analysis in living cells identifies
+regulatory switches that equilibrium folding of the sequence alone does not
+single out~\cite{borovska2026}.
+
+Any of these layers can be computed. A design question needs them combined,
+and nothing in the output of one layer says how to combine it with another.
+
+\section{Where the layers disagree}
+
+The layers are not refinements of one another. They answer different
+questions, and a project that treats the first available answer as the answer
+will sometimes be wrong in a way that no amount of precision within that layer
+can reveal.
+
+Accessibility against kinetics is the clearest case. A site can be open in the
+equilibrium ensemble and sequestered during transcription, because the
+upstream sequence folds first and a competing helix forms before the site
+exists~\cite{watters2016, wolfinger2018}. An equilibrium accessibility profile
+cannot show this, nor does it give any sign when it happens.
+
+Accessibility also depends on what the calculation is given. Pair
+probabilities for a long RNA are computed in windows, and the window and the
+maximum base pair span change the result. Local folding outperformed global
+folding against probing data, a span near 150 nucleotides balanced correct
+pairs against spurious long-range ones, and artificial sequence ends introduce
+errors that shrink only when the window is set well beyond the
+span~\cite{lange2012}. A region cut out of its transcript is therefore not the
+same object as the region in place, and its first nucleotides are the ones
+that look most freely available.
+
+The chemical layer can invalidate the thermodynamic one outright. An mRNA drug
+substance may be fully substituted with
+N\textsuperscript{1}-methylpseudouridine while the energy model applied during
+design was parameterised for uridine. The calculation still runs, the numbers
+still carry two decimal places, and the molecule they describe is not the
+molecule that will be made.
+
+\section{The layers have no shared uncertainty}
+
+Each layer carries error of a different kind. The thermodynamic layer has
+parameter uncertainty that is reasonably well characterised for standard
+nucleotides and poorly characterised outside them. The kinetic layer adds
+assumptions about transcription rate and move set. Probing data add an
+experimental measurement and a conversion from reactivity to structural
+restraint, which is itself a modelling choice with several published
+alternatives~\cite{deigan2009, lorenz2016}. The chemical layer inherits
+whatever the parameterisation covers.
+
+These uncertainties are not commensurable. Combining the layers does not
+combine them. There is no joint posterior over an RNA design. A pipeline that
+presents its output as though there were hides the uncertainty the decision
+rests on.
+
+Machine learning changes the shape of the problem without removing it. Models
+trained on known structures can score well on standard benchmarks while
+learning the composition of the training set rather than the rules of folding.
+Tested on synthetic data with known properties, the better architectures
+reproduced many but not all structural constraints. Most clearly, the number
+of predicted base pairs grew quadratically with sequence length, which no
+secondary structure can do~\cite{flamm2022}. A learned model can be an
+excellent approximation of a calculation and still carry an error that is
+invisible in the metric by which it was selected.
+
+\section{Where the specialist work moves}
+
+If the calculation is free and the layers are many, the scarce skills are the
+ones that connect them.
+
+\begin{chain}
+\begin{enumerate}
+\item choosing which layer the question belongs to
+\item stating the model, the parameters and the sequence context used
+\item deciding whether a computed difference exceeds the variation among comparable sequences
+\item naming the observation that would contradict the interpretation
+\end{enumerate}
+\end{chain}
+
+The third step is the one most often skipped. A difference in ensemble free
+energy between two variants means little without a sense of how much two
+arbitrary synonymous variants of the same construct differ, and that
+comparison is cheap to compute and rarely reported. The fourth separates an
+analysis from a decoration. A structural argument that no experiment could
+contradict has not entered the project.
+
+None of this is new as scientific practice. It is new as a division of labour.
+When folding was expensive, the specialist was the person who could run it,
+and the interpretation came with the calculation because the same person did
+both. When folding is a library call made by software, the interpretation is
+the part that is missing by default.
+
+That missing part deserves a name, so that it can be asked for and planned
+for. I call it an \emph{RNA structure review}. It is a written judgement on a
+predicted structure before anything is built on it, stating which helices are
+supported and by what evidence, where the ensemble disagrees with the single
+structure, which of the layers above the question actually belongs to, what
+the model does not contain, and which observation would contradict the
+interpretation. The analogy is to a code review or a design review. A review
+adds no calculation. It adds a reader who is accountable for the reading, and a
+written record that the next person can follow on the next construct.
+
+\section{What this does not do}
+
+None of this makes integrated design environments a problem, nor does every
+RNA design need a specialist. Many
+questions genuinely are single-layer questions, and a calculation that software performs
+correctly is better than one performed badly by hand.
+
+It also does not claim that the layers can be unified. Nothing presented here
+combines thermodynamics, kinetics, chemistry and cellular context into one
+model with one error bar, and no such framework should be expected soon. The
+honest position is that an RNA design rests on several models that have to be
+selected, run and interpreted in a defensible order, and that the order and
+the interpretation are scientific decisions in their own right.
+
+What follows for practice is modest and specific. State which layer answers
+the question. State the sequence context the calculation was given. Compare
+the predicted effect against the spread among comparable sequences. Say what
+would falsify the reading. For thirty years the calculation was the hard
+part. It no longer is.

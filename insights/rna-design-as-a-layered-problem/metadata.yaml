@@ -1,0 +1,73 @@
+title: RNA Design as a Layered Problem
+subtitle: What changes when the folding calculation is no longer the hard part
+slug: rna-design-as-a-layered-problem
+
+author: Michael T. Wolfinger
+orcid: 0000-0003-0925-5205
+# affiliation is the PDF title-page line; affiliation_formal is what a deposit
+# record (Zenodo) should carry. The website says neither: it says the brand.
+affiliation: RNA Forecast e.U., Purkersdorf, Vienna metropolitan area, Austria
+affiliation_formal: RNA Forecast e.U., Purkersdorf, Austria
+
+date: 2026-11-08
+modified: 2026-11-08
+version: "1.0"
+
+series: RNA Forecast Insights
+number: 2
+
+doi: null
+zenodo_url: null
+
+# license is the machine-readable value; copyright is the human statement, and
+# it names a person: under Austrian law only a natural person can be an author,
+# so the e.U. is publisher rather than rights holder.
+license: CC BY 4.0
+copyright: Copyright 2026 Michael T. Wolfinger. Licensed under CC BY 4.0.
+resource_type: Publication / Working paper
+# Zenodo defaults this to "Zenodo", which is the archive, not the publisher.
+publisher: RNA Forecast
+
+status: draft
+
+# Four texts, four jobs — do not make one do another's work.
+# abstract: the deposit record (Zenodo) and the schema.org data. Self-contained
+# and searchable: what the piece examines, on what evidence, and what it
+# concludes. Required before this can be published.
+abstract: >-
+  Thermodynamic RNA folding has become embedded infrastructure. Partition
+  function calculations run inside general-purpose design environments,
+  linear-time approximations fold full-length mRNAs in seconds, and
+  three-dimensional prediction is available as a service. The questions that
+  RNA design actually poses, however, rarely map onto one such calculation.
+  Whether a target site can be bound, whether a construct will be stable,
+  whether a designed switch will switch, each rests on several models at once:
+  the thermodynamic ensemble, accessibility, folding kinetics, the chemistry of
+  modified nucleotides, and the cellular context in which the molecule folds.
+  This perspective sets out those layers, shows with published examples where
+  they disagree, and argues that they share no common measure of uncertainty.
+  As the calculation becomes routine, the scientific work moves to selecting
+  the layer a question belongs to, stating the model and the sequence context
+  used, judging a computed difference against the spread among comparable
+  sequences, and naming the observation that would contradict the
+  interpretation.
+
+# description: the HTML meta description and search snippet. Under 150
+# characters, or scripts/check_build.py fails the build.
+description: >-
+  RNA design rests on several models at once: ensemble, accessibility,
+  kinetics, chemistry, cellular context. Where they disagree, and why.
+
+# summary: the card on /insights/ and the social preview.
+summary: >-
+  Folding calculations now run inside design software, and the hard part has
+  moved. An RNA design question sits on several models with different
+  assumptions and no shared uncertainty, and combining them is where the
+  scientific judgement now lies.
+
+tags:
+  - RNA structure
+  - RNA design
+  - RNA folding kinetics
+  - accessibility
+  - computational RNA biology

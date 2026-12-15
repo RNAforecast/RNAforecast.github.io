@@ -12,7 +12,7 @@ Target site accessibility
 :hero_facts: Fee: From EUR 3,500 | Scope: One transcript, up to fifty candidates | Output: A written assessment with a citable methods section | Terms: Scope and fee agreed in writing before work starts
 :hero_title: Target site accessibility
 :hero_lead: Candidates that bind an open site reach 70 per cent knockdown about twice as often as candidates that bind a closed one, across 15,194 gapmers from published industrial screens. At 90 per cent knockdown the difference is close to fourfold. Which group your candidates fall into is known from the transcript, before anything is ordered.
-:hero_actions: `Send a transcript <#enquiry>`__ `What it delivers <#what-you-get-back>`__
+:hero_actions: `Send an enquiry <#enquiry>`__ `What it delivers <#what-you-get-back>`__
 
 .. _what-you-get-back:
 
@@ -29,17 +29,9 @@ What is a target site accessibility assessment
 
         Accessibility
 
-      The accessibility of each site, i.e. the probability that the whole site
-      is unpaired in the ensemble of the full-length transcript, not of a
-      fragment cut around it.
-
-    .. container:: spec-cell
-
-      .. container:: spec-k
-
-        Opening cost
-
-      The opening cost in kcal/mol that has to be paid before hybridisation.
+      The probability that the whole site is unpaired in the ensemble of the
+      full-length transcript, not of a fragment cut around it. The same number
+      is given as an opening cost in kcal/mol.
 
     .. container:: spec-cell
 
@@ -47,8 +39,8 @@ What is a target site accessibility assessment
 
         Percentile
 
-      Its percentile against every possible site of that length in that
-      transcript, so a number can be read against the spread it came from.
+      Its rank against every other site of that length in that transcript, so a
+      number can be read against the spread it came from.
 
     .. container:: spec-cell
 
@@ -56,17 +48,8 @@ What is a target site accessibility assessment
 
         Closed fraction
 
-      A flag on candidates in the closed fraction, where the structure argues
-      against spending a synthesis slot whatever the composition rules say.
-
-    .. container:: spec-cell
-
-      .. container:: spec-k
-
-        Transcript
-
-      The transcript that was folded and why, which decides the answer when a
-      gene has several annotated ends or splice forms.
+      A flag on the candidates whose sites the structure argues against,
+      whatever the composition rules say.
 
     .. container:: spec-cell
 
@@ -74,8 +57,8 @@ What is a target site accessibility assessment
 
         Methods
 
-      Methods and software versions, written as a methods section, so the
-      numbers can be reproduced and cited.
+      The transcript that was folded and why, with the software versions,
+      written as a methods section so the numbers can be reproduced and cited.
 
     .. container:: spec-cell
 
@@ -88,21 +71,21 @@ What is a target site accessibility assessment
 
   .. container:: split-main
 
-    A target site accessibility assessment asks whether each candidate site is
-    open in the folded transcript. Every candidate is reported against every
-    other site of the same length in that transcript, so the ranking describes
-    the target rather than the oligonucleotide.
+    Candidate lists are usually ranked by properties of the oligonucleotide,
+    i.e. composition, melting temperature and specificity. Those rankings
+    separate good molecules from poor ones. They say nothing about whether the
+    site each molecule is aimed at can be reached.
 
-    Composition filters, melting temperature and specificity screens all
-    describe the antisense oligonucleotide (ASO). None of them says whether the
-    site can be reached, which is a property of the target's secondary
-    structure. For an RNase H-dependent gapmer that gap is expensive, because
-    the oligonucleotide has to hybridise on its own before the enzyme has a
-    substrate to cut.
+    Accessibility is a property of the target rather than of the
+    oligonucleotide. A site that is paired in the folded transcript is not
+    available to bind. For a gapmer, which has to find and hold its site
+    unaided, that is the difference between a candidate that can work and one
+    that never could.
 
-    A walk of two hundred candidates spends a large part of its synthesis budget
-    on sites that were closed before the first plate was made. Taking the closed
-    fraction out first changes what the same budget buys.
+    A target site accessibility assessment puts a number on that for every
+    candidate on the list. The practical result is a shorter list. Candidates
+    whose sites the structure argues against can be dropped before synthesis,
+    so the same budget buys more molecules that had a chance.
 
     Assessments are commissioned before a synthesis batch is committed, after a
     walk when the hit pattern needs a structural explanation, when the target is
@@ -111,10 +94,6 @@ What is a target site accessibility assessment
 
     The work needs the transcript and the candidate list. Nothing has to be sent
     before the scope and the transfer have been agreed.
-
-    The measurement behind the figures above, with the siRNA comparison that
-    shows the effect is specific to RNase H chemistry, is in
-    `Where a gapmer binds decides whether it works <https://michaelwolfinger.com/blog/2027/gapmer-target-accessibility/?utm_source=rnaforecast.com&utm_medium=referral&utm_campaign=accessibility>`__.
 
 .. _scope-and-pricing:
 
@@ -128,11 +107,23 @@ Scope and pricing
     A standard assessment covers one transcript and up to fifty candidates, for
     EUR 3,500. A full walk of up to 250 candidates on one transcript is
     EUR 6,000. Several transcripts, or a comparison across isoforms, are quoted.
-    Prices are net, plus 20 per cent VAT for institutions in Austria and plus
-    applicable tax elsewhere.
+    Scope and fee are agreed in writing before work starts. Prices are net, plus
+    20 per cent VAT for institutions in Austria and plus applicable tax
+    elsewhere.
 
-    Scope is agreed in writing before work starts, and that written offer states
-    what the assessment covers for your target.
+    A commission covers the candidate list on one transcript, the written
+    assessment described above, and one round of questions on that assessment
+    after it is delivered.
+
+    The written offer states what the assessment covers for your target. It is
+    agreed before anything is sent.
+
+    An assessment is not a collaboration and carries no co-authorship. The group
+    keeps the assessment and its results.
+
+    A defined question on the structure of one molecule, rather than a ranking
+    of sites along a transcript, is a separate commission, under
+    `RNA structure review </structure-review/>`__.
 
     Groups that would rather run the analysis in-house will find the guidance
     for it in `ViennaRNA training from the developers </training/#viennarna>`__.
@@ -141,7 +132,7 @@ Scope and pricing
 
     .. container:: kicker-sm
 
-      Send a transcript
+      Enquiry
 
     .. raw:: html
 
