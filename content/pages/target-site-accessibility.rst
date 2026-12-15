@@ -7,68 +7,135 @@ Target site accessibility
 :referrer: no-referrer-when-downgrade
 :summary: Candidates binding the open quarter of a transcript reach 70 per cent knockdown about twice as often as those binding the closed quarter. RNA Forecast ranks a candidate list by site accessibility in the full-length transcript before synthesis, with the numbers documented for a methods section.
 :og_type: website
+:hero_class: hero-offer
 :hero_kicker: Commissioned assessment
+:hero_facts: Fee: From EUR 3,500 | Scope: One transcript, up to fifty candidates | Output: A written assessment with a citable methods section | Terms: Scope and fee agreed in writing before work starts
 :hero_title: Target site accessibility
 :hero_lead: Candidates that bind an open site reach 70 per cent knockdown about twice as often as candidates that bind a closed one, across 15,194 gapmers from published industrial screens. At 90 per cent knockdown the difference is close to fourfold. Which group your candidates fall into is known from the transcript, before anything is ordered.
 :hero_actions: `Send a transcript <#enquiry>`__ `What it delivers <#what-you-get-back>`__
 
-.. container:: lead
-
-  Composition filters, melting temperature and specificity screens all describe the
-  antisense oligonucleotide (ASO). None of them says whether the site can be reached, which
-  is a property of the target's secondary structure. For an RNase H-dependent gapmer that
-  gap is expensive, because the oligonucleotide has to hybridise on its own before the
-  enzyme has a substrate to cut.
-
-  A walk of two hundred candidates spends a large part of its synthesis budget on sites
-  that were closed before the first plate was made. Taking the closed fraction out first
-  changes what the same budget buys.
-
-  The measurement behind the figures above, with the siRNA comparison that shows the effect
-  is specific to RNase H chemistry, is in
-  `Where a gapmer binds decides whether it works <https://michaelwolfinger.com/blog/2027/gapmer-target-accessibility/?utm_source=rnaforecast.com&utm_medium=referral&utm_campaign=accessibility>`__.
-
 .. _what-you-get-back:
 
-What the accessibility assessment delivers
-------------------------------------------
+What is a target site accessibility assessment
+----------------------------------------------
+
+.. container:: split split-prose
+
+  .. container:: spec spec-stack
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Accessibility
+
+      The accessibility of each site, i.e. the probability that the whole site
+      is unpaired in the ensemble of the full-length transcript, not of a
+      fragment cut around it.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Opening cost
+
+      The opening cost in kcal/mol that has to be paid before hybridisation.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Percentile
+
+      Its percentile against every possible site of that length in that
+      transcript, so a number can be read against the spread it came from.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Closed fraction
+
+      A flag on candidates in the closed fraction, where the structure argues
+      against spending a synthesis slot whatever the composition rules say.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Transcript
+
+      The transcript that was folded and why, which decides the answer when a
+      gene has several annotated ends or splice forms.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Methods
+
+      Methods and software versions, written as a methods section, so the
+      numbers can be reproduced and cited.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Limits
+
+      The limits for this molecule, and the observation that would contradict
+      the reading.
+
+  .. container:: split-main
+
+    A target site accessibility assessment asks whether each candidate site is
+    open in the folded transcript. Every candidate is reported against every
+    other site of the same length in that transcript, so the ranking describes
+    the target rather than the oligonucleotide.
+
+    Composition filters, melting temperature and specificity screens all
+    describe the antisense oligonucleotide (ASO). None of them says whether the
+    site can be reached, which is a property of the target's secondary
+    structure. For an RNase H-dependent gapmer that gap is expensive, because
+    the oligonucleotide has to hybridise on its own before the enzyme has a
+    substrate to cut.
+
+    A walk of two hundred candidates spends a large part of its synthesis budget
+    on sites that were closed before the first plate was made. Taking the closed
+    fraction out first changes what the same budget buys.
+
+    Assessments are commissioned before a synthesis batch is committed, after a
+    walk when the hit pattern needs a structural explanation, when the target is
+    GC-rich and the composition rules no longer separate the candidates, and
+    when a partner or an internal committee asks why these sites and not others.
+
+    The work needs the transcript and the candidate list. Nothing has to be sent
+    before the scope and the transfer have been agreed.
+
+    The measurement behind the figures above, with the siRNA comparison that
+    shows the effect is specific to RNase H chemistry, is in
+    `Where a gapmer binds decides whether it works <https://michaelwolfinger.com/blog/2027/gapmer-target-accessibility/?utm_source=rnaforecast.com&utm_medium=referral&utm_campaign=accessibility>`__.
+
+.. _scope-and-pricing:
+
+Scope and pricing
+-----------------
 
 .. container:: split
 
   .. container:: split-main
 
-    You send a transcript and a candidate list. You get a written assessment that gives,
-    for every candidate,
+    A standard assessment covers one transcript and up to fifty candidates, for
+    EUR 3,500. A full walk of up to 250 candidates on one transcript is
+    EUR 6,000. Several transcripts, or a comparison across isoforms, are quoted.
+    Prices are net, plus 20 per cent VAT for institutions in Austria and plus
+    applicable tax elsewhere.
 
-    - the accessibility of its site, i.e. the probability that the whole site is unpaired
-      in the ensemble of the full-length transcript, not of a fragment cut around it
-    - the opening cost in kcal/mol that has to be paid before hybridisation
-    - its percentile against every possible site of that length in that transcript, so a
-      number can be read against the spread it came from
-    - a flag on candidates in the closed fraction, where the structure argues against
-      spending a synthesis slot whatever the composition rules say
-    - the transcript that was folded and why, which decides the answer when a gene has
-      several annotated ends or splice forms
-    - methods and software versions, written as a methods section, so the numbers can be
-      reproduced and cited
-    - the limits for this molecule, and the observation that would contradict the reading
+    Scope is agreed in writing before work starts, and that written offer states
+    what the assessment covers for your target.
 
-    The usual points at which this is commissioned are before a synthesis batch is
-    committed, after a walk when the hit pattern needs a structural explanation, when the
-    target is GC-rich and the composition rules no longer separate the candidates, and when
-    a partner or an internal committee asks why these sites and not others.
-
-    A standard assessment covers one transcript and up to fifty candidates, for EUR 3,500.
-    A full walk of up to 250
-    candidates on one transcript is EUR 6,000. Several transcripts, or a comparison across
-    isoforms, are quoted. Prices are net,
-    plus 20 per cent VAT for institutions in Austria and plus applicable tax elsewhere.
-
-    Scope is agreed in writing before work starts, and that written offer states what the
-    assessment covers for your target.
-
-    Groups that would rather run the analysis in-house will find the guidance for it in
-    `ViennaRNA training from the developers </training/#viennarna>`__.
+    Groups that would rather run the analysis in-house will find the guidance
+    for it in `ViennaRNA training from the developers </training/#viennarna>`__.
 
   .. container:: blueprint
 

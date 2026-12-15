@@ -7,6 +7,7 @@ Training
 :referrer: no-referrer-when-downgrade
 :summary: ViennaRNA training from the developers, for research groups and individual researchers, live and remote. The first module, Folding and the ensemble, covers the nearest neighbour model, the folding algorithms, partition function folding, pair probabilities and which of MFE, centroid and MEA to report. Two online cohorts run on 8–9 and 18–19 February 2027, for at most four participants each. Advanced modules follow.
 :og_type: website
+:hero_class: hero-offer
 :hero_kicker: Training
 :hero_title: ViennaRNA training from the developers
 :hero_lead: The base module, Folding and the ensemble, teaches how to fold an RNA sequence and how to tell which parts of the prediction the calculation supports.

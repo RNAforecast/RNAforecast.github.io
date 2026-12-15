@@ -7,45 +7,80 @@ RNA structure review
 :referrer: no-referrer-when-downgrade
 :summary: Commissioned scientific assessments of a predicted RNA structure, documented so that they hold up in a manuscript, a grant or a design meeting.
 :og_type: website
+:hero_class: hero-offer
 :hero_kicker: Commissioned assessment
+:hero_facts: Fee: From EUR 2,500 | Scope: One question on one sequence or sequence set | Output: A written assessment with a citable methods section | Terms: Scope and fee agreed in writing before work starts
 :hero_title: RNA structure review
 :hero_lead: A secondary structure prediction takes a second. The decisions built on it, a synthesis run, a mutant series, a figure in a grant, cost months. A commissioned scientific assessment reads the prediction the way a code review reads code, states what is supported and by what, and is documented so that it holds up in a manuscript, a grant or a design meeting.
-:hero_actions: `Send an enquiry <#enquiry>`__ `What a review contains <#what-a-review-will-contain>`__
-
-.. container:: lead
-
-  An RNA structure review evaluates computational results with the published methods
-  of the field. It answers one defined question about one sequence or one set of
-  sequences. The answer is written down so that it can be repeated and cited.
+:hero_actions: `Send an enquiry <#enquiry>`__ `What a review is <#what-a-review-will-contain>`__
 
 .. _what-a-review-will-contain:
 
-What a review contains
-----------------------
+What is an RNA structure review
+-------------------------------
 
-.. container:: split
+.. container:: split split-prose
+
+  .. container:: spec spec-stack
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Support
+
+      Which helices of the predicted structure are supported, and by what, i.e.
+      base pair probabilities, ensemble diversity, suboptimal structures,
+      conservation where homologues exist, probing data where there are any.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Ensemble
+
+      Where the ensemble disagrees with the single structure in the figure, and
+      whether that disagreement touches the region the question is about.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Next experiment
+
+      Which observation would contradict the interpretation, so that the next
+      experiment is chosen to settle something.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Methods
+
+      The methods and software versions, named as in a methods section, so that
+      the assessment can be cited.
 
   .. container:: split-main
 
-    A written document on the sequence or the set of sequences in question,
-    which states for the question asked
+    An RNA structure review evaluates computational results with the published
+    methods of the field. It answers one defined question about one sequence or
+    one set of sequences. The answer is written down so that it can be repeated
+    and cited.
 
-    - which helices of the predicted structure are supported, and by what,
-      i.e. base pair probabilities, ensemble diversity, suboptimal structures,
-      conservation where homologues exist, probing data where there are any
-    - where the ensemble disagrees with the single structure in the figure,
-      and whether that disagreement touches the region the question is about
-    - which observation would contradict the interpretation, so that the next
-      experiment is chosen to settle something
-    - the methods and software versions, named as in a methods section, so
-      that the assessment can be cited
-
-    A review is commissioned before modified mRNAs go to synthesis, before a
+    Reviews are commissioned before modified mRNAs go to synthesis, before a
     mutant series designed against a helix, and before a structure figure goes
-    into a manuscript or a grant application. It is also commissioned when
+    into a manuscript or a grant application. They are also commissioned when
     probing data and prediction disagree, and when a design has to keep its
     structure under sequence changes.
 
+    A review is not tertiary structure prediction, wet-lab work, project
+    management, or a promise about how the molecule behaves in a cell. It says
+    how far the computation carries the question and where the evidence has to
+    come from somewhere else.
+
+    The work needs the sequence, the question the structure has to answer, and
+    any probing or structural data that already exists. Nothing has to be sent
+    before the scope and the transfer have been agreed.
 
 .. _scope-and-pricing:
 
@@ -66,11 +101,8 @@ Scope and pricing
     sequences, the written document described above, and one round of questions on
     that document after it is delivered.
 
-    A review is not tertiary structure prediction, wet-lab work, project management,
-    or a promise about how the molecule behaves in a cell. It says how far the
-    computation carries the question and where the evidence has to come from
-    somewhere else. It is not a collaboration and carries no co-authorship. The group
-    keeps the document and its results.
+    A review is not a collaboration and carries no co-authorship. The group keeps
+    the document and its results.
 
     Whether the candidate sites of an antisense or siRNA campaign are open in the
     folded transcript is a separate assessment, under

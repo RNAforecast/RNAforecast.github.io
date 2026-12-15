@@ -7,6 +7,7 @@ Local AI coding tools
 :referrer: no-referrer-when-downgrade
 :summary: A half-day live demonstration of what coding agents, Claude Code, Codex CLI, OpenCode and pi, can do with models on consumer hardware, served by LM Studio, Ollama and exo, on examples from computational biology. Model choice, a research workflow, privacy and cost. The first cohort runs online on Thursday 11 February 2027, 14:00 to 18:00 Vienna time.
 :og_type: website
+:hero_class: hero-offer
 :hero_kicker: Training
 :hero_title: Local AI coding tools for research groups
 :hero_lead: A half-day live demonstration of what coding agents can do with models on consumer hardware, on examples from computational biology, for groups whose unpublished data and code must not leave the machine.

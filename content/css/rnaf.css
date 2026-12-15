@@ -483,6 +483,45 @@ table tbody tr:hover { background: color-mix(in srgb, var(--color-text) 4%, tran
 }
 .duo p { margin: 0 0 12px; font-size: 15px; line-height: 1.62; color: var(--ink-82); }
 
+/* — offer hero —
+   A page that sells one thing answers two questions at the top: what it is,
+   and on what terms. The prose takes the left column and the terms take the
+   right as a spec list against a rule, so the decisive facts sit at eye level
+   beside the title instead of below the fold, and the measure stays readable
+   rather than being stretched to fill the shell. */
+.hero-offer {
+  display: grid; align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.78fr);
+  column-gap: clamp(28px, 4vw, 72px);
+}
+.hero-offer .kicker { grid-column: 1 / -1; grid-row: 1; }
+.hero-offer h1 { grid-column: 1; grid-row: 2; font-size: clamp(34px, 4vw, 58px); }
+.hero-offer .hero-lead { grid-column: 1; grid-row: 3; max-width: 52ch; }
+.hero-offer .hero-actions { grid-column: 1; grid-row: 4; }
+.hero-offer .hero-facts {
+  grid-column: 2; grid-row: 2 / span 3;
+  grid-template-columns: 1fr; gap: 16px;
+  max-width: none; margin: 0;
+  border-top: 0; padding-top: 0;
+  border-left: 1px solid var(--color-divider);
+  padding-left: clamp(20px, 2.4vw, 36px);
+  /* The rule runs the height of the column so it divides rather than floats,
+     and the terms sit centred against the title and the lead instead of
+     starting level with the cap height of a display face. */
+  align-self: stretch; align-content: center;
+}
+@media (max-width: 860px) {
+  .hero-offer { grid-template-columns: 1fr; }
+  .hero-offer h1, .hero-offer .hero-lead,
+  .hero-offer .hero-actions, .hero-offer .hero-facts { grid-column: 1; grid-row: auto; }
+  .hero-offer .hero-facts {
+    align-content: start;
+    border-left: 0; padding-left: 0;
+    border-top: 1px solid var(--color-divider); padding-top: 18px; margin-top: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 32px;
+  }
+}
+
 /* A hub page is not a statement: its job is to put the offers on screen when
    the page loads, so the hero is set tight and the cards follow immediately.
    The display face of a full hero costs four lines before anything is visible. */
@@ -805,6 +844,21 @@ article > section.theme > .theme-body { grid-column: 2; grid-row: 1 / span 2; }
   display: grid; gap: 0; border: 1px solid var(--color-divider);
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
 }
+/* A plate of one column, for findings that stand beside running text rather
+   than under it. The cells stack, so each is read as a line of a list while
+   the prose keeps its own measure on the other side. */
+.spec-stack { grid-template-columns: 1fr; }
+.spec-stack .spec-cell { padding: 16px 20px; border-right: 0; }
+.spec-stack .spec-cell:last-child { border-bottom: 0; }
+.spec-stack .spec-cell p { font-size: 14px; line-height: 1.55; }
+
+/* Plate first, prose second: the plate states what the thing is made of and
+   the prose explains it, so the eye meets the shorter lines first. The prose
+   takes the wider column, since a measure needs about 60 characters and a
+   labelled cell does not. */
+.split-prose { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); }
+@media (max-width: 820px) { .split-prose { grid-template-columns: 1fr; } }
+
 .spec-cell { padding: 14px 18px; border-bottom: 1px solid var(--hairline); border-right: 1px solid var(--hairline); }
 /* A representative publication links to its entry on /publications/. Inside
    the plate the link is the text itself, so it keeps the text's colour and
