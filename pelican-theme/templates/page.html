@@ -42,7 +42,7 @@
   </figure>
 </div>
 {% else %}
-<div class="hero{% if page.hero_facts %} hero-has-facts{% endif %}">
+<div class="hero{% if page.hero_facts %} hero-has-facts{% endif %}{% if page.hero_class %} {{ page.hero_class|e }}{% endif %}">
   {% if page.hero_kicker %}<span class="kicker">{{ page.hero_kicker|e }}</span>{% endif %}
   <h1>{{ page.hero_title|default(page.title, true)|e }}</h1>
   {% if page.hero_sub %}<div class="hero-sub">{{ page.hero_sub|e }}</div>{% endif %}

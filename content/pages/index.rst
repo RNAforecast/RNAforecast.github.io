@@ -59,7 +59,22 @@ Training and services
 
     .. container:: kicker-sm
 
-      In development
+      Commissioned assessment
+
+    .. container:: card-h
+
+      Target site accessibility
+
+    Whether the candidate sites of an antisense or siRNA campaign are open in
+    the folded transcript, assessed before synthesis.
+
+    `Details and enquiry → </target-site-accessibility/>`_
+
+  .. container:: blueprint
+
+    .. container:: kicker-sm
+
+      Commissioned assessment
 
     .. container:: card-h
 
@@ -68,7 +83,7 @@ Training and services
     A commissioned scientific assessment of a predicted RNA structure,
     before the experiment.
 
-    `Launch announcement → </structure-review/>`_
+    `Details and enquiry → </structure-review/>`_
 
 Insights
 --------

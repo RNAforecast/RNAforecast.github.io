@@ -230,6 +230,8 @@ TURNSTILE_ACTIONS = {
     'rnaf-waitlist-viennarna': 'waitlist',
     'rnaf-waitlist-local-ai-tools': 'waitlist',
     'rnaf-waitlist-review': 'waitlist',
+    'rnaf-accessibility': 'contact',
+    'rnaf-structure-review': 'contact',
     'rnaf-list': 'list',
 }
 HANDLER_FORM = re.compile(

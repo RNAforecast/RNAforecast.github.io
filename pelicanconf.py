@@ -88,12 +88,11 @@ M_SOCIAL_IMAGE = 'static/images/og-card.png'
 
 # (label, url, slug) — slug marks the current page. No 'Home': the wordmark
 # links home, and its aria-label in base.html is what announces that.
-M_LINKS_NAVBAR1 = [('Research', '/research/', 'research'),
+M_LINKS_NAVBAR1 = [('Services', '/services/', 'services'),
+                   ('Training', '/training/', 'training'),
+                   ('Research', '/research/', 'research'),
                    ('Publications', '/publications/', 'publications'),
                    ('Insights', '/insights/', 'insights'),
-                   ('Software', '/#software', ''),
-                   ('Collaborations', '/#collaborations', ''),
-                   ('Training', '/training/', 'training'),
                    ('About', '/about/', 'about'),
                    ('Contact', '/#contact', '')]
 
@@ -103,8 +102,10 @@ R_FOOTER_LINKS = [('Home', '/'),
                   ('Research', '/research/'),
                   ('Publications', '/publications/'),
                   ('Insights', '/insights/'),
+                  ('Services', '/services/'),
                   ('Training', '/training/'),
                   ('Structure review', '/structure-review/'),
+                  ('Target site accessibility', '/target-site-accessibility/'),
                   ('Notes by e-mail', '/list/'),
                   ('About', '/about/'),
                   ('Impressum', '/impressum/'),
@@ -252,13 +253,16 @@ R_SITE_GRAPH = [
                          "url": "/#contact",
                          "availableLanguage": ["en", "de"]},
         "sameAs": ["https://michaelwolfinger.com/",
-                   "https://github.com/mtw"],
+                   "https://github.com/RNAforecast",
+                   "https://www.linkedin.com/company/rnaforecast/"],
         "knowsAbout": [
             "Computational RNA biology",
             "RNA secondary structure prediction",
             "RNA folding kinetics",
             "RNA design",
             "Viral RNA biology",
+            "Antisense oligonucleotide target site selection",
+            "RNA target site accessibility",
         ],
         "address": {"@type": "PostalAddress",
                     "postalCode": "3002",
@@ -290,6 +294,136 @@ R_SITE_GRAPH = [
 # Extra nodes per page, keyed by slug. The Person node is prepended
 # automatically, so each page's graph stands on its own.
 R_PAGE_GRAPHS = {
+    # The accessibility assessment is scoped and priced, so it carries a Service with one
+    # Offer per tier. Prices exclude VAT: the work is invoiced to institutions.
+    "target-site-accessibility": [
+        {
+            "@type": "WebPage",
+            "@id": "/target-site-accessibility/#webpage",
+            "url": "/target-site-accessibility/",
+            "name": "Target site accessibility for ASO and siRNA, RNA Forecast",
+            "about": {"@id": "#organization"},
+            "mainEntity": {"@id": "/target-site-accessibility/#service"},
+            "isPartOf": {"@id": "#website"},
+            "inLanguage": "en",
+        },
+        {
+            "@type": "Service",
+            "@id": "/target-site-accessibility/#service",
+            "url": "/target-site-accessibility/",
+            "name": "Target site accessibility assessment for antisense "
+                    "oligonucleotide and siRNA candidates",
+            "serviceType": "RNA target site accessibility assessment",
+            "description": "A commissioned assessment that ranks antisense "
+                           "oligonucleotide or siRNA candidate sites by the "
+                           "probability that the site is unpaired in the "
+                           "thermodynamic ensemble of the full-length target "
+                           "transcript, with the opening energy, the percentile "
+                           "against all sites of that length, and a documented "
+                           "methods section.",
+            "provider": {"@id": "#organization"},
+            "serviceOutput": {
+                "@type": "CreativeWork",
+                "name": "Written accessibility assessment",
+                "description": "Per candidate: site accessibility, opening cost in "
+                               "kcal/mol, percentile against every site of that length "
+                               "in the transcript, and the limits of the reading.",
+            },
+            "areaServed": {"@type": "Place", "name": "Worldwide"},
+            "audience": {"@type": "BusinessAudience",
+                         "audienceType": "Antisense oligonucleotide and siRNA "
+                                         "discovery programmes"},
+            "termsOfService": "/target-site-accessibility/",
+            "offers": [
+                {"@type": "Offer",
+                 "name": "Standard assessment",
+                 "description": "One transcript, up to fifty candidates. Delivered "
+                                "within ten working days of agreed scope.",
+                 "category": "Paid",
+                 "price": "3500",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "UnitPriceSpecification",
+                     "price": "3500",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False,
+                     "referenceQuantity": {"@type": "QuantitativeValue",
+                                           "value": 1, "unitText": "transcript"}},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/target-site-accessibility/#enquiry"},
+                {"@type": "Offer",
+                 "name": "Full walk",
+                 "description": "One transcript, up to 250 candidates.",
+                 "category": "Paid",
+                 "price": "6000",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "UnitPriceSpecification",
+                     "price": "6000",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False,
+                     "referenceQuantity": {"@type": "QuantitativeValue",
+                                           "value": 1, "unitText": "transcript"}},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/target-site-accessibility/#enquiry"},
+            ],
+        },
+    ],
+    "structure-review": [
+        {
+            "@type": "WebPage",
+            "@id": "/structure-review/#webpage",
+            "url": "/structure-review/",
+            "name": "RNA structure review, RNA Forecast",
+            "about": {"@id": "#organization"},
+            "mainEntity": {"@id": "/structure-review/#service"},
+            "isPartOf": {"@id": "#website"},
+            "inLanguage": "en",
+        },
+        # The fee depends on the question, so the Offer states a minimum rather than a
+        # price: priceSpecification carries minPrice and no price.
+        {
+            "@type": "Service",
+            "@id": "/structure-review/#service",
+            "url": "/structure-review/",
+            "name": "RNA structure review",
+            "serviceType": "Commissioned assessment of a predicted RNA structure",
+            "description": "A commissioned scientific assessment of a predicted RNA "
+                           "secondary structure, covering whether the prediction can "
+                           "be trusted for the construct at hand and which experiment "
+                           "would test it.",
+            "provider": {"@id": "#organization"},
+            "areaServed": {"@type": "Place", "name": "Worldwide"},
+            "audience": {"@type": "BusinessAudience",
+                         "audienceType": "RNA therapeutics and RNA design programmes"},
+            "serviceOutput": {
+                "@type": "CreativeWork",
+                "name": "Written structure assessment",
+                "description": "Which helices are supported and by what, where the "
+                               "ensemble disagrees with the single structure, what the "
+                               "model does not contain, which observation would "
+                               "contradict the interpretation, and a methods section "
+                               "that can be cited.",
+            },
+            "termsOfService": "/structure-review/",
+            "offers": [
+                {"@type": "Offer",
+                 "name": "Commissioned review",
+                 "description": "One defined question on one sequence or sequence set. "
+                                "The fee depends on the sequences, the data available "
+                                "and the analysis the question needs.",
+                 "category": "Paid",
+                 "priceCurrency": "EUR",
+                 "priceSpecification": {
+                     "@type": "PriceSpecification",
+                     "minPrice": "2500",
+                     "priceCurrency": "EUR",
+                     "valueAddedTaxIncluded": False},
+                 "availability": "https://schema.org/InStock",
+                 "url": "/structure-review/#enquiry"},
+            ],
+        },
+    ],
     "research": [
         {
             "@type": "CollectionPage",

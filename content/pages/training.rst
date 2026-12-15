@@ -102,11 +102,9 @@ Folding and the ensemble
     read what a prediction says about one. The courses cover how far secondary structure
     and ensembles carry a question before those become necessary.
 
-    .. Held back until the structure review is open for commissions, then restore.
-
-       An `RNA structure review </structure-review/>`__ is a separate service. Somebody who
-       already has one specific molecule and a decision resting on it will get more from a
-       review than from any course.
+    An `RNA structure review </structure-review/>`__ is a separate service. Somebody who
+    already has one specific molecule and a decision resting on it will get more from a
+    review than from any course.
 
     The worked examples are set in advance so that their difficulty follows the material.
     Questions about your own molecule are welcome throughout.

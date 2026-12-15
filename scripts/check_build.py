@@ -100,6 +100,10 @@ FORMS = {
     'rnaf-register-local-ai-tools': frozenset({'name', 'email', 'organization', 'cohort',
                                                'sector', 'vat_id', 'billing', 'po',
                                                'wishes'}),
+    'rnaf-accessibility': frozenset({'name', 'email', 'organization', 'modality',
+                                   'stage', 'message'}),
+    'rnaf-structure-review': frozenset({'name', 'email', 'organization', 'decision',
+                                       'budget', 'message'}),
     'rnaf-list': frozenset({'email'}),
 }
 HONEYPOT = '_honey'

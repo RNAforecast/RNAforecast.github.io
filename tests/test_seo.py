@@ -211,10 +211,12 @@ def test_sitemap_lists_the_public_pages(site):
         'https://rnaforecast.com/insights/',
         'https://rnaforecast.com/publications/',
         'https://rnaforecast.com/research/',
+        'https://rnaforecast.com/services/',
         'https://rnaforecast.com/training/',
         'https://rnaforecast.com/training/local-ai-tools/',
         'https://rnaforecast.com/list/',
         'https://rnaforecast.com/structure-review/',
+        'https://rnaforecast.com/target-site-accessibility/',
     }
     assert expected <= locs
     insights = {loc for loc in locs - expected

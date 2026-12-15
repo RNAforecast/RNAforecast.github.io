@@ -391,6 +391,124 @@ table tbody tr:hover { background: color-mix(in srgb, var(--color-text) 4%, tran
   border-left: 3px solid var(--color-accent); padding-left: 18px;
 }
 
+/* — offers —
+   Two kinds of offer need two rhythms, and neither of them is a card. A
+   commissioned assessment is a considered purchase read in full, so it is set
+   as a schedule row: the measure on the left, the fee large on the right, rows
+   divided by a hairline and nothing boxed. The training is a dated event, so
+   it leads with the date and sits on the surface tint, which marks it as a
+   different kind of thing without drawing a frame around it.
+   .blueprint is deliberately not used here. Its registration marks belong to
+   figures and forms, and a row of framed boxes reads as a grid of equals. */
+
+.offer-list { border-top: 1px solid var(--color-divider); }
+.offer {
+  position: relative;
+  display: grid; align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 0.34fr);
+  gap: clamp(18px, 3vw, 56px);
+  padding: clamp(24px, 3vw, 40px) 0 clamp(24px, 3vw, 40px) clamp(14px, 1.6vw, 26px);
+  border-bottom: 1px solid var(--color-divider);
+}
+/* The row being read is marked by a rule in the accent, drawn rather than
+   moved, so nothing shifts under the pointer. */
+.offer::before {
+  content: ""; position: absolute; left: 0; top: -1px; bottom: -1px;
+  width: 2px; background: var(--color-accent);
+  transform: scaleY(0); transform-origin: top;
+  transition: transform 180ms ease;
+}
+.offer:hover::before, .offer:focus-within::before { transform: scaleY(1); }
+@media (prefers-reduced-motion: reduce) { .offer::before { transition: none; } }
+
+.offer-h {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: clamp(21px, 2.2vw, 30px); line-height: 1.1;
+  text-transform: uppercase; margin: 10px 0 0;
+}
+.offer-main p { max-width: 60ch; margin: 12px 0 0; font-size: 15px; line-height: 1.62; color: var(--ink-82); }
+.offer-main .sec-link, .offer-main .actions { margin-top: 16px; }
+/* The fee sits flush to the measure's right edge, as a schedule sets a price
+   against its line, so the row spans the column rather than trailing off. */
+.offer-aside { text-align: right; }
+.offer-fee {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: clamp(24px, 2.5vw, 34px); line-height: 1;
+  color: var(--color-accent-800); margin-top: 8px;
+}
+.offer-unit {
+  font-size: 13px; line-height: 1.5; color: var(--ink-62);
+  margin: 8px 0 0 auto; max-width: 30ch;
+}
+
+/* The training band: one tinted field holding the dated offers. */
+.course-band {
+  background: var(--color-surface);
+  padding: clamp(22px, 2.8vw, 38px) clamp(20px, 2.8vw, 38px);
+  display: grid; gap: clamp(22px, 3.4vw, 52px);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+.course + .course { border-left: 1px solid var(--color-divider); padding-left: clamp(22px, 3vw, 44px); }
+.course-date {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: clamp(16px, 1.6vw, 20px); text-transform: uppercase;
+  letter-spacing: 0.03em; color: var(--color-accent-700);
+}
+.course-h {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: clamp(19px, 1.9vw, 25px); line-height: 1.12;
+  text-transform: uppercase; margin: 6px 0 0;
+}
+.course p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink-82); }
+.course .sec-link { margin-top: 14px; }
+.course-fee { font-size: 13px; color: var(--ink-62); margin-top: 10px; }
+@media (max-width: 760px) {
+  .offer-aside { text-align: left; }
+  .offer-unit { margin-left: 0; }
+  .course + .course { border-left: 0; padding-left: 0; border-top: 1px solid var(--color-divider); padding-top: clamp(22px, 5vw, 32px); }
+  .offer { grid-template-columns: 1fr; }
+  .offer-fee { margin-top: 16px; }
+}
+
+/* Two columns of prose where a section has two things to say and no figure
+   to put beside them, in place of .split with an empty second column. */
+.duo {
+  display: grid; gap: clamp(24px, 4vw, 64px);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+.duo-h {
+  font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: clamp(17px, 1.7vw, 21px); text-transform: uppercase;
+  letter-spacing: 0.02em; margin: 0 0 10px;
+}
+.duo p { margin: 0 0 12px; font-size: 15px; line-height: 1.62; color: var(--ink-82); }
+
+/* A hub page is not a statement: its job is to put the offers on screen when
+   the page loads, so the hero is set tight and the cards follow immediately.
+   The display face of a full hero costs four lines before anything is visible. */
+.hero-hub {
+  padding: clamp(28px, 3.4vw, 52px) 0 clamp(18px, 2.2vw, 28px);
+  display: grid; align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr);
+  column-gap: clamp(28px, 4vw, 72px);
+}
+.hero-hub .kicker { grid-column: 1 / -1; grid-row: 1; margin-bottom: 14px; }
+.hero-hub h1 {
+  grid-column: 1; grid-row: 2 / span 2; align-self: center;
+  font-size: clamp(30px, 3.3vw, 46px);
+}
+.hero-hub .hero-lead { grid-column: 2; grid-row: 2; margin: 2px 0 0; max-width: 46ch; }
+.hero-hub .hero-actions { grid-column: 2; grid-row: 3; margin-top: 20px; }
+
+@media (max-width: 760px) {
+  .hero-hub { grid-template-columns: 1fr; }
+  .hero-hub h1 { grid-column: 1; grid-row: auto; }
+  .hero-hub .hero-lead, .hero-hub .hero-actions { grid-column: 1; grid-row: auto; }
+  .hero-hub .hero-lead { margin-top: 18px; }
+}
+/* The offer grid carries the page, so it starts closer than a normal section. */
+.hub-offers { margin-top: clamp(8px, 1.4vw, 18px); }
+
 .hero-split {
   display: grid; align-items: center;
   grid-template-columns: minmax(0, 1fr) auto;
