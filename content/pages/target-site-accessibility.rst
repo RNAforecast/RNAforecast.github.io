@@ -3,21 +3,21 @@ Target site accessibility
 
 :title: Target site accessibility for ASO and siRNA, RNA Forecast
 :slug: target-site-accessibility
-:description: Gapmers that bind open sites hit 70 per cent knockdown twice as often. RNA Forecast ranks candidate sites by accessibility before synthesis.
+:description: Commissioned assessment of binding site accessibility for gapmer, ASO and siRNA design, in the context of the target transcript, before synthesis.
 :referrer: no-referrer-when-downgrade
-:summary: Candidates binding the open quarter of a transcript reach 70 per cent knockdown about twice as often as those binding the closed quarter. RNA Forecast ranks a candidate list by site accessibility in the full-length transcript before synthesis, with the numbers documented for a methods section.
+:summary: We assess the predicted accessibility of candidate binding sites for antisense oligonucleotides and siRNAs in the context of the full-length target transcript. You receive a ranked candidate list and a written assessment with a citable methods section, to support your selection before synthesis.
 :og_type: website
 :hero_class: hero-offer
 :hero_kicker: Commissioned assessment
 :hero_facts: Fee: From EUR 3,500 | Scope: One transcript, up to fifty candidates | Output: A written assessment with a citable methods section | Terms: Scope and fee agreed in writing before work starts
 :hero_title: Target site accessibility
-:hero_lead: Candidates that bind an open site reach 70 per cent knockdown about twice as often as candidates that bind a closed one, across 15,194 gapmers from published industrial screens. At 90 per cent knockdown the difference is close to fourfold. Which group your candidates fall into is known from the transcript, before anything is ordered.
+:hero_lead: We assess the predicted accessibility of candidate binding sites for antisense oligonucleotides and siRNAs. If you are selecting candidates for an ASO or siRNA screen, we can compare their binding sites across the target transcript and identify sites with low predicted accessibility. You receive a written assessment to support your selection before synthesis.
 :hero_actions: `Send an enquiry <#enquiry>`__ `What it delivers <#what-you-get-back>`__
 
 .. _what-you-get-back:
 
-What is a target site accessibility assessment
-----------------------------------------------
+What you receive
+----------------
 
 .. container:: split split-prose
 
@@ -27,29 +27,30 @@ What is a target site accessibility assessment
 
       .. container:: spec-k
 
-        Accessibility
+        Accessibility of each candidate site
 
-      The probability that the whole site is unpaired in the ensemble of the
-      full-length transcript, not of a fragment cut around it. The same number
-      is given as an opening cost in kcal/mol.
-
-    .. container:: spec-cell
-
-      .. container:: spec-k
-
-        Percentile
-
-      Its rank against every other site of that length in that transcript, so a
-      number can be read against the spread it came from.
+      We calculate the predicted accessibility of each binding site in the
+      context of the target transcript. The report includes the opening energy
+      for each site.
 
     .. container:: spec-cell
 
       .. container:: spec-k
 
-        Closed fraction
+        Comparison across the transcript
 
-      A flag on the candidates whose sites the structure argues against,
-      whatever the composition rules say.
+      We compare each candidate with other sites of the same length in the
+      transcript. This shows how its accessibility ranks within your target
+      sequence.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Candidate ranking
+
+      You receive a ranked list of your candidates, with low accessibility
+      sites identified for further consideration.
 
     .. container:: spec-cell
 
@@ -57,66 +58,156 @@ What is a target site accessibility assessment
 
         Methods
 
-      The transcript that was folded and why, with the software versions,
-      written as a methods section so the numbers can be reproduced and cited.
+      The report documents the sequences, calculation settings and software
+      versions used in the analysis. Your team can reproduce the calculations
+      and cite the methods in its own reports or publications.
 
     .. container:: spec-cell
 
       .. container:: spec-k
 
-        Limits
+        Interpretation
 
-      The limits for this molecule, and the observation that would contradict
-      the reading.
+      We explain the main differences between candidates and identify
+      assumptions that may affect the ranking.
 
   .. container:: split-main
 
-    Candidate lists are usually ranked by properties of the oligonucleotide,
-    i.e. composition, melting temperature and specificity. Those rankings
-    separate good molecules from poor ones. They say nothing about whether the
-    site each molecule is aimed at can be reached.
+    ASO and siRNA design typically considers properties such as sequence
+    composition, specificity and binding energy. Target accessibility provides
+    additional information about the structural context of each binding site.
 
-    Accessibility is a property of the target rather than of the
-    oligonucleotide. A site that is paired in the folded transcript is not
-    available to bind. For a gapmer, which has to find and hold its site
-    unaided, that is the difference between a candidate that can work and one
-    that never could.
+    We include this information in the assessment of your candidate list. The
+    results can help you prioritize sites before synthesis or investigate
+    differences in activity after an experimental screen.
 
-    A target site accessibility assessment puts a number on that for every
-    candidate on the list. The practical result is a shorter list. Candidates
-    whose sites the structure argues against can be dropped before synthesis,
-    so the same budget buys more molecules that had a chance.
+    ..
+      Candidate lists are usually ranked by properties of the oligonucleotide,
+      i.e. composition, melting temperature and specificity. Those rankings
+      separate good molecules from poor ones. They say nothing about whether the
+      site each molecule is aimed at can be reached.
 
-    Assessments are commissioned before a synthesis batch is committed, after a
-    walk when the hit pattern needs a structural explanation, when the target is
-    GC-rich and the composition rules no longer separate the candidates, and
-    when a partner or an internal committee asks why these sites and not others.
+      Accessibility is a property of the target rather than of the
+      oligonucleotide. A site that is paired in the folded transcript is not
+      available to bind. For a gapmer, which has to find and hold its site
+      unaided, that is the difference between a candidate that can work and one
+      that never could.
 
-    The work needs the transcript and the candidate list. Nothing has to be sent
-    before the scope and the transfer have been agreed.
+      A target site accessibility assessment puts a number on that for every
+      candidate on the list. The practical result is a shorter list. Candidates
+      whose sites the structure argues against can be dropped before synthesis,
+      so the same budget buys more molecules that had a chance.
+
+      Assessments are commissioned before a synthesis batch is committed, after a
+      walk when the hit pattern needs a structural explanation, when the target is
+      GC-rich and the composition rules no longer separate the candidates, and
+      when a partner or an internal committee asks why these sites and not others.
+
+      The work needs the transcript and the candidate list. Nothing has to be sent
+      before the scope and the transfer have been agreed.
+
+.. _when-to-request:
+
+When to request an assessment
+-----------------------------
+
+A target site accessibility assessment is useful when you are
+
+.. container:: bullets
+
+  - Selecting ASO or siRNA candidates for synthesis.
+  - Comparing several candidate sites in a structured transcript, where
+    composition and melting temperature no longer separate the candidates.
+  - Investigating differences in activity after a screen, when the hit pattern
+    needs a structural explanation.
+  - Preparing a scientific rationale for your choice of target sites, for a
+    partner or an internal committee.
 
 .. _scope-and-pricing:
 
 Scope and pricing
 -----------------
 
+.. container:: offer-list
+
+  .. container:: offer
+
+    .. container:: offer-main
+
+      .. container:: kicker-sm
+
+        Standard
+
+      .. container:: offer-h
+
+        One transcript, up to 50 candidates
+
+    .. container:: offer-aside
+
+      .. container:: offer-fee
+
+        EUR 3,500
+
+  .. container:: offer
+
+    .. container:: offer-main
+
+      .. container:: kicker-sm
+
+        Extended
+
+      .. container:: offer-h
+
+        One transcript, up to 250 candidates
+
+    .. container:: offer-aside
+
+      .. container:: offer-fee
+
+        EUR 6,000
+
+  .. container:: offer
+
+    .. container:: offer-main
+
+      .. container:: kicker-sm
+
+        Multiple transcripts
+
+      .. container:: offer-h
+
+        Isoforms or several targets
+
+    .. container:: offer-aside
+
+      .. container:: offer-fee
+
+        On request
+
 .. container:: split
 
   .. container:: split-main
 
-    A standard assessment covers one transcript and up to fifty candidates, for
-    EUR 3,500. A full walk of up to 250 candidates on one transcript is
-    EUR 6,000. Several transcripts, or a comparison across isoforms, are quoted.
-    Scope and fee are agreed in writing before work starts. Prices are net, plus
-    20 per cent VAT for institutions in Austria and plus applicable tax
-    elsewhere.
+    The fee includes the written assessment and one round of follow-up questions
+    on it after delivery.
 
-    A commission covers the candidate list on one transcript, the written
-    assessment described above, and one round of questions on that assessment
-    after it is delivered.
+    For projects involving several transcripts or additional analyses, we prepare
+    an individual offer. You receive the scope and fee in writing before work
+    begins.
 
-    The written offer states what the assessment covers for your target. It is
-    agreed before anything is sent.
+    Prices are net, plus 20 per cent VAT for institutions in Austria and plus
+    applicable tax elsewhere.
+
+    .. container:: kicker-sm
+
+      What we need from you
+
+    To prepare an offer, we need to know the target transcript, the type of
+    oligonucleotide and the approximate number of candidates. You can describe
+    your project in the enquiry form. Please wait until we have agreed on data
+    transfer before sending confidential sequences. Candidate coordinates and
+    oligonucleotide sequences are listed during the commissioning process, after
+    the initial enquiry.
 
     An assessment is not a collaboration and carries no co-authorship. The group
     keeps the assessment and its results.
@@ -199,11 +290,10 @@ Who does the work
     </figure>
     <div class="portrait-main">
       <h2>Michael T. Wolfinger</h2>
-      <p>Co-developer of the ViennaRNA Package, the software in which local folding and
-        accessibility were implemented and on which much of this field runs. Twenty-five
-        years on RNA structure, folding dynamics and the computational design of functional
-        RNAs, with work published in Nature Biotechnology, Nucleic Acids Research and
-        Nature Microbiology.</p>
+      <p>Michael T. Wolfinger performs the assessment. He is a computational RNA biologist
+        and co-developer of the ViennaRNA Package, the software in which local folding and
+        accessibility were implemented, with twenty-five years of experience in RNA
+        structure prediction and analysis.</p>
       <p><a href="/about/">About Michael T. Wolfinger</a> · <a href="/publications/">Publications</a></p>
     </div>
   </div>

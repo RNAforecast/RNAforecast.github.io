@@ -9,8 +9,8 @@ Services
 :og_type: website
 :hero_class: hero-hub
 :hero_kicker: Services
-:hero_title: RNA structure prediction and training
-:hero_lead: RNA secondary structure for groups with a decision to make, whether that is a commissioned assessment of one molecule, training for the people who will run the analysis themselves, or a collaboration on a funded project.
+:hero_title: RNA analysis and ViennaRNA training
+:hero_lead: RNA Forecast provides commissioned RNA analysis and practical ViennaRNA training for academic and industrial research teams. We assess predicted RNA structures and the accessibility of oligonucleotide target sites. We also teach researchers how to use the ViennaRNA Package and interpret the results in their own work.
 :hero_actions: `Commissioned assessments <#assessments>`__ `Training <#training-offers>`__
 
 .. _assessments:
@@ -30,16 +30,15 @@ Commissioned assessments
 
       .. container:: offer-h
 
-        Target site accessibility
+        Target site accessibility assessment
 
-      Whether the candidate sites of an antisense or siRNA campaign are open in
-      the folded transcript. Every candidate is reported against every other
-      site of the same length in the transcript, so the ranking says something
-      about this target rather than about the oligonucleotide.
+      Assess the accessibility of candidate binding sites during ASO or siRNA
+      design. We evaluate your candidates in the context of the target
+      transcript and provide a ranking to support selection before synthesis.
 
       .. container:: sec-link
 
-        `Details and enquiry → </target-site-accessibility/>`_
+        `Target site accessibility assessment → </target-site-accessibility/>`_
 
     .. container:: offer-aside
 
@@ -49,7 +48,7 @@ Commissioned assessments
 
       .. container:: offer-unit
 
-        One transcript, up to fifty candidates.
+        for one transcript and up to 50 candidates.
 
   .. container:: offer
 
@@ -63,15 +62,14 @@ Commissioned assessments
 
         RNA structure review
 
-      A scientific assessment of a predicted RNA secondary structure for a
-      defined question, whether that is a modified mRNA, a riboswitch, a viral
-      element or a designed construct. Which helices the calculation supports
-      and by what, where the ensemble disagrees with the structure in a
-      figure, and which observation would contradict the interpretation.
+      An independent assessment of a predicted RNA secondary structure for
+      your construct or sequence set. We examine the proposed structure,
+      assess alternative folds and explain the evidence relevant to your
+      research question.
 
       .. container:: sec-link
 
-        `Details and enquiry → </structure-review/>`_
+        `RNA structure review → </structure-review/>`_
 
     .. container:: offer-aside
 
@@ -81,7 +79,7 @@ Commissioned assessments
 
       .. container:: offer-unit
 
-        One question on one sequence or sequence set. Scope agreed in writing.
+        for one sequence or sequence set. Scope agreed in writing.
 
 .. _training-offers:
 
@@ -100,16 +98,18 @@ Training
 
       ViennaRNA training from the developers
 
-    The base module, Folding and the ensemble. Two afternoons, live online, at
-    most four participants per cohort, working on real sequences.
+    Learn to use RNAfold and interpret RNA secondary structure predictions
+    in a live online course with ViennaRNA co-developer Michael T. Wolfinger.
+    The course includes worked examples that you can repeat with your own
+    sequences.
 
     .. container:: course-fee
 
-      EUR 390 academic · EUR 790 companies
+      EUR 390 academic · EUR 790 companies, per participant
 
     .. container:: sec-link
 
-      `Details and registration → </training/>`_
+      `ViennaRNA training from the developers → </training/>`_
 
   .. container:: course
 
@@ -121,8 +121,9 @@ Training
 
       Local AI coding tools
 
-    A half-day live demonstration of coding agents running on consumer
-    hardware, with examples from computational biology.
+    See how locally hosted AI models and coding agents can be used in
+    computational biology. The live demonstration covers practical examples,
+    hardware requirements and data privacy.
 
     .. container:: course-fee
 
@@ -130,12 +131,12 @@ Training
 
     .. container:: sec-link
 
-      `Details and registration → </training/local-ai-tools/>`_
+      `Local AI coding tools for research groups → </training/local-ai-tools/>`_
 
 .. _collaborations-and-software:
 
-Collaborations and software
----------------------------
+Research collaborations and software
+------------------------------------
 
 .. container:: duo
 
@@ -145,14 +146,14 @@ Collaborations and software
 
       Research collaborations
 
-    RNA Forecast joins funded projects as a partner, with its own work package
-    and budget. Current work spans
-    RNA structure, RNA engineering, viral RNA biology and computational
-    methods, with groups in Europe, Asia and Australia.
+    RNA Forecast participates in funded research projects in computational
+    RNA biology, RNA engineering and viral RNA biology. We contribute
+    computational methods and scientific expertise to collaborations with
+    research groups in Europe, Asia and Australia.
 
     .. container:: sec-link
 
-      `Selected collaborations → </#collaborations>`_
+      `Selected research collaborations → </#collaborations>`_
 
   .. container:: duo-col
 
@@ -160,14 +161,13 @@ Collaborations and software
 
       ViennaRNA Package
 
-    The ViennaRNA Package, which includes RNAfold and RNAplfold, is free
-    software and stays free. It is not a product of RNA Forecast and no part of
-    it sits behind a paywall. The training and the assessments exist because
-    reading what the programs produce takes more than running them.
+    Michael T. Wolfinger is a co-developer of the ViennaRNA Package, which
+    includes RNAfold and RNAplfold. RNA Forecast offers training and commissioned
+    scientific analyses using ViennaRNA and related computational methods.
 
     .. container:: sec-link
 
-      `What RNA Forecast maintains → </#software>`_
+      `ViennaRNA software contributions → </#software>`_
 
 .. container:: footnote
 
