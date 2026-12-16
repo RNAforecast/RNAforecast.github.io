@@ -23,8 +23,13 @@ def test_the_anchors_michaelwolfinger_com_links_to_exist(site):
 
 
 def test_no_waitlist_form_is_left(site):
-    """Both courses have dates, so neither page collects a waitlist."""
-    assert 'rnaf-waitlist-' not in read(site / PAGE)
+    """Both scheduled courses have dates, so neither collects a waitlist for itself.
+    /training/ does carry one for the advanced courses, which have no dates yet."""
+    html = read(site / PAGE)
+    assert 'rnaf-waitlist-local-ai-tools' not in html
+    assert 'rnaf-waitlist-review' not in html
+    waitlists = re.findall(r'<form\b[^>]*/(rnaf-waitlist-[\w-]+)"', html)
+    assert waitlists == ['rnaf-waitlist-viennarna'], waitlists
     assert 'rnaf-waitlist-' not in read(site / AI_PAGE)
 
 
@@ -38,7 +43,7 @@ def test_the_local_ai_registration_form_is_complete(site):
     assert 'name="_honey"' in form
     assert '<input type="hidden" name="cohort" value="2027-02-11" />' in form
     required = set(re.findall(r'name="([^"]+)"[^>]*\srequired[\s/>]', form))
-    assert required == REGISTRATION_REQUIRED - {'cohort'}, required
+    assert required == LOCAL_AI_REQUIRED, required
     sector = re.search(r'<select[^>]*name="sector"[^>]*>(.*?)</select>', form, re.S).group(1)
     assert [v for v in re.findall(r'value="([^"]*)"', sector) if v] == ['academic', 'industry']
     assert 'EUR 290' in sector and 'EUR 590' in sector
@@ -48,8 +53,10 @@ def test_the_local_ai_registration_form_is_complete(site):
 # The fields the form-handler requires for rnaf-register-viennarna. A field required
 # there but missing here is a form nobody can submit; the reverse is a form that
 # accepts what the handler then rejects.
-REGISTRATION_REQUIRED = {'cohort', 'name', 'email', 'organization', 'sector', 'vat_id',
-                         'billing'}
+# Billing details are collected after the seat is confirmed, so neither form asks for
+# them. The handler still accepts them, so a page cached in a browser keeps working.
+REGISTRATION_REQUIRED = {'cohort', 'name', 'email', 'organization', 'sector'}
+LOCAL_AI_REQUIRED = REGISTRATION_REQUIRED - {'cohort'}
 COHORTS = {'2027-02-08': ('2027-02-08T14:00:00+01:00', '2027-02-09T17:30:00+01:00'),
            '2027-02-18': ('2027-02-18T14:00:00+01:00', '2027-02-19T17:30:00+01:00')}
 

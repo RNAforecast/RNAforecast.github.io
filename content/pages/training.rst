@@ -3,24 +3,22 @@ Training
 
 :title: ViennaRNA training from the developers | RNA Forecast
 :slug: training
-:description: ViennaRNA training from the developers. Base module Folding and the ensemble, online on 8–9 or 18–19 February 2027, four participants per cohort.
+:description: ViennaRNA training from the developers. Folding and the ensemble, live online on 8–9 or 18–19 February 2027, at most four participants.
 :referrer: no-referrer-when-downgrade
-:summary: ViennaRNA training from the developers, for research groups and individual researchers, live and remote. The first module, Folding and the ensemble, covers the nearest neighbour model, the folding algorithms, partition function folding, pair probabilities and which of MFE, centroid and MEA to report. Two online cohorts run on 8–9 and 18–19 February 2027, for at most four participants each. Advanced modules follow.
+:summary: ViennaRNA training from the developers, live online, for researchers who work with RNA sequences. The first course, Folding and the ensemble, covers RNAfold, base pair probabilities and the comparison of minimum free energy, centroid and MEA structures, on real sequences and with the commands to repeat them. Two cohorts run on 8–9 and 18–19 February 2027, for at most four participants each.
 :og_type: website
 :hero_class: hero-offer
 :hero_kicker: Training
 :hero_title: ViennaRNA training from the developers
-:hero_lead: The base module, Folding and the ensemble, teaches how to fold an RNA sequence and how to tell which parts of the prediction the calculation supports.
-:hero_facts: Dates: 8–9 or 18–19 February 2027 | Format: Live online, two afternoons, 14:00–17:30 Vienna time | Group: At most four participants | Price: EUR 390 academic, EUR 790 companies, plus tax
-:hero_actions: `Register for February <#register>`__ `What the module covers <#viennarna>`__
+:hero_lead: Learn to use ViennaRNA for RNA secondary structure prediction and interpret the results for your own research. In the first course, Folding and the ensemble, you will work with RNAfold, examine alternative structures and learn how to assess the reliability of a prediction.
+:hero_facts: Dates: 8–9 or 18–19 February 2027 | Format: Live online, two afternoons | Time: 14:00–17:30 Vienna time | Group size: Maximum four participants | Fee: EUR 390 academic, EUR 790 companies, per participant
+:hero_actions: `Register for February <#register>`__ `What the course covers <#viennarna>`__
 
 .. container:: lead
 
-  Michael T. Wolfinger has taught computational RNA biology since 2005, in
-  university courses at the University of Vienna, the University of Freiburg
-  and FH Campus Wien, and in invited workshops for research teams. The formats
-  below were developed out of that teaching experience. Work in the trainings is done on real
-  sequences and participants leave able to run  analyses on their own.
+  Michael T. Wolfinger teaches the course. He is a computational RNA biologist and
+  co-developer of the ViennaRNA Package. Since 2005 he has taught computational RNA
+  biology at the University of Vienna, the University of Freiburg and FH Campus Wien.
 
 .. _viennarna:
 
@@ -31,93 +29,120 @@ Folding and the ensemble
 
   8–9 and 18–19 February 2027
 
+.. container:: split split-prose
+
+  .. container:: spec spec-stack
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        RNA structure representation
+
+      Read dot bracket notation and produce structure diagrams with ``RNAplot``.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        RNAfold and the energy model
+
+      Examine how ``RNAfold`` calculates a minimum free energy structure and how
+      the nearest neighbour model contributes to the prediction.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Base pair probabilities
+
+      Calculate the partition function and use dot plots to identify helices
+      supported by the predicted ensemble.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Comparing structure predictions
+
+      Compare minimum free energy, centroid and MEA structures, and discuss which
+      representation is useful for different research questions.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Worked examples
+
+      Repeat the analyses on RNA sequences provided during the course.
+
+  .. container:: split-main
+
+    This course covers RNA secondary structure prediction with ViennaRNA. You will
+    run ``RNAfold``, examine base pair probabilities and compare the structures
+    returned by different prediction methods.
+
+    The exercises use real RNA sequences. You will receive the commands and worked
+    examples so that you can repeat the analyses after the course.
+
+    .. container:: kicker-sm
+
+      Who should attend
+
+    The course is intended for researchers and students who work with RNA sequences
+    and want to learn how to use ViennaRNA. Previous experience with ``RNAfold`` is
+    helpful but not required. You should be familiar with basic RNA biology. We
+    provide access to the computing environment used in the exercises, so nothing
+    has to be installed beforehand.
+
+    The course focuses on RNA secondary structure prediction and interpretation.
+    Tertiary structure modelling and laboratory methods are outside the programme.
+
+    If you need an assessment of a specific RNA construct, we also offer an
+    `RNA structure review </structure-review/>`__.
+
+.. _register-and-fees:
+
+Dates, fees and registration
+----------------------------
+
 .. container:: split
 
   .. container:: split-main
 
-    The ViennaRNA training is built as a series of modules that can be taken in any order.
+    Two cohorts are scheduled, each live online over two afternoons from 14:00 to
+    17:30 Vienna time, for at most four participants.
 
-    The series opens with a base module, Folding and the ensemble, which stays on
-    secondary structure and the Boltzmann ensemble and goes into both properly.
-    By the end of the course, you can take an RNA sequence, fold it, and say which
-    parts of the answer the calculation supports and which are one possibility among many.
-    Learning to make that judgement, and to defend it to a reviewer, is the content
-    of the module:
+    .. container:: bullets
 
-    - How a secondary structure is written down and drawn. Dot bracket notation, the
-      other representations in common use, drawings with ``RNAplot``, and what a single
-      clean diagram hides.
-    - What ``RNAfold`` actually computes. The nearest neighbour energy model, the
-      assumptions that make the calculation possible at all, and the dynamic programming
-      underneath it, from Nussinov to Zuker.
-    - Why one structure is not the answer. Partition function folding, pair
-      probabilities and the dot plot, which is where a well supported helix becomes
-      visibly different from a guess.
-    - Which of the answers to report. The reliability measures the programs already
-      produce, and MFE against centroid against MEA for a given question.
+      - Monday 8 and Tuesday 9 February 2027
+      - Thursday 18 and Friday 19 February 2027
 
-    Participants leave with the worked examples and the commands that produced them,
-    which they can follow again on their own sequences.
+    .. container:: kicker-sm
 
-    ..  The base module is suited for people who already meet structure predictions
-        in their work and want to read them properly. Experimental RNA labs adding
-        computational depth, doctoral programmes, biotech teams working on mRNA,
-        siRNA or structured RNA, computational groups and tool developers.
-
-    The open cohort runs live and remote, over two afternoons of three and a half hours,
-    European afternoon and North American morning, for at most four participants.
-
-    Two cohorts are scheduled, each from 14:00 to 17:30 Vienna time (CET):
-
-    - Monday 8 and Tuesday 9 February 2027
-    - Thursday 18 and Friday 19 February 2027
+      Fees
 
     The launch price per participant is EUR 390 for academic and non-profit research
-    institutions and EUR 790 for companies, plus 20 % VAT for institutions in Austria and
-    plus applicable tax for institutional customers outside Austria. Academic means
-    universities, university hospitals and public or non-profit research institutes.
-    Companies pay the industry price, start-ups included. Seats are sold to
-    institutions and invoiced. They go in the order registrations arrive, and each
-    registration is confirmed personally before the invoice is issued. Cancellation is free
-    up to one month before the course. After that the full price is due.
-    
-    ..  In-house training for one group runs as a full day, remote or on site.
-        Materials stay with the participants.
+    institutions, i.e. universities, university hospitals and public or non-profit
+    research institutes. It is EUR 790 for companies, start-ups included. Prices are
+    net, plus 20 % VAT for institutions in Austria and plus applicable tax for
+    institutional customers outside Austria.
 
-    Beyond the base module, advanced courses are in preparation and will be announced through December and January:
+    .. container:: kicker-sm
 
-    ..  The base module is the recommended starting point without being a prerequisite,
-        so every advanced module opens with a short ``RNAfold`` primer for anyone who
-        has not attended it. Four are planned, in the order they are likely to run.
+      Registration
 
-    - Experimental data in the model, and what chemical probing does and does not settle.
-    - Accessibility and RNA–RNA interaction, for siRNA, antisense and miRNA target sites.
-    - Long RNAs and comparative evidence, for viral genomes and conserved elements.
-    - Suboptimal structures and folding landscapes.
+    The online courses are for institutional participants. Register with the form,
+    and we confirm places by email in the order registrations arrive. The invoice
+    follows the confirmation, and your institution supplies its VAT identification
+    number and billing address at that point.
 
-    The `mailing list </list/>`__ carries the dates of the advanced modules once they are set.
+    .. container:: kicker-sm
 
-    Four things stay outside every course. Tertiary structure prediction. Wet-lab work,
-    including probing library preparation. Building or engineering an analysis pipeline.
-    Design methodology, meaning how to arrive at a construct, as distinct from how to
-    read what a prediction says about one. The courses cover how far secondary structure
-    and ensembles carry a question before those become necessary.
+      Cancellation
 
-    An `RNA structure review </structure-review/>`__ is a separate service. Somebody who
-    already has one specific molecule and a decision resting on it will get more from a
-    review than from any course.
-
-    The worked examples are set in advance so that their difficulty follows the material.
-    Questions about your own molecule are welcome throughout.
-
-    Free material on the topic, in reading order on the
-    `ViennaRNA in practice <https://michaelwolfinger.com/rna-structure-prediction/>`__
-    page:
-    `RNAfold and the ensemble <https://michaelwolfinger.com/blog/2026/rnafold-in-practice/>`__,
-    `SHAPE and chemical probing data <https://michaelwolfinger.com/blog/2026/How-to-Interpret-SHAPE-and-Chemical-Probing-Data-for-RNA-Structure-Decisions/>`__,
-    `RNAplfold and accessibility <https://michaelwolfinger.com/blog/2026/rnaplfold-accessibility/>`__,
-    the `ViennaRNA 2.8.0 release note <https://michaelwolfinger.com/blog/2026/viennarna-2-8-0/>`__
-    and the `RNA structure glossary <https://michaelwolfinger.com/glossary/>`__.
+    Cancellation is free up to one month before the course. After that the full price
+    is due.
 
   .. container:: blueprint
 
@@ -162,27 +187,101 @@ Folding and the ensemble
             <option value="industry">Company, EUR 790</option>
           </select>
         </p>
-        <p class="field">
-          <label for="register-vat">VAT ID <abbr title="required">*</abbr></label>
-          <input class="input" type="text" id="register-vat" name="vat_id"
-                 aria-describedby="register-vat-hint" required />
-          <span class="form-note" id="register-vat-hint">The institution's VAT identification number, for example ATU12345678. Institutions outside the EU give their tax number.</span>
-        </p>
-        <p class="field">
-          <label for="register-billing">Billing address <abbr title="required">*</abbr></label>
-          <textarea class="input" id="register-billing" name="billing" rows="4"
-                    autocomplete="street-address" required></textarea>
-        </p>
-        <p class="field">
-          <label for="register-po">Purchase order number</label>
-          <input class="input" type="text" id="register-po" name="po"
-                 placeholder="If your institution uses one" />
-        </p>
-        <p class="form-note">Seats are confirmed by personal reply in the order registrations arrive. The invoice follows the confirmation. Cancellation is free up to one month before the course.</p>
+        <p class="form-note">Seats are confirmed by personal reply in the order registrations arrive. Billing details are collected after the seat is confirmed. Cancellation is free up to one month before the course.</p>
         <button class="btn btn-primary btn-block" type="submit">Register</button>
         <p class="form-note form-fallback">Problems with the form? Email
           <a href="mailto:hello@rnaforecast.com">hello&#64;rnaforecast.com</a>.</p>
       </form>
+
+.. _advanced-courses:
+
+Advanced courses in preparation
+-------------------------------
+
+.. container:: split
+
+  .. container:: split-main
+
+    Further ViennaRNA courses are in preparation. Planned topics include analysis of
+    chemical probing data, RNA accessibility and interactions, comparative analysis
+    of long RNAs, and folding landscapes.
+
+    .. container:: bullets
+
+      - Experimental data in the model, and what chemical probing does and does not
+        settle.
+      - Accessibility and RNA–RNA interaction, for siRNA, antisense and miRNA target
+        sites.
+      - Long RNAs and comparative evidence, for viral genomes and conserved elements.
+      - Suboptimal structures and folding landscapes.
+
+    In-person courses in Vienna, Austria are in preparation for the second quarter of
+    2027.
+
+    Join the waiting list to receive the dates when registration opens, and say
+    whether you would rather attend online or in Vienna.
+
+  .. container:: blueprint
+
+    .. container:: kicker-sm
+
+      Waiting list
+
+    .. raw:: html
+
+      <form class="contact-form" method="post" id="advanced"
+            action="https://forms.rnaforecast.com/rnaf-waitlist-viennarna">
+        <p class="form-error" id="viennarna-error" role="alert" tabindex="-1">Something was missing or not valid. Please check the fields and send again.</p>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="hidden" name="topic" value="viennarna" />
+        <p class="field">
+          <label for="advanced-email">Email <abbr title="required">*</abbr></label>
+          <input class="input" type="email" id="advanced-email" name="email"
+                 autocomplete="email" required />
+        </p>
+        <p class="field">
+          <label for="advanced-name">Name</label>
+          <input class="input" type="text" id="advanced-name" name="name"
+                 autocomplete="name" />
+        </p>
+        <p class="field">
+          <label for="advanced-organization">Institution</label>
+          <input class="input" type="text" id="advanced-organization" name="organization"
+                 autocomplete="organization" />
+        </p>
+        <p class="field">
+          <label for="advanced-format">Online or in Vienna</label>
+          <select class="input" id="advanced-format" name="format">
+            <option value="">Please choose</option>
+            <option value="remote">Online</option>
+            <option value="on-site">In person in Vienna</option>
+            <option value="either">Either</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="advanced-wishes">Which topics interest you?</label>
+          <textarea class="input" id="advanced-wishes" name="wishes" rows="4"
+                    placeholder="Probing data, accessibility, long RNAs, folding landscapes, or something else."></textarea>
+        </p>
+        <p class="form-note">You hear from Michael T. Wolfinger when the dates are set. No other mail, and you can unsubscribe at any time.</p>
+        <button class="btn btn-primary btn-block" type="submit">Join the waiting list</button>
+      </form>
+
+.. _further-reading:
+
+Further reading
+---------------
+
+Free material on the topic, in reading order on the
+`ViennaRNA in practice <https://michaelwolfinger.com/rna-structure-prediction/>`__ page.
+
+.. container:: bullets
+
+  - `RNAfold and the ensemble <https://michaelwolfinger.com/blog/2026/rnafold-in-practice/>`__
+  - `SHAPE and chemical probing data <https://michaelwolfinger.com/blog/2026/How-to-Interpret-SHAPE-and-Chemical-Probing-Data-for-RNA-Structure-Decisions/>`__
+  - `RNAplfold and accessibility <https://michaelwolfinger.com/blog/2026/rnaplfold-accessibility/>`__
+  - `ViennaRNA 2.8.0 release note <https://michaelwolfinger.com/blog/2026/viennarna-2-8-0/>`__
+  - `RNA structure glossary <https://michaelwolfinger.com/glossary/>`__
 
 .. _local-ai-tools:
 

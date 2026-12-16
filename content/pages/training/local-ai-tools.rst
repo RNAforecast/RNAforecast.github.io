@@ -3,14 +3,14 @@ Local AI coding tools
 
 :title: Local AI coding tools for research groups | RNA Forecast
 :slug: training/local-ai-tools
-:description: Half-day live demonstration of coding agents on local models, with computational biology examples. Online, 11 February 2027.
+:description: Half-day live demonstration of AI coding agents on locally hosted models, with computational biology examples. Live online, 11 February 2027.
 :referrer: no-referrer-when-downgrade
-:summary: A half-day live demonstration of what coding agents, Claude Code, Codex CLI, OpenCode and pi, can do with models on consumer hardware, served by LM Studio, Ollama and exo, on examples from computational biology. Model choice, a research workflow, privacy and cost. The first cohort runs online on Thursday 11 February 2027, 14:00 to 18:00 Vienna time.
+:summary: A half-day live demonstration of AI coding agents running against models hosted on your own hardware, on examples from computational biology. Model and hardware choice, a scientific programming workflow, the agents in use with LM Studio, Ollama and exo, and what leaves the machine under each configuration. Live online on Thursday 11 February 2027, 14:00 to 18:00 Vienna time.
 :og_type: website
 :hero_class: hero-offer
 :hero_kicker: Training
 :hero_title: Local AI coding tools for research groups
-:hero_lead: A half-day live demonstration of what coding agents can do with models on consumer hardware, on examples from computational biology, for groups whose unpublished data and code must not leave the machine.
+:hero_lead: See how AI coding agents can support scientific programming using models hosted on your own hardware. In this live demonstration we use computational biology examples to assess what local models can do, how much memory they need and which privacy settings to check.
 :hero_facts: Date: Thursday 11 February 2027 | Format: Live online demonstration, one afternoon, 14:00–18:00 Vienna time | Group: At most twelve participants | Price: EUR 290 academic, EUR 590 companies, plus tax
 :hero_actions: `Register for 11 February <#register-local-ai>`__ `What it covers <#local-ai-tools>`__
 
@@ -19,51 +19,120 @@ Local AI coding tools
 What the session covers
 -----------------------
 
+.. container:: split split-prose
+
+  .. container:: spec spec-stack
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Hardware and model selection
+
+      Compare the memory requirements of local models on machines with 16, 24, 32
+      and 64 GB of memory. We show how to check whether a model can use the tools a
+      coding agent needs, rather than trusting the agent's own report, and where
+      context size becomes the next limit.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Scientific programming
+
+      Follow a computational biology example involving a script, an analysis
+      notebook and tests. We show how to review the changes an agent makes, and how
+      ``AGENTS.md`` and ``CLAUDE.md`` hold instructions that last between sessions.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Local coding agents
+
+      See the tools in use with LM Studio, Ollama and exo. The demonstration
+      includes Claude Code, OpenAI Codex CLI, OpenCode and pi, and which agent works
+      with which backend is part of what the session establishes.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Privacy and cost
+
+      Examine which data may leave the machine under different configurations,
+      including the telemetry switches. We compare the cost of local hardware with a
+      year of spending on hosted models.
+
+  .. container:: split-main
+
+    .. container:: kicker-sm
+
+      Who should attend
+
+    The session is intended for researchers and research software developers who
+    want to evaluate local AI coding tools. Some experience with programming will
+    help you follow the examples.
+
+    .. container:: kicker-sm
+
+      Format
+
+    This is a live demonstration. The tools run on the instructor's hardware and the
+    configurations are explained as we go. Questions are welcome throughout.
+    Installing the tools is not covered. The published guides below are the place to
+    start for that. The session is updated for every run, because the tools change
+    constantly.
+
+    .. container:: kicker-sm
+
+      The guides
+
+    .. container:: bullets
+
+      - `Claude Code with a local model on Apple Silicon <https://michaelwolfinger.com/blog/2026/claude-code-local-llm-apple-silicon/>`__
+      - `Claude Code with Ollama <https://michaelwolfinger.com/blog/2026/claude-code-ollama-local-llm/>`__
+      - `Codex CLI with LM Studio, Ollama or exo <https://michaelwolfinger.com/blog/2026/codex-cli-local-model-lm-studio-ollama/>`__
+      - `Four coding agents against ten local models <https://michaelwolfinger.com/blog/2026/coding-agents-local-models-exo-cluster/>`__
+      - `A reproducible data analysis with a local model <https://michaelwolfinger.com/blog/2026/claude-code-scientific-data-analysis/>`__
+
+.. _register-and-price:
+
+Date, price and registration
+----------------------------
+
 .. container:: split
 
   .. container:: split-main
 
     The first cohort runs live and remote on Thursday 11 February 2027, from 14:00 to
-    18:00 Vienna time (CET), European afternoon and North American morning.
+    18:00 Vienna time (CET), European afternoon and North American morning, for at
+    most twelve participants.
 
-    The session is a live demonstration that shows what can be done
-    today with models that run on consumer hardware, i.e. a single Mac or Linux box
-    or a cluster of several machines, served by LM Studio, Ollama and
-    exo, and driven by the coding agents Claude Code, OpenAI Codex CLI, OpenCode and pi.
-    Every example comes from computational biology, with real scientific code and data.
+    .. container:: kicker-sm
 
-    It is meant for research groups and small teams whose unpublished data, manuscripts
-    and code must not leave their own machines, and who want to judge whether local
-    models are good enough for their work before they invest in hardware or setup time.
-
-    - Hardware and model choice. What fits in 16, 24, 32 and 64 GB with measured memory
-      needs, tool calling as the property that decides whether a model is usable at all
-      and how to check it instead of trusting the agent's report, and context size as
-      the second limit.
-    - A research workflow on a computational biology task. Scripts and analysis
-      notebooks, tests as the safety net, ``AGENTS.md`` and ``CLAUDE.md`` for durable
-      instructions, reading diffs.
-    - Where local models fall short of hosted ones, how that shows up on scientific
-      code, and how to work around it.
-    - Privacy and cost. What leaves the machine under each configuration, the telemetry
-      switches, and what a GPU box costs against a year of API spend.
+      Price
 
     The launch price per participant is EUR 290 for academic and non-profit research
-    institutions and EUR 590 for companies, plus 20 % VAT for institutions in Austria and
-    plus applicable tax for institutional customers outside Austria. Seats are sold to institutions and invoiced, each
-    registration is confirmed personally before the invoice is issued, and cancellation
-    is free up to one month before the course. After that the full price is due.
+    institutions and EUR 590 for companies. Prices are net, plus 20 % VAT for
+    institutions in Austria and plus applicable tax for institutional customers
+    outside Austria.
 
-    The session shows the tools at work and does not walk through installing them.
-    For setting them up afterwards, the published guides below are the place to start.
-    The session is updated for every run, because the tools change constantly.
+    .. container:: kicker-sm
 
-    The guides:
-    `Claude Code with a local model on Apple Silicon <https://michaelwolfinger.com/blog/2026/claude-code-local-llm-apple-silicon/>`__,
-    `Claude Code with Ollama <https://michaelwolfinger.com/blog/2026/claude-code-ollama-local-llm/>`__,
-    `Codex CLI with LM Studio, Ollama or exo <https://michaelwolfinger.com/blog/2026/codex-cli-local-model-lm-studio-ollama/>`__,
-    `four coding agents against ten local models <https://michaelwolfinger.com/blog/2026/coding-agents-local-models-exo-cluster/>`__
-    and `a reproducible data analysis with a local model <https://michaelwolfinger.com/blog/2026/claude-code-scientific-data-analysis/>`__.
+      Registration
+
+    The online courses are for institutional participants. Register with the form,
+    and we confirm places by email in the order registrations arrive. The invoice
+    follows the confirmation, and your institution supplies its VAT identification
+    number and billing address at that point.
+
+    .. container:: kicker-sm
+
+      Cancellation
+
+    Cancellation is free up to one month before the course. After that the full price
+    is due.
 
   .. container:: blueprint
 
@@ -102,27 +171,11 @@ What the session covers
           </select>
         </p>
         <p class="field">
-          <label for="local-ai-vat">VAT ID <abbr title="required">*</abbr></label>
-          <input class="input" type="text" id="local-ai-vat" name="vat_id"
-                 aria-describedby="local-ai-vat-hint" required />
-          <span class="form-note" id="local-ai-vat-hint">The institution's VAT identification number, for example ATU12345678. Institutions outside the EU give their tax number.</span>
-        </p>
-        <p class="field">
-          <label for="local-ai-billing">Billing address <abbr title="required">*</abbr></label>
-          <textarea class="input" id="local-ai-billing" name="billing" rows="4"
-                    autocomplete="street-address" required></textarea>
-        </p>
-        <p class="field">
-          <label for="local-ai-po">Purchase order number</label>
-          <input class="input" type="text" id="local-ai-po" name="po"
-                 placeholder="If your institution uses one" />
-        </p>
-        <p class="field">
           <label for="local-ai-wish">What would you like to see?</label>
           <textarea class="input" id="local-ai-wish" name="wishes" rows="3"
                     placeholder="A kind of task, a model or an agent you are considering"></textarea>
         </p>
-        <p class="form-note">Seats are confirmed by personal reply in the order registrations arrive. The invoice follows the confirmation. Cancellation is free up to one month before the course.</p>
+        <p class="form-note">Seats are confirmed by personal reply in the order registrations arrive. Billing details are collected after the seat is confirmed. Cancellation is free up to one month before the course.</p>
         <button class="btn btn-primary btn-block" type="submit">Register for 11 February</button>
         <p class="form-note form-fallback">Problems with the form? Email
           <a href="mailto:hello@rnaforecast.com">hello&#64;rnaforecast.com</a>.</p>

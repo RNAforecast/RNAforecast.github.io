@@ -130,6 +130,7 @@
   --space-2: 6.8px;
   --space-3: 10.2px;
   --space-4: 13.6px;
+  --space-5: 17px;
 
   --ink-88: color-mix(in srgb, var(--color-text) 88%, transparent);
   --ink-82: color-mix(in srgb, var(--color-text) 82%, transparent);
@@ -1067,6 +1068,9 @@ article > section.theme > .theme-body { grid-column: 2; grid-row: 1 / span 2; }
   width: 6px; height: 6px; background: var(--color-accent);
 }
 .bullets p { margin: 0; }
+/* A label after a list needs more air than the list's own 12px row gap, or the
+   first term reads as another item. */
+.bullets + .kicker-sm, .bullets + p { margin-top: var(--space-5); }
 
 /* — portrait pairing — */
 .portrait { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(24px, 3.4vw, 40px); align-items: start; }

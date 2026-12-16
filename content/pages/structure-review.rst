@@ -9,15 +9,15 @@ RNA structure review
 :og_type: website
 :hero_class: hero-offer
 :hero_kicker: Commissioned assessment
-:hero_facts: Fee: From EUR 2,500 | Scope: One question on one sequence or sequence set | Output: A written assessment with a citable methods section | Terms: Scope and fee agreed in writing before work starts
+:hero_facts: Fee: From EUR 2,500 | Output: Written scientific assessment | Terms: Scope agreed before work begins
 :hero_title: RNA structure review
-:hero_lead: A secondary structure prediction takes a second. The decisions built on it, a synthesis run, a mutant series, a figure in a grant, cost months. A commissioned scientific assessment reads the prediction the way a code review reads code, states what is supported and by what, and is documented so that it holds up in a manuscript, a grant or a design meeting.
-:hero_actions: `Send an enquiry <#enquiry>`__ `What a review is <#what-a-review-will-contain>`__
+:hero_lead: Commission an independent review of a predicted RNA secondary structure for your sequence or construct. We assess the proposed structure, examine alternative folds and explain which conclusions are supported by the calculations and any experimental data you provide.
+:hero_actions: `Send an enquiry <#enquiry>`__ `What the review covers <#what-a-review-will-contain>`__
 
 .. _what-a-review-will-contain:
 
-What is an RNA structure review
--------------------------------
+What the review covers
+----------------------
 
 .. container:: split split-prose
 
@@ -27,29 +27,40 @@ What is an RNA structure review
 
       .. container:: spec-k
 
-        Support
+        Evidence for the proposed structure
 
-      Which helices of the predicted structure are supported, and by what, i.e.
-      base pair probabilities, ensemble diversity, suboptimal structures,
-      conservation where homologues exist, probing data where there are any.
-
-    .. container:: spec-cell
-
-      .. container:: spec-k
-
-        Ensemble
-
-      Where the ensemble disagrees with the single structure in the figure, and
-      whether that disagreement touches the region the question is about.
+      We examine the helices relevant to your question using base pair
+      probabilities and alternative structures. Where available, we include
+      comparative evidence and experimental probing data.
 
     .. container:: spec-cell
 
       .. container:: spec-k
 
-        Next experiment
+        Alternative structures
 
-      Which observation would contradict the interpretation, so that the next
-      experiment is chosen to settle something.
+      We identify alternative folds that may affect the interpretation of your
+      construct. Particular attention is given to the regions relevant to your
+      experiment or design.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Model limitations
+
+      We explain which features of your molecule are outside the calculation and
+      how they may affect the interpretation. These can include nucleotide
+      modifications, protein interactions and tertiary contacts.
+
+    .. container:: spec-cell
+
+      .. container:: spec-k
+
+        Follow-up experiments
+
+      Where the available evidence is insufficient, we suggest experiments that
+      could distinguish between the main structural interpretations.
 
     .. container:: spec-cell
 
@@ -57,30 +68,38 @@ What is an RNA structure review
 
         Methods
 
-      The methods and software versions, named as in a methods section, so that
-      the assessment can be cited.
+      The review records the methods, settings and software versions used. Your
+      group can cite the assessment and reproduce the calculations.
 
   .. container:: split-main
 
-    An RNA structure review evaluates computational results with the published
-    methods of the field. It answers one defined question about one sequence or
-    one set of sequences. The answer is written down so that it can be repeated
-    and cited.
+    An RNA structure review answers one defined scientific question about one
+    sequence or one set of sequences, using the published methods of the field.
+    The answer is written down so that your group can repeat it and cite it.
 
-    Reviews are commissioned before modified mRNAs go to synthesis, before a
-    mutant series designed against a helix, and before a structure figure goes
-    into a manuscript or a grant application. They are also commissioned when
-    probing data and prediction disagree, and when a design has to keep its
-    structure under sequence changes.
-
-    A review is not tertiary structure prediction, wet-lab work, project
-    management, or a promise about how the molecule behaves in a cell. It says
-    how far the computation carries the question and where the evidence has to
-    come from somewhere else.
+    The review focuses on RNA secondary structure. We identify the limits of the
+    calculations and indicate where additional experimental evidence would be
+    needed.
 
     The work needs the sequence, the question the structure has to answer, and
     any probing or structural data that already exists. Nothing has to be sent
     before the scope and the transfer have been agreed.
+
+.. _when-to-request:
+
+When to request a review
+------------------------
+
+An RNA structure review is useful when a predicted structure informs an
+experimental or research decision.
+
+.. container:: bullets
+
+  - Before ordering an RNA construct or mutant series.
+  - When a proposed helix is important to a functional interpretation.
+  - When probing data and structure predictions disagree.
+  - When you need a second opinion on an existing analysis.
+  - When sequence changes may alter a structure relevant to your design.
 
 .. _scope-and-pricing:
 
@@ -91,18 +110,18 @@ Scope and pricing
 
   .. container:: split-main
 
-    Projects start at EUR 2,500. The fee depends on the number and length of the
-    sequences, on what experimental data exists and on the analysis the question
-    needs. Scope and fee are agreed in writing before work starts. Prices are net,
-    plus 20 per cent VAT for institutions in Austria and plus applicable tax
-    elsewhere.
+    Reviews start at EUR 2,500. The fee depends on sequence length, the number of
+    constructs, the available experimental data and the analysis required.
 
-    A commission covers one defined question on one sequence or one set of
-    sequences, the written document described above, and one round of questions on
-    that document after it is delivered.
+    Each review addresses a defined scientific question. Before work begins, we
+    agree on the scope and fee in writing. Prices are net, plus 20 per cent VAT
+    for institutions in Austria and plus applicable tax elsewhere.
 
-    A review is not a collaboration and carries no co-authorship. The group keeps
-    the document and its results.
+    The fee includes the written review and one round of follow-up questions.
+
+    The review is delivered as a commissioned scientific service. Your group
+    receives the report and may cite its findings and methods. Publication
+    authorship is outside the scope of the commission.
 
     Whether the candidate sites of an antisense or siRNA campaign are open in the
     folded transcript is a separate assessment, under
@@ -142,13 +161,14 @@ Scope and pricing
                  autocomplete="organization" />
         </p>
         <p class="field">
-          <label for="review-decision">What rests on it</label>
+          <label for="review-decision">What do you need the review for?</label>
           <select class="input" id="review-decision" name="decision">
             <option value="">Please choose</option>
-            <option value="before-synthesis">Before synthesis or ordering</option>
-            <option value="manuscript">A structure figure in a manuscript or grant</option>
-            <option value="probing-disagrees">Probing data and prediction disagree</option>
-            <option value="design-stability">A design that has to hold its structure</option>
+            <option value="before-synthesis">Construct design or synthesis</option>
+            <option value="manuscript">Manuscript or grant application</option>
+            <option value="probing-disagrees">Disagreement with probing data</option>
+            <option value="variants-comparison">Comparison of sequence variants</option>
+            <option value="second-opinion">Second opinion on a prediction</option>
             <option value="other">Other</option>
           </select>
         </p>
@@ -164,9 +184,9 @@ Scope and pricing
           </select>
         </p>
         <p class="field">
-          <label for="review-message">Molecule and question <abbr title="required">*</abbr></label>
+          <label for="review-message">Describe your molecule and question <abbr title="required">*</abbr></label>
           <textarea class="input" id="review-message" name="message" rows="5" required
-                    placeholder="Which sequence or sequences, the question the structure has to answer, and any probing data that exists."></textarea>
+                    placeholder="Tell us what you would like to know about the structure. You do not need to send confidential sequences with your initial enquiry."></textarea>
         </p>
         <p class="form-note">You get a reply from Michael T. Wolfinger, usually within two working days. No sequences are needed to agree scope, and none should be sent before transfer has been settled.</p>
         <button class="btn btn-primary btn-block" type="submit">Send the enquiry</button>
