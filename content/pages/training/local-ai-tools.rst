@@ -51,8 +51,8 @@ What the session covers
         Local coding agents
 
       See the tools in use with LM Studio, Ollama and exo. The demonstration
-      includes Claude Code, OpenAI Codex CLI, OpenCode and pi, and which agent works
-      with which backend is part of what the session establishes.
+      includes Claude Code, OpenAI Codex CLI, OpenCode and pi, shown with the local
+      backends each supports, with the limitations of each configuration explained.
 
     .. container:: spec-cell
 

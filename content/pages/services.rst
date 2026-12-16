@@ -127,7 +127,7 @@ Training
 
     .. container:: course-fee
 
-      EUR 290 academic · EUR 590 companies
+      EUR 290 academic · EUR 590 companies, per participant
 
     .. container:: sec-link
 

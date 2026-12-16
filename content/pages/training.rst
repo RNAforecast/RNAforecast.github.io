@@ -17,8 +17,9 @@ Training
 .. container:: lead
 
   Michael T. Wolfinger teaches the course. He is a computational RNA biologist and
-  co-developer of the ViennaRNA Package. Since 2005 he has taught computational RNA
-  biology at the University of Vienna, the University of Freiburg and FH Campus Wien.
+  co-developer of the ViennaRNA Package. He has taught computational RNA biology since
+  2005, including courses at the University of Vienna, the University of Freiburg and
+  FH Campus Wien.
 
 .. _viennarna:
 

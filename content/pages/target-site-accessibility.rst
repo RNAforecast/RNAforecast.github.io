@@ -1,5 +1,5 @@
-Target site accessibility
-#########################
+Target site accessibility assessment
+####################################
 
 :title: Target site accessibility for ASO and siRNA, RNA Forecast
 :slug: target-site-accessibility
@@ -10,7 +10,7 @@ Target site accessibility
 :hero_class: hero-offer
 :hero_kicker: Commissioned assessment
 :hero_facts: Fee: From EUR 3,500 | Scope: One transcript, up to fifty candidates | Output: A written assessment with a citable methods section | Terms: Scope and fee agreed in writing before work starts
-:hero_title: Target site accessibility
+:hero_title: Target site accessibility assessment
 :hero_lead: We assess the predicted accessibility of candidate binding sites for antisense oligonucleotides and siRNAs. If you are selecting candidates for an ASO or siRNA screen, we can compare their binding sites across the target transcript and identify sites with low predicted accessibility. You receive a written assessment to support your selection before synthesis.
 :hero_actions: `Send an enquiry <#enquiry>`__ `What it delivers <#what-you-get-back>`__
 
@@ -49,8 +49,9 @@ What you receive
 
         Candidate ranking
 
-      You receive a ranked list of your candidates, with low accessibility
-      sites identified for further consideration.
+      You receive a list of your candidates ranked by predicted target site
+      accessibility, with sites of low predicted accessibility identified for
+      further consideration.
 
     .. container:: spec-cell
 
@@ -118,8 +119,8 @@ A target site accessibility assessment is useful when you are
   - Selecting ASO or siRNA candidates for synthesis.
   - Comparing several candidate sites in a structured transcript, where
     composition and melting temperature no longer separate the candidates.
-  - Investigating differences in activity after a screen, when the hit pattern
-    needs a structural explanation.
+  - Investigating whether differences in target accessibility may contribute to
+    the activity observed in a screen.
   - Preparing a scientific rationale for your choice of target sites, for a
     partner or an internal committee.
 
