@@ -644,11 +644,16 @@ PAGE_TYPES = {'WebPage', 'CollectionPage', 'ProfilePage', 'AboutPage',
 
 
 def git_dates(source):
-    """(first commit, last commit) of a source file as ISO dates, or None.
+    """(first commit, last commit) of a source file as ISO 8601 date-times, or None.
 
     Google's ProfilePage guidance asks for dateCreated and dateModified;
     the repository knows both, the way the sitemap knows lastmod. Needs the
     full history (CI checks out with fetch-depth: 0).
+
+    Both are typed DateTime by schema.org, so the time and UTC offset that
+    `git log --format=%cI` already returns are kept. Truncating these to a bare
+    date made Search Console report "Invalid date/time value" for both
+    properties on /about/ from 7 November 2026.
     """
     import subprocess
     if not source or not os.path.exists(source):
@@ -663,7 +668,7 @@ def git_dates(source):
     dates = out.stdout.split()
     if out.returncode != 0 or not dates:
         return None
-    return dates[-1][:10], dates[0][:10]
+    return dates[-1], dates[0]
 
 
 def date_profile(nodes, source):

@@ -549,10 +549,15 @@ def test_the_insights_list_points_at_the_article_nodes(site):
 
 
 def test_the_profile_page_is_dated(site):
+    # schema.org types both as DateTime, and Search Console rejects a bare date
+    # as an invalid date/time value, so the time and offset must survive.
     profile, = nodes_of(site / 'about' / 'index.html', 'ProfilePage')
-    assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', profile['dateCreated'])
-    assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', profile['dateModified'])
-    assert profile['dateCreated'] <= profile['dateModified']
+    pattern = r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})'
+    assert re.fullmatch(pattern, profile['dateCreated'])
+    assert re.fullmatch(pattern, profile['dateModified'])
+    created = datetime.fromisoformat(profile['dateCreated'])
+    modified = datetime.fromisoformat(profile['dateModified'])
+    assert created <= modified
 
 
 def test_the_person_and_organization_carry_registry_signals(site):
