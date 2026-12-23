@@ -693,6 +693,7 @@ R_PAGE_GRAPHS = {
 # key is a DOI the page carries and that the years agree, so this cannot
 # quietly drift from the bibliography.
 R_PUB_DATES = {
+    "10.1016/j.isci.2026.118564": "2027-01",
     "10.3390/ijms27167228": "2026-08-13",
     "10.1093/nar/gkag473": "2026-05-05",
     "10.1038/s41587-025-02739-0": "2026-06",
@@ -717,6 +718,39 @@ R_PUB_DATES = {
 # the surnames agree in order. The owner is referenced by @id, never listed
 # here. The two Zenodo workshop papers have no Crossref record and no entry.
 R_PUB_META = {
+    "10.1016/j.isci.2026.118564": {
+        "journal": "iScience",
+        "issn": ["2589-0042"],
+        "volume": "30",
+        "issue": "1",
+        "pages": "118564",
+        "authors": [
+            ("Nowacka", "Martyna"),
+            ("Nowicka", "Julita"),
+            ("Grochowska", "Joanna"),
+            ("Kulma", "Magdalena"),
+            ("Belczyk-Ciesielska", "Agnieszka"),
+            ("Gluchowska", "Katarzyna M."),
+            ("Odrzywol", "Krzysztofa"),
+            ("Zagozdzon", "Agnieszka"),
+            ("Wirecki", "Tomasz K."),
+            ("Nithin", "Chandran"),
+            ("Surpeta", "Bartlomiej"),
+            ("Zhang", "Xiaobing"),
+            ("Zhao", "Jiannan"),
+            ("Czestkowski", "Wojciech"),
+            ("Olejniczak", "Sylwia"),
+            ("Joachimiak", "Lukasz"),
+            ("Hofman", "Bartlomiej"),
+            ("Sztuba-Solinska", "Joanna"),
+            ("Drzewicka", "Katarzyna"),
+            ("Muchowicz", "Angelika"),
+            ("Blaszczyk", "Roman"),
+            ("Tuszynska", "Irina"),
+            ("Bujnicki", "Janusz M."),
+            ("Zaslona", "Zbigniew"),
+        ],
+    },
     "10.3390/ijms27167228": {
         "journal": "International Journal of Molecular Sciences",
         "issn": ["1422-0067"],

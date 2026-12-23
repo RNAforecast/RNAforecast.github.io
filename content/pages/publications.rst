@@ -13,16 +13,84 @@ Publications
 
 .. container:: pub-count
 
-  13 published papers and conference contributions · 2023–2026
+  14 published papers and conference contributions · 2023–2027
 
 .. container:: year-index
 
   .. container:: tag-row
 
+    `2027 <#y2027>`__
     `2026 <#y2026>`__
     `2025 <#y2025>`__
     `2024 <#y2024>`__
     `2023 <#y2023>`__
+
+.. _y2027:
+
+.. container:: pub-group
+
+  .. container:: pub-group-h
+
+    2027
+
+    .. container:: pub-group-n
+
+      1 publication
+
+  .. container:: pubs pubs-full
+
+    .. _pub-nowacka-2027:
+
+    .. container:: pub pub-top
+
+      .. container:: pub-meta
+
+        .. container:: pub-badge
+
+          iScience
+
+        .. container:: pub-type
+
+          Journal article
+
+      .. container:: pub-body
+
+        .. container:: pub-title
+
+          Identification of a region within the 5′ UTR of interleukin-2 mRNA
+          offers a promising strategy for drug development for autoimmune
+          disorders
+
+        .. container:: pub-authors
+
+          Nowacka, Nowicka, Grochowska, Kulma, Belczyk-Ciesielska, Gluchowska,
+          Odrzywol, Zagozdzon, Wirecki, Nithin, Surpeta, Zhang, Zhao,
+          Czestkowski, Olejniczak, Joachimiak, Hofman, Sztuba-Solinska,
+          Drzewicka, Muchowicz, **Michael T. Wolfinger**, Blaszczyk, Tuszynska,
+          Bujnicki, Zaslona
+
+        .. container:: pub-cite
+
+          iScience 30(1):118564 (2027)
+
+        .. container:: pub-summary
+
+          Identifies a three-way junction in the 5′ untranslated region of
+          interleukin-2 mRNA, shows that it regulates splicing and translation
+          and harbours a cryptic splice site, and that it is recognised by zinc
+          finger Ran-binding domain-containing protein 2. Establishes the
+          structure as a target for small molecules and antisense
+          oligonucleotides in IL-2 dysregulation.
+
+        .. container:: pub-links
+
+          `DOI ↗ <https://doi.org/10.1016/j.isci.2026.118564>`__
+          `PDF </files/papers/Nowacka-2027.pdf>`__
+
+          .. container:: pub-doi
+
+            doi:10.1016/j.isci.2026.118564
+
 
 .. _y2026:
 
