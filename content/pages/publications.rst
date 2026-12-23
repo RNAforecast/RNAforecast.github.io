@@ -76,11 +76,12 @@ Publications
         .. container:: pub-summary
 
           Identifies a three-way junction in the 5′ untranslated region of
-          interleukin-2 mRNA, shows that it regulates splicing and translation
-          and harbours a cryptic splice site, and that it is recognised by zinc
-          finger Ran-binding domain-containing protein 2. Establishes the
-          structure as a target for small molecules and antisense
-          oligonucleotides in IL-2 dysregulation.
+          interleukin-2 mRNA, which harbours a cryptic splice site and is bound
+          by zinc finger Ran-binding domain-containing protein 2. An antisense
+          oligonucleotide directed against the region lowered IL-2 secretion by
+          30 to 40 per cent in activated T cells. Direct binding of the small
+          molecules recovered from a DNA-encoded library screen could not be
+          confirmed biophysically.
 
         .. container:: pub-links
 
